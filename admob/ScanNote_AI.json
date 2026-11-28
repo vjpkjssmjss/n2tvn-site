@@ -1,0 +1,18 @@
+[
+  {
+    "admob_network": "0",
+    "admobAppOpenAdId": "",
+    "admobBannerAdId": "",
+    "admobInterAdId": "",
+    "admobNativeAdId": "",
+    "yandex_network": "0",
+    "yandexAppOpenAdId": "demo-appopenad-yandex",
+    "yandexBannerAdId": "demo-banner-yandex",
+    "yandexInterAdId": "demo-interstitial-yandex",
+    "yandexNativeAdId": "demo-native-app-yandex",
+    "yandexRewardAdId": "demo-rewarded-yandex",
+    "interstitialFreq": 5,
+    "versionCode": 1,
+    "NavigationLink": "0"
+  }
+]

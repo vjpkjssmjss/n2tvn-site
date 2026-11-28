@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy - Edge 2FA Authenticator</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 860px; margin: 0 auto; padding: 32px 20px; line-height: 1.65; color: #0f172a; background: #f8fafc; }
+    .card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 28px; box-shadow: 0 2px 8px rgba(15,23,42,0.04); }
+    h1 { font-size: 26px; margin-top: 0; color: #1d4ed8; }
+    h2 { font-size: 18px; margin-top: 24px; color: #0f172a; }
+    p, li { font-size: 15px; color: #334155; }
+    .meta { font-size: 13px; color: #64748b; margin-bottom: 18px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Privacy Policy — Edge 2FA Authenticator</h1>
+    <p class="meta">
+      <strong>Application:</strong> Edge 2FA Authenticator (<code>com.n2tstudio.edge2fa.authenticator</code>)<br />
+      <strong>Developer / Publisher:</strong> BINH MINH INVESTMENT AND DEVELOPMENT GROUP COMPANY LIMITED<br />
+      <strong>Effective Date:</strong> November 20, 2026
+    </p>
+
+    <h2>1. Overview &amp; 100% On-Device 2FA Secret Storage</h2>
+    <p>
+      Edge 2FA Authenticator ("the Application") generates RFC 6238 / RFC 4226 Time-Based One-Time Passwords (TOTP) entirely offline on your device. All Base32 secret keys, account labels, Edge Panel pin preferences, and optional 4-digit Vault PIN hashes are stored exclusively in local device storage with Android cloud backup disabled. We never transmit, collect, or synchronize your 2FA secret keys to external servers.
+    </p>
+
+    <h2>2. Permissions Used by the Application</h2>
+    <ul>
+      <li><strong>Camera (<code>android.permission.CAMERA</code>):</strong> Used strictly on your device to scan <code>otpauth://</code> 2FA setup QR codes when you tap Scan QR. No camera images or video streams leave your device.</li>
+      <li><strong>Appear on Top / Screen Edge Handle (<code>android.permission.SYSTEM_ALERT_WINDOW</code> &amp; <code>FOREGROUND_SERVICE_SPECIAL_USE</code>):</strong> Optional permission requested only when you enable the Floating Quick Edge Handle so you can view and copy pinned OTP verification codes over active login apps. The Application never reads, captures, or records screen content from other apps.</li>
+      <li><strong>Samsung One UI Edge Panel:</strong> Integrates with Samsung CocktailBar to render your pinned TOTP verification codes inside Samsung Edge Panels.</li>
+      <li><strong>Internet, Network State &amp; Advertising ID (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>com.google.android.gms.permission.AD_ID</code>):</strong> Used to verify mandatory app version updates and load advertising configuration.</li>
+    </ul>
+
+    <h2>3. Advertising &amp; Third-Party Services (Google AdMob)</h2>
+    <p>
+      To support free availability, the Application integrates the Google Mobile Ads SDK (Google AdMob). When advertising is enabled, Google AdMob may automatically collect and process your device's Google Advertising ID (<code>AD_ID</code>), approximate Country/Region inferred from IP address, device diagnostics, and ad interaction events for ad delivery, frequency capping, and fraud prevention in accordance with Google's Privacy Policy.
+    </p>
+
+    <h2>4. Encrypted Local Backups</h2>
+    <p>
+      When you export a <code>.e2fa</code> backup file, your vault data is encrypted locally on your device using AES-256-GCM derived from the passphrase you specify, and saved directly to the folder you choose on your device.
+    </p>
+
+    <h2>5. Data Retention &amp; User Control</h2>
+    <p>
+      You retain full control over all data stored on your device. You may edit or delete individual 2FA accounts, disable permissions, reset Advertising ID in Android Settings, or uninstall the Application at any time to permanently erase all local vault data.
+    </p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>
+      The Application is a general-audience security utility and is not directed to children under the age of 13. We do not knowingly collect personal information from children under 13.
+    </p>
+
+    <h2>7. Contact Information</h2>
+    <p>
+      If you have questions regarding this Privacy Policy, please contact:<br />
+      <strong>BINH MINH INVESTMENT AND DEVELOPMENT GROUP COMPANY LIMITED</strong><br />
+      Email: <a href="mailto:congtybinhminh00@gmail.com">congtybinhminh00@gmail.com</a>
+    </p>
+  </div>
+</body>
+</html>

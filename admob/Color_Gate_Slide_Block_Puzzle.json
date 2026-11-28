@@ -1,0 +1,13 @@
+[
+  {
+    "admob_network": "admob",
+    "admobAppOpenAdId": "ca-app-pub-2410838578391190/9623527858",
+    "admobBannerAdId": "ca-app-pub-2410838578391190/6997364513",
+    "admobInterAdId": "ca-app-pub-2410838578391190/7504951771",
+    "admobNativeAdId": "ca-app-pub-2410838578391190/4878788431",
+    "admobRewardAdId": "ca-app-pub-2410838578391190/3121698687",
+    "interstitialFreq": 5,
+    "versionCode": 1,
+    "NavigationLink": "0"
+  }
+]
