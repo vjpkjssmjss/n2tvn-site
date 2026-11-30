@@ -29,8 +29,8 @@
   <h2>2. Remote Configuration &amp; Connectivity Checks</h2>
   <p>The application retrieves lightweight remote configuration updates over HTTPS to manage version compatibility and advertising settings.</p>
 
-  <h2>3. Third-Party Advertising, AD_ID &amp; Google UMP Consent</h2>
-  <p>The application integrates <strong>Google AdMob</strong> (Google Mobile Ads SDK) and the <strong>Google User Messaging Platform (UMP) SDK</strong>. In applicable regions (EEA, UK, Switzerland), Google UMP requests your consent before serving personalized advertisements. Advertising partners may process pseudonymous or non-personal technical signals including:</p>
+  <h2>3. Third-Party Advertising, AD_ID, Google UMP &amp; Samsung In-App Purchases</h2>
+  <p>The application integrates <strong>Google AdMob</strong> (Google Mobile Ads SDK), the <strong>Google User Messaging Platform (UMP) SDK</strong>, and <strong>Samsung Galaxy Store In-App Purchase (Samsung IAP SDK)</strong> for optional one-time lifetime upgrades (<em>VIP Lifetime Pass</em> and <em>Remove Ads Forever</em>). All billing transactions are processed securely by Samsung Galaxy Store; we never receive or store your credit card or payment account details. In applicable regions (EEA, UK, Switzerland), Google UMP requests your consent before serving personalized advertisements. Advertising partners may process pseudonymous or non-personal technical signals including:</p>
   <ul>
     <li>Android Advertising ID (<code>AD_ID</code>)</li>
     <li>Device model, OS version, language, and approximate Country/Region</li>
@@ -47,6 +47,7 @@
     <li><code>VIBRATE</code>: Used strictly for optional haptic feedback when petting or playing mini-games.</li>
     <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>: Used for remote configuration checks and advertising delivery.</li>
     <li><code>com.google.android.gms.permission.AD_ID</code>: Used by Google Mobile Ads SDK for advertising delivery.</li>
+    <li><code>com.samsung.android.iap.permission.BILLING</code>: Used solely to process optional one-time lifetime in-app purchases and restore previous purchases via Samsung Galaxy Store.</li>
   </ul>
 
   <h2>5. Children's Privacy</h2>
