@@ -1,34 +1,931 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="refresh" content="0; url=https://www.facebook.com/tuannguyen.n2tvn">
-  <link rel="canonical" href="https://www.facebook.com/tuannguyen.n2tvn">
-  <title>N2T Studio — Mobile Apps &amp; Games</title>
-  <meta name="description" content="Official hub of N2T Studio — Mobile Apps, Games &amp; Digital Tools.">
-  <meta name="theme-color" content="#0b1220">
+  <link rel="canonical" href="https://n2tvn.com/">
+  <title>N2T Studio — Independent Android Apps &amp; 3D Games</title>
+  <meta name="description" content="Official website of N2T Studio — an independent mobile software studio in Vietnam building fast Android utilities, customization tools, and 3D arcade &amp; puzzle games.">
+  <meta name="theme-color" content="#081022">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="/apple-touch-icon.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="N2T Studio">
-  <meta property="og:title" content="N2T Studio — Mobile Apps &amp; Games">
-  <meta property="og:description" content="Official hub of N2T Studio — Mobile Apps, Games &amp; Digital Tools.">
+  <meta property="og:title" content="N2T Studio — Independent Android Apps &amp; 3D Games">
+  <meta property="og:description" content="Fast, reliable Android utilities and engaging 3D arcade &amp; puzzle games crafted by N2T Studio.">
   <meta property="og:url" content="https://n2tvn.com/">
   <meta property="og:image" content="https://n2tvn.com/og-cover.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="N2T Studio — Mobile Apps &amp; Games">
-  <meta name="twitter:description" content="Official hub of N2T Studio — Mobile Apps, Games &amp; Digital Tools.">
+  <meta name="twitter:title" content="N2T Studio — Independent Android Apps &amp; 3D Games">
+  <meta name="twitter:description" content="Fast, reliable Android utilities and engaging 3D arcade &amp; puzzle games crafted by N2T Studio.">
   <meta name="twitter:image" content="https://n2tvn.com/og-cover.png">
-  <script>
-    window.location.replace("https://www.facebook.com/tuannguyen.n2tvn");
-  </script>
+  <style>
+    :root {
+      --bg: #070d1d;
+      --bg-soft: #0c152c;
+      --card: rgba(15, 25, 50, 0.78);
+      --card-hover: rgba(20, 34, 68, 0.94);
+      --border: rgba(148, 163, 184, 0.16);
+      --border-accent: rgba(56, 189, 248, 0.42);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-2: #818cf8;
+      --accent-3: #34d399;
+      --shadow: 0 20px 50px rgba(2, 6, 23, 0.55);
+      --radius: 20px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Helvetica Neue", Arial, sans-serif;
+      background:
+        radial-gradient(900px 520px at 10% -5%, rgba(56, 189, 248, 0.16), transparent 60%),
+        radial-gradient(800px 500px at 90% 5%, rgba(129, 140, 248, 0.15), transparent 60%),
+        linear-gradient(180deg, #070d1d 0%, #0a1226 55%, #070c1a 100%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      background: rgba(7, 13, 29, 0.78);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+      gap: 20px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: -0.02em;
+    }
+
+    .brand img {
+      height: 36px;
+      width: auto;
+      display: block;
+    }
+
+    .brand-badge {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      padding: 2px 8px;
+      border-radius: 999px;
+      letter-spacing: 0.03em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      font-size: 0.94rem;
+      font-weight: 500;
+      color: #cbd5e1;
+    }
+
+    .nav-links a:hover { color: var(--accent); }
+
+    .nav-cta {
+      padding: 9px 18px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #0ea5e9, #6366f1);
+      color: #fff !important;
+      font-weight: 600;
+      font-size: 0.88rem;
+      box-shadow: 0 8px 20px rgba(14, 165, 233, 0.28);
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .nav-cta:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 12px 26px rgba(14, 165, 233, 0.38);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 78px 0 54px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #bae6fd;
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      margin-bottom: 20px;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent-3);
+      box-shadow: 0 0 10px var(--accent-3);
+    }
+
+    .hero h1 {
+      margin: 0 auto 18px;
+      max-width: 820px;
+      font-size: clamp(2.2rem, 5vw, 3.6rem);
+      line-height: 1.12;
+      font-weight: 850;
+      letter-spacing: -0.03em;
+    }
+
+    .gradient-text {
+      background: linear-gradient(90deg, #38bdf8 0%, #818cf8 55%, #34d399 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero p {
+      margin: 0 auto 30px;
+      max-width: 680px;
+      font-size: 1.08rem;
+      color: var(--muted);
+    }
+
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 46px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 13px 26px;
+      border-radius: 14px;
+      font-weight: 700;
+      font-size: 0.96rem;
+      background: linear-gradient(135deg, #0ea5e9, #6366f1);
+      color: #fff;
+      box-shadow: 0 12px 30px rgba(14, 165, 233, 0.3);
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 34px rgba(14, 165, 233, 0.4);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 13px 24px;
+      border-radius: 14px;
+      font-weight: 600;
+      font-size: 0.96rem;
+      background: rgba(15, 23, 42, 0.75);
+      border: 1px solid var(--border);
+      color: #e2e8f0;
+      transition: border-color 0.18s ease, background 0.18s ease;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--border-accent);
+      background: rgba(30, 41, 59, 0.85);
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .stat-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 16px;
+      text-align: center;
+    }
+
+    .stat-value {
+      font-size: 1.55rem;
+      font-weight: 800;
+      color: #fff;
+      letter-spacing: -0.02em;
+    }
+
+    .stat-label {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    /* Section Headings */
+    section { padding: 54px 0; }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin-bottom: 28px;
+    }
+
+    .section-title {
+      margin: 0 0 6px;
+      font-size: clamp(1.6rem, 3vw, 2.15rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+    }
+
+    .section-sub {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    /* Filter Pills */
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: rgba(15, 23, 42, 0.7);
+      color: #cbd5e1;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--border-accent);
+      color: #fff;
+    }
+
+    .filter-btn.active {
+      background: linear-gradient(135deg, rgba(14, 165, 233, 0.25), rgba(99, 102, 241, 0.28));
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    /* App Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .app-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      box-shadow: var(--shadow);
+      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .app-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-accent);
+      background: var(--card-hover);
+    }
+
+    .app-card.hidden { display: none; }
+
+    .app-top {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .app-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 16px;
+      object-fit: cover;
+      flex-shrink: 0;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.35);
+    }
+
+    .app-meta { min-width: 0; }
+
+    .app-name {
+      margin: 0 0 4px;
+      font-size: 1.03rem;
+      font-weight: 750;
+      line-height: 1.28;
+      color: #fff;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .tag {
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 2px 9px;
+      border-radius: 999px;
+      letter-spacing: 0.02em;
+    }
+
+    .tag-game {
+      color: #c4b5fd;
+      background: rgba(139, 92, 246, 0.16);
+      border: 1px solid rgba(139, 92, 246, 0.32);
+    }
+
+    .tag-tool {
+      color: #7dd3fc;
+      background: rgba(14, 165, 233, 0.15);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+    }
+
+    .tag-offline {
+      color: #6ee7b7;
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(52, 211, 153, 0.28);
+    }
+
+    .app-desc {
+      margin: 0;
+      font-size: 0.89rem;
+      color: #cbd5e1;
+      flex: 1;
+    }
+
+    .app-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(148, 163, 184, 0.12);
+      font-size: 0.78rem;
+    }
+
+    .pkg {
+      color: var(--muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .policy-link {
+      color: var(--accent);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .policy-link:hover { text-decoration: underline; }
+
+    /* Pillars / About */
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .pillar {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+
+    .pillar-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      margin-bottom: 14px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.26);
+    }
+
+    .pillar h3 {
+      margin: 0 0 8px;
+      font-size: 1.06rem;
+      font-weight: 750;
+    }
+
+    .pillar p {
+      margin: 0;
+      font-size: 0.91rem;
+      color: var(--muted);
+    }
+
+    /* Contact Card */
+    .contact-box {
+      background: linear-gradient(135deg, rgba(14, 30, 62, 0.92), rgba(20, 24, 58, 0.92));
+      border: 1px solid var(--border-accent);
+      border-radius: 24px;
+      padding: 36px;
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 28px;
+      align-items: center;
+      box-shadow: var(--shadow);
+    }
+
+    .contact-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 13px 16px;
+      border-radius: 14px;
+      background: rgba(7, 13, 29, 0.65);
+      border: 1px solid var(--border);
+      font-size: 0.9rem;
+    }
+
+    .contact-item span { color: var(--muted); font-size: 0.82rem; }
+    .contact-item a { color: #7dd3fc; font-weight: 600; word-break: break-all; }
+    .contact-item a:hover { text-decoration: underline; }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 42px;
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .footer-links a:hover { color: var(--accent); }
+
+    @media (max-width: 960px) {
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .pillars { grid-template-columns: 1fr; }
+      .contact-box { grid-template-columns: 1fr; padding: 26px; }
+      .stats { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 640px) {
+      .nav-links { display: none; }
+      .grid { grid-template-columns: 1fr; }
+      .hero { padding: 54px 0 36px; }
+    }
+  </style>
 </head>
-<body style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; min-height: 100vh; margin: 0; background: #0b1220; color: #f1f5f9; text-align: center; padding: 24px;">
-  <img src="/logo.svg" alt="N2T Studio" style="width: 180px; height: auto;">
-  <p style="margin: 0; font-size: 15px; color: #cbd5e1;">Đang chuyển hướng tới <a href="https://www.facebook.com/tuannguyen.n2tvn" style="color: #38bdf8; text-decoration: none; font-weight: 600;">facebook.com/tuannguyen.n2tvn</a>...</p>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#top">
+        <img src="/logo.svg" alt="N2T Studio Logo">
+        <span>N2T Studio</span>
+        <span class="brand-badge">ANDROID</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#catalog">Catalog</a>
+        <a href="#about">About</a>
+        <a href="#contact">Support</a>
+        <a href="/app-ads.txt">app-ads.txt</a>
+        <a class="nav-cta" href="#contact">Contact Studio</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="eyebrow">
+          <span class="dot"></span>
+          Independent Mobile Software Studio • Vietnam
+        </div>
+        <h1>
+          Crafting <span class="gradient-text">3D Casual Games</span> &amp; Smart Android Utilities
+        </h1>
+        <p>
+          N2T Studio builds lightweight, native Android applications and engaging offline-friendly games engineered for smooth performance across modern phones, tablets, and foldable devices.
+        </p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#catalog">Explore Games &amp; Apps</a>
+          <a class="btn-secondary" href="#contact">Developer Support</a>
+        </div>
+
+        <div class="stats">
+          <div class="stat-card">
+            <div class="stat-value">30+</div>
+            <div class="stat-label">Published Android Releases</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">API 35+</div>
+            <div class="stat-label">Modern Android Target SDK</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">100%</div>
+            <div class="stat-label">Signed &amp; Verified Releases</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">Global</div>
+            <div class="stat-label">Multi-Language Distribution</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalog">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Featured Games &amp; Applications</h2>
+            <p class="section-sub">Selected original titles developed and maintained by N2T Studio.</p>
+          </div>
+          <div class="filters" role="tablist" aria-label="Filter catalog">
+            <button class="filter-btn active" data-filter="all" type="button">All (12)</button>
+            <button class="filter-btn" data-filter="game" type="button">Games (6)</button>
+            <button class="filter-btn" data-filter="tool" type="button">Utilities &amp; Personalization (6)</button>
+          </div>
+        </div>
+
+        <div class="grid" id="appGrid">
+          <!-- GAMES -->
+          <article class="app-card" data-category="game">
+            <div class="app-top">
+              <img class="app-icon" src="/assets/icons/squad_rush.png" alt="Squad Rush 3D: Monster Arena icon" loading="lazy">
+              <div class="app-meta">
+                <h3 class="app-name">Squad Rush 3D: Monster Arena</h3>
+                <div class="tag-row">
+                  <span class="tag tag-game">3D Action Runner</span>
+                  <span class="tag tag-offline">Offline</span>
+                </div>
+              </div>
+            </div>
+            <p class="app-desc">Fast-paced 3D crowd-runner action game with tactical math gates, recruitable beast allies, dynamic obstacle courses, and 10 giant monster bosses.</p>
+            <div class="app-footer">
+              <span class="pkg">com.n2tstudio.squadrush.arcade</span>
+              <a class="policy-link" href="/privacy/Squad_Rush_3D_Monster_Arena_Privacy.html">Privacy Policy</a>
+            </div>
+          </article>
+
+          <article class="app-card" data-category="game">
+            <div class="app-top">
+              <img class="app-icon" src="/assets/icons/12_slimes.png" alt="12 Slimes: 100 Days Defense icon" loading="lazy">
+              <div class="app-meta">
+                <h3 class="app-name">12 Slimes: 100 Days Defense</h3>
+                <div class="tag-row">
+                  <span class="tag tag-game">Tower Defense RPG</span>
+                  <span class="tag tag-offline">Offline</span>
+                </div>
+              </div>
+            </div>
+            <p class="app-desc">Command 12 unique soft-body Slime heroes, upgrade an evolving 5-tier Fortress, trigger Ultra Fusion combos, and survive 100 days of island bosses.</p>
+            <div class="app-footer">
+              <span class="pkg">com.n2tstudio.slimeisland.defense</span>
+              <a class="policy-link" href="/privacy/12_Slimes_100_Days_Defense_Privacy.html">Privacy Policy</a>
+            </div>
+          </article>
+
+          <article class="app-card" data-category="game">
+            <div class="app-top">
+              <img class="app-icon" src="/assets/icons/slime_rush.png" alt="Slime Rush 3D: Jelly Squad icon" loading="lazy">
+              <div class="app-meta">
+                <h3 class="app-name">Slime Rush 3D: Jelly Squad</h3>
+                <div class="tag-row">
+                  <span class="tag tag-game">3D Arcade</span>
+                  <span class="tag tag-offline">Offline</span>
+                </div>
+              </div>
+            </div>
+            <p class="app-desc">Lead a bouncy squad of elastic Jelly Slimes through multiplier gates, unlock 12 Slime skins, explore 5 island biomes, and defeat 10 giant bosses.</p>
+            <div class="app-footer">
+              <span class="pkg">com.n2tstudio.slimerush.arcade</span>
+              <a class="policy-link" href="/privacy/Slime_Rush_3D_Jelly_Squad_Privacy.html">Privacy Policy</a>
+            </div>
+          </article>
+
+          <article class="app-card" data-category="game">
+            <div class="app-top">
+              <img class="app-icon" src="/assets/icons/zenwood.png" alt="ZenWood 3D: Block Puzzle icon" loading="lazy">
+              <div class="app-meta">
+                <h3 class="app-name">ZenWood 3D: Block Puzzle</h3>
+                <div class="tag-row">
+                  <span class="tag tag-game">3D Puzzle</span>
+                  <span class="tag tag-offline">Offline</span>
+                </div>
+              </div>
+            </div>
+            <p class="app-desc">Relaxing tactile wooden block puzzle crafted with warm 3D materials, combo streak clears, soothing audio feedback, and endless brain-training modes.</p>
+            <div class="app-footer">
+              <span class="pkg">com.n2tstudio.zenwood3d.puzzle</span>
+              <a class="policy-link" href="/privacy/ZenWood_3D_Block_Puzzle_Privacy.html">Privacy Policy</a>
+            </div>
+          </article>
+
+          <article class="app-card" data-category="game">
+            <div class="app-top">
+              <img class="app-icon" src="/assets/icons/emoji_pair.png" alt="Emoji Pair Connect Puzzle icon" loading="lazy">
+              <div class="app-meta">
+                <h3 class="app-name">Emoji Pair Connect Puzzle</h3>
+                <div class="tag-row">
+                  <span class="tag tag-game">Casual Puzzle</span>
+                  <span class="tag tag-offline">Offline</span>
+                </div>
+              </div>
+            </div>
+            <p class="app-desc">Match expressive emoji pairs through clever logic associations, multi-level challenges, smart hints, and crisp visual boards for all ages.</p>
+            <div class="app-footer">
+              <span class="pkg">com.n2tstudio.emojipair.puzzle</span>
+              <a class="policy-link" href="/privacy/Emoji_Pair_Connect_Puzzle_Privacy.html">Privacy Policy</a>
+            </div>
+          </article>
+
+          <article class="app-card" data-category="game">
+            <div class="app-top">
+              <img class="app-icon" src="/assets/icons/neon_war.png" alt="Neon War: Heaven vs Hell icon" loading="lazy">
+              <div class="app-meta">
+                <h3 class="app-name">Neon War: Heaven vs Hell</h3>
+                <div class="tag-row">
+                  <span class="tag tag-game">Tactical Arcade</span>
+                  <span class="tag tag-offline">Offline</span>
+                </div>
+              </div>
+            </div>
+            <p class="app-desc">High-contrast neon strategy arena featuring intense faction clashes, glowing particle effects, power upgrades, and rapid wave battles.</p>
+            <div class="app-footer">
+              <span class="pkg">com.n2tstudio.heavenhell.battle</span>
+              <a class="policy-link" href="/privacy/Neon_War_Heaven_vs_Hell_Privacy.html">Privacy Policy</a>
+            </div>
+          </article>
+
+          <!-- UTILITIES & TOOLS -->
+          <article class="app-card" data-category="tool">
+            <div class="app-top">
+              <img class="app-icon" src="/assets/icons/waveclean.png" alt="WaveClean: Speaker &amp; dB Meter icon" loading="lazy">
+              <div class="app-meta">
+                <h3 class="app-name">WaveClean: Speaker &amp; dB Meter</h3>
+                <div class="tag-row">
+                  <span class="tag tag-tool">Audio Utility</span>
+                </div>
+              </div>
+            </div>
+            <p class="app-desc">Acoustic toolkit combining modulated sound-wave speaker water eject, a real-time dB SPL decibel sound meter, and stereo L/R frequency generator.</p>
+            <div class="app-footer">
+              <span class="pkg">com.n2tstudio.waveclean.sound</span>
+              <a class="policy-link" href="/privacy/WaveClean_Speaker_dB_Meter_Privacy.html">Privacy Policy</a>
+            </div>
+          </article>
+
+          <article class="app-card" data-category="tool">
+            <div class="app-top">
+              <img class="app-icon" src="/assets/icons/wifi_radar.png" alt="WiFi Speed Test &amp; Signal Radar icon" loading="lazy">
+              <div class="app-meta">
+                <h3 class="app-name">WiFi Speed Test &amp; Signal Radar</h3>
+                <div class="tag-row">
+                  <span class="tag tag-tool">Network Tool</span>
+                </div>
+              </div>
+            </div>
+            <p class="app-desc">Multi-stream internet speed test, live 2.4/5/6 GHz WiFi dBm signal radar, channel congestion analyzer, LAN device scanner, and global ping monitor.</p>
+            <div class="app-footer">
+              <span class="pkg">com.n2tstudio.wifispeed.radar</span>
+              <a class="policy-link" href="/privacy/WiFi_Speed_Test_Signal_Radar_Privacy.html">Privacy Policy</a>
+            </div>
+          </article>
+
+          <article class="app-card" data-category="tool">
+            <div class="app-top">
+              <img class="app-icon" src="/assets/icons/chargeglow.png" alt="ChargeGlow: Battery Animation icon" loading="lazy">
+              <div class="app-meta">
+                <h3 class="app-name">ChargeGlow: Battery Animation</h3>
+                <div class="tag-row">
+                  <span class="tag tag-tool">Personalization</span>
+                </div>
+              </div>
+            </div>
+            <p class="app-desc">60fps neon and plasma charging animations paired with live battery voltage, temperature, health telemetry, and customizable charge alarms.</p>
+            <div class="app-footer">
+              <span class="pkg">com.n2tstudio.chargeglow.battery</span>
+              <a class="policy-link" href="/privacy/ChargeGlow_Battery_Animation_Privacy.html">Privacy Policy</a>
+            </div>
+          </article>
+
+          <article class="app-card" data-category="tool">
+            <div class="app-top">
+              <img class="app-icon" src="/assets/icons/boostpro.png" alt="Boost Pro: Phone Optimize &amp; GFX icon" loading="lazy">
+              <div class="app-meta">
+                <h3 class="app-name">Boost Pro: Phone Optimize &amp; GFX</h3>
+                <div class="tag-row">
+                  <span class="tag tag-tool">System Utility</span>
+                </div>
+              </div>
+            </div>
+            <p class="app-desc">Real-time device telemetry dashboard offering storage diagnostics, memory usage insights, thermal tracking, and display optimization profiles.</p>
+            <div class="app-footer">
+              <span class="pkg">com.n2tstudio.boostpro.optimizer</span>
+              <a class="policy-link" href="/privacy/BoostPro_Phone_Optimize_GFX_Privacy.html">Privacy Policy</a>
+            </div>
+          </article>
+
+          <article class="app-card" data-category="tool">
+            <div class="app-top">
+              <img class="app-icon" src="/assets/icons/gameturbo.png" alt="Game Turbo: Crosshair &amp; FPS Pro icon" loading="lazy">
+              <div class="app-meta">
+                <h3 class="app-name">Game Turbo: Crosshair &amp; FPS Pro</h3>
+                <div class="tag-row">
+                  <span class="tag tag-tool">Gaming Utility</span>
+                </div>
+              </div>
+            </div>
+            <p class="app-desc">Precision game launcher and companion suite with customizable crosshair overlays, frame rate monitoring, and quick game-session shortcuts.</p>
+            <div class="app-footer">
+              <span class="pkg">com.n2tstudio.gameturbo.fps</span>
+              <a class="policy-link" href="/privacy/GameTurbo_Crosshair_FPS_Pro_Privacy.html">Privacy Policy</a>
+            </div>
+          </article>
+
+          <article class="app-card" data-category="tool">
+            <div class="app-top">
+              <img class="app-icon" src="/assets/icons/fingerglow.png" alt="FingerGlow: Fingerprint Live Animation icon" loading="lazy">
+              <div class="app-meta">
+                <h3 class="app-name">FingerGlow: Fingerprint Live</h3>
+                <div class="tag-row">
+                  <span class="tag tag-tool">Personalization</span>
+                </div>
+              </div>
+            </div>
+            <p class="app-desc">Vibrant neon fingerprint live wallpaper and animated touch visual themes tailored for AMOLED screens with smooth frame pacing.</p>
+            <div class="app-footer">
+              <span class="pkg">com.n2tstudio.fingerglow.animation</span>
+              <a class="policy-link" href="/privacy/FingerGlow_Fingerprint_Live_Animation_Privacy.html">Privacy Policy</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Engineering Standards</h2>
+            <p class="section-sub">How we design, verify, and maintain every release at N2T Studio.</p>
+          </div>
+        </div>
+        <div class="pillars">
+          <div class="pillar">
+            <div class="pillar-icon">⚡</div>
+            <h3>Native Speed &amp; Clean UI</h3>
+            <p>Built natively for Android with lightweight package sizes, responsive Light &amp; Dark themes, and smooth 60fps interaction across phones, tablets, and foldables.</p>
+          </div>
+          <div class="pillar">
+            <div class="pillar-icon">🛡️</div>
+            <h3>Transparent Privacy</h3>
+            <p>Every application ships with an explicit, publicly accessible Privacy Policy explaining requested permissions, local-first storage, and advertising practices.</p>
+          </div>
+          <div class="pillar">
+            <div class="pillar-icon">🌍</div>
+            <h3>Global Store Compliance</h3>
+            <p>Signed production releases targeting Android 15 (API 35), verified app-ads.txt ownership, and continuous quality updates guided by real player feedback.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <h2 class="section-title">Contact &amp; Developer Support</h2>
+            <p class="section-sub" style="margin-top: 8px;">
+              Have a question, bug report, feature request, or publishing inquiry? Reach out to our team directly through the official channels below.
+            </p>
+          </div>
+          <div class="contact-list">
+            <div class="contact-item">
+              <span>Developer Support</span>
+              <a href="mailto:tuannguyen.n2t@gmail.com">tuannguyen.n2t@gmail.com</a>
+            </div>
+            <div class="contact-item">
+              <span>Business &amp; Compliance</span>
+              <a href="mailto:congtybinhminh00@gmail.com">congtybinhminh00@gmail.com</a>
+            </div>
+            <div class="contact-item">
+              <span>Official Community</span>
+              <a href="https://www.facebook.com/tuannguyen.n2tvn" target="_blank" rel="noopener noreferrer">facebook.com/tuannguyen.n2tvn</a>
+            </div>
+            <div class="contact-item">
+              <span>Authorized Sellers</span>
+              <a href="/app-ads.txt">https://n2tvn.com/app-ads.txt</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2026 <strong>N2T Studio</strong>. All rights reserved. Based in Vietnam.</div>
+      <div class="footer-links">
+        <a href="#catalog">Games &amp; Apps</a>
+        <a href="#about">Standards</a>
+        <a href="#contact">Support</a>
+        <a href="/app-ads.txt">app-ads.txt</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var buttons = document.querySelectorAll('.filter-btn');
+      var cards = document.querySelectorAll('.app-card');
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          buttons.forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          var filter = btn.getAttribute('data-filter');
+          cards.forEach(function (card) {
+            if (filter === 'all' || card.getAttribute('data-category') === filter) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
