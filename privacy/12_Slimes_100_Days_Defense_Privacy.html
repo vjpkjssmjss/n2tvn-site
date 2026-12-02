@@ -34,14 +34,15 @@
     </ul>
     <p>No user account, sign-in, or personal profile is required to play.</p>
 
-    <h2>2. Advertising &amp; Remote Configuration</h2>
-    <p>To keep 12 Slimes: 100 Days Defense free to play, we integrate <strong>Google AdMob</strong> (<code>com.google.android.gms:play-services-ads</code>) and fetch lightweight remote configuration JSON to manage ad units and version updates. Google AdMob may process technical identifiers including the Android Advertising ID (<code>com.google.android.gms.permission.AD_ID</code>), coarse Country/Region information, device diagnostics, and ad interaction metrics in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
+    <h2>2. Advertising, GDPR Consent &amp; In-App Purchases</h2>
+    <p>To keep 12 Slimes: 100 Days Defense free to play, we integrate <strong>Google AdMob</strong> (<code>com.google.android.gms:play-services-ads</code>) with <strong>Google UMP GDPR consent</strong> (<code>com.google.android.ump:user-messaging-platform</code>) and fetch lightweight remote configuration JSON to manage ad units and version updates. Google AdMob may process technical identifiers including the Android Advertising ID (<code>com.google.android.gms.permission.AD_ID</code>), coarse Country/Region information, device diagnostics, and ad interaction metrics in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. Optional digital items and ad-free upgrades are processed securely through <strong>Samsung Galaxy Store In-App Purchase</strong> (<code>com.samsung.android.iap.permission.BILLING</code>).</p>
 
     <h2>3. Permissions Explained</h2>
     <ul>
       <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>: Used to fetch remote configuration JSON, verify app update availability, check ad connectivity, and load Google AdMob advertisements.</li>
       <li><code>VIBRATE</code>: Used solely for optional tactile haptic feedback during skills, Fusion combos, and boss encounters.</li>
       <li><code>com.google.android.gms.permission.AD_ID</code>: Used by Google AdMob for advertising delivery and frequency capping.</li>
+      <li><code>com.samsung.android.iap.permission.BILLING</code>: Used solely for optional Samsung Galaxy Store in-app purchases and purchase restoration.</li>
     </ul>
 
     <h2>4. Data Retention &amp; Deletion</h2>
