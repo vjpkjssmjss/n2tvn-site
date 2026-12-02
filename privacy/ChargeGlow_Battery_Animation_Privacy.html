@@ -16,7 +16,7 @@
 <div class="meta">
   <strong>Package Name:</strong> com.n2tstudio.chargeglow.battery<br>
   <strong>Developer / Publisher:</strong> BINH MINH INVESTMENT AND DEVELOPMENT GROUP COMPANY LIMITED<br>
-  <strong>Effective Date:</strong> November 24, 2026
+  <strong>Effective Date:</strong> December 2, 2026
 </div>
 
 <h2>1. Overview</h2>
@@ -25,13 +25,14 @@
 <h2>2. Data Processed Locally on Device</h2>
 <p>The application reads local hardware battery information (charge percentage, charging source, voltage, temperature, battery health, and battery technology) strictly on your device to render charging animations, log personal charging sessions locally, and trigger full-battery, low-battery, or overheat alerts. We do not collect, store on external servers, or sell your personal battery history.</p>
 
-<h2>3. Advertising &amp; Third-Party Services</h2>
-<p>To keep this application free, we integrate Google AdMob. Google AdMob may collect or use device identifiers such as the Android Advertising ID (<code>com.google.android.gms.permission.AD_ID</code>), coarse Country/Region information, and ad interaction metrics to serve and measure advertisements in accordance with Google's privacy policies.</p>
+<h2>3. Advertising, Consent &amp; Third-Party Services</h2>
+<p>To keep this application free, we integrate Google AdMob together with Google User Messaging Platform (UMP) for GDPR/EEA consent management. Google AdMob may collect or use device identifiers such as the Android Advertising ID (<code>com.google.android.gms.permission.AD_ID</code>), coarse Country/Region information, and ad interaction metrics to serve and measure advertisements in accordance with Google's privacy policies.</p>
 
 <h2>4. Android Permissions Used</h2>
 <ul>
   <li><strong>INTERNET &amp; ACCESS_NETWORK_STATE:</strong> Required to load remote configuration and display advertisements.</li>
   <li><strong>AD_ID:</strong> Used by Google AdMob for advertising measurement and relevance.</li>
+  <li><strong>SYSTEM_ALERT_WINDOW (Display over other apps):</strong> Used solely when you enable Auto Charging Animation so your selected charging screen can launch immediately when connecting your charger. We never inspect, record, or capture content from other apps.</li>
   <li><strong>FOREGROUND_SERVICE, FOREGROUND_SERVICE_SPECIAL_USE &amp; POST_NOTIFICATIONS:</strong> Used only when you enable automatic charging animations or battery safety alarms so the app can respond when a charger is connected or a battery threshold is reached.</li>
   <li><strong>VIBRATE:</strong> Provides optional vibration when a battery alarm rings.</li>
 </ul>
