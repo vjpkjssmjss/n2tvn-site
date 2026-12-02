@@ -5,6 +5,8 @@
     "admobBannerAdId": "ca-app-pub-2410838578391190/9256163518",
     "admobInterAdId": "ca-app-pub-2410838578391190/7943081847",
     "admobNativeAdId": "ca-app-pub-2410838578391190/6630000176",
+    "admobRewardAdId": "ca-app-pub-2410838578391190/9922054528",
+    "vip_lock_enabled": true,
     "interstitialFreq": 5,
     "versionCode": 1,
     "NavigationLink": "0"
