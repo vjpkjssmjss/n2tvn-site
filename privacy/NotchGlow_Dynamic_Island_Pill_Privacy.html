@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — NotchGlow: Dynamic Island Pill</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.65; color: #0f172a; background: #f8fafc; margin: 0; padding: 24px 16px; }
+    .container { max-width: 780px; margin: 0 auto; background: #ffffff; border-radius: 16px; padding: 32px 28px; box-shadow: 0 4px 24px rgba(15, 23, 42, 0.06); }
+    h1 { font-size: 26px; margin-top: 0; color: #0b0f1a; }
+    h2 { font-size: 18px; margin-top: 26px; color: #4f46e5; }
+    p, li { font-size: 15px; color: #334155; }
+    .meta { font-size: 13px; color: #64748b; margin-bottom: 20px; background: #f1f5f9; padding: 14px 16px; border-radius: 10px; border-left: 4px solid #06b6d4; }
+    code { background: #f1f5f9; padding: 2px 6px; border-radius: 6px; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Privacy Policy</h1>
+    <div class="meta">
+      <strong>Application:</strong> NotchGlow: Dynamic Island Pill<br />
+      <strong>Package Name:</strong> <code>com.n2tstudio.notchglow.island</code><br />
+      <strong>Developer / Publisher:</strong> BINH MINH INVESTMENT AND DEVELOPMENT GROUP COMPANY LIMITED<br />
+      <strong>Contact Email:</strong> <a href="mailto:tuannguyen.n2t@gmail.com">tuannguyen.n2t@gmail.com</a><br />
+      <strong>Effective Date:</strong> December 4, 2026
+    </div>
+
+    <p>This Privacy Policy explains how <strong>NotchGlow: Dynamic Island Pill</strong> handles information when you install and use our Android application distributed via Samsung Galaxy Store.</p>
+
+    <h2>1. 100% On-Device Pill Rendering &amp; Local Preferences</h2>
+    <p>All visual capsule animations, charging indicators, focus timers, and interactive notch controls operate <strong>100% locally on your device</strong>:</p>
+    <ul>
+      <li><strong>Dynamic Pill Overlay:</strong> Rendered locally using Android's standard window overlay APIs (<code>WindowManager</code>) around your device's camera cutout to show battery charging animations, focus timer countdowns, quick volume/brightness controls, and optional notification previews.</li>
+      <li><strong>Battery &amp; Charging Status:</strong> Read strictly on-device via Android <code>BatteryManager</code> broadcasts to trigger charging glow animations and real-time percentage displays.</li>
+      <li><strong>Optional Notification Preview:</strong> If you explicitly enable Notification Access in Android Settings, incoming notification titles and media playback metadata are processed solely in temporary device memory to animate your dynamic pill preview. We never store, log, upload, or transmit notification contents to any external server.</li>
+    </ul>
+
+    <h2>2. Permissions Explained</h2>
+    <ul>
+      <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>: Used for remote configuration updates, consent status checks, and displaying advertisements.</li>
+      <li><code>com.google.android.gms.permission.AD_ID</code>: Used by Google AdMob for advertising delivery, frequency capping, and fraud prevention.</li>
+      <li><code>SYSTEM_ALERT_WINDOW</code> ("Appear on top"): Optional user-granted permission required to display the Dynamic Island Pill overlay around the top camera cutout over other apps and the home screen.</li>
+      <li><code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_SPECIAL_USE</code> &amp; <code>POST_NOTIFICATIONS</code>: Keeps your active Dynamic Pill overlay running smoothly and displays a persistent notification with a quick Stop control.</li>
+      <li><code>BIND_NOTIFICATION_LISTENER_SERVICE</code> (Optional): Only used if you choose to show live notification alerts and media controls inside the pill. You can disable this permission anytime in Android Settings.</li>
+      <li><code>VIBRATE</code>: Used for optional subtle haptic feedback when tapping or expanding the dynamic pill.</li>
+    </ul>
+
+    <h2>3. Advertising &amp; Consent Management (Google AdMob &amp; UMP)</h2>
+    <p>To keep the application free of charge, we integrate <strong>Google AdMob</strong> (<code>com.google.android.gms:play-services-ads</code>) and the <strong>Google User Messaging Platform (UMP) SDK</strong> for EEA/UK consent management. Google AdMob may collect limited device identifiers (such as the Android Advertising ID / <code>AD_ID</code>), coarse Country/Region signals, diagnostics, and ad interaction metrics in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
+
+    <h2>4. Data Retention &amp; Security</h2>
+    <p>Your chosen neon styles, pill dimensions, vertical offset, theme mode (Light/Dark), language preference, and focus timer presets are saved strictly in local Android <code>SharedPreferences</code> on your device and are automatically erased when you uninstall the app. We do not require user accounts and do not sell personal data.</p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>This application is a general-audience personalization utility and is not directed to children under 13. We do not knowingly collect personally identifiable information from children under 13.</p>
+
+    <h2>6. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy periodically to reflect app improvements or legal requirements. Updates will be posted on this page with an updated effective date.</p>
+
+    <h2>7. Contact Us</h2>
+    <p>If you have any questions or privacy requests regarding <strong>NotchGlow: Dynamic Island Pill</strong>, please contact:<br />
+      <strong>BINH MINH INVESTMENT AND DEVELOPMENT GROUP COMPANY LIMITED</strong><br />
+      Email: <a href="mailto:tuannguyen.n2t@gmail.com">tuannguyen.n2t@gmail.com</a>
+    </p>
+  </div>
+</body>
+</html>
