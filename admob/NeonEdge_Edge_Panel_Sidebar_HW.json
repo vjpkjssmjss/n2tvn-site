@@ -1,0 +1,15 @@
+[
+  {
+    "yandex_network": "0",
+    "yandexAppOpenAdId": "",
+    "yandexBannerAdId": "",
+    "yandexInterAdId": "",
+    "yandexNativeAdId": "",
+    "yandexRewardAdId": "",
+    "interstitialFreq": 5,
+    "vip_lock_enabled": true,
+    "versionCode": 1,
+    "NavigationLink": "0",
+    "feedback_url": ""
+  }
+]
