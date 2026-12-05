@@ -1,0 +1,13 @@
+{
+  "versionCode": 1,
+  "NavigationLink": "0",
+  "yandex_network": "0",
+  "interstitialFreq": 5,
+  "vip_lock_enabled": true,
+  "feedback_url": "",
+  "yandexAppOpenAdId": "",
+  "yandexBannerAdId": "",
+  "yandexInterAdId": "",
+  "yandexNativeAdId": "",
+  "yandexRewardAdId": ""
+}
