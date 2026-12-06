@@ -1,0 +1,15 @@
+{
+  "appName": "VoltPulse: Battery Health & Charge Alarm (Xiaomi)",
+  "packageName": "com.n2tstudio.voltpulse.monitor",
+  "store": "Xiaomi GetApps",
+  "admobAppId": "",
+  "admob_network": "0",
+  "admobAppOpenAdId": "",
+  "admobBannerAdId": "",
+  "admobInterAdId": "",
+  "admobNativeAdId": "",
+  "admobRewardAdId": "",
+  "interstitialFreq": 5,
+  "versionCode": 1,
+  "NavigationLink": "0"
+}
