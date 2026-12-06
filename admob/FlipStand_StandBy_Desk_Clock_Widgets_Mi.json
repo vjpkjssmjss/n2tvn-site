@@ -1,0 +1,15 @@
+{
+  "appName": "FlipStand: StandBy Desk Clock & Widgets (Xiaomi)",
+  "packageName": "com.n2tstudio.flipstand.desk",
+  "store": "Xiaomi GetApps",
+  "admobAppId": "ca-app-pub-2410838578391190~9610051575",
+  "admob_network": "0",
+  "admobAppOpenAdId": "ca-app-pub-2410838578391190/7035199988",
+  "admobBannerAdId": "ca-app-pub-2410838578391190/1513290893",
+  "admobInterAdId": "ca-app-pub-2410838578391190/5560347113",
+  "admobNativeAdId": "ca-app-pub-2410838578391190/7887127553",
+  "admobRewardAdId": "ca-app-pub-2410838578391190/6574045889",
+  "interstitialFreq": 5,
+  "versionCode": 1,
+  "NavigationLink": "0"
+}
