@@ -1,0 +1,13 @@
+[
+  {
+    "admob_network": "0",
+    "admobAppOpenAdId": "",
+    "admobBannerAdId": "",
+    "admobInterAdId": "",
+    "admobRewardAdId": "",
+    "interstitialFreq": 5,
+    "feedback_url": "",
+    "versionCode": 10,
+    "NavigationLink": "0"
+  }
+]
