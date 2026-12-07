@@ -1,0 +1,15 @@
+{
+  "appName": "ClapFind: Clap to Find Phone & Anti-Theft (Xiaomi)",
+  "packageName": "com.n2tstudio.clapfind.locator",
+  "store": "Xiaomi GetApps",
+  "admobAppId": "",
+  "admob_network": "0",
+  "admobAppOpenAdId": "",
+  "admobBannerAdId": "",
+  "admobInterAdId": "",
+  "admobNativeAdId": "",
+  "admobRewardAdId": "",
+  "interstitialFreq": 5,
+  "versionCode": 1,
+  "NavigationLink": "0"
+}
