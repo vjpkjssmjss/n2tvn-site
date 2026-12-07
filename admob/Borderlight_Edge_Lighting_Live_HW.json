@@ -1,10 +1,10 @@
 [
   {
     "yandex_network": "0",
-    "yandexAppOpenAdId": "",
-    "yandexBannerAdId": "",
-    "yandexInterAdId": "",
-    "yandexNativeAdId": "",
+    "yandexAppOpenAdId": "R-M-20604706-4",
+    "yandexBannerAdId": "R-M-20604706-1",
+    "yandexInterAdId": "R-M-20604706-2",
+    "yandexNativeAdId": "R-M-20604706-3",
     "interstitialFreq": 5,
     "versionCode": 1,
     "NavigationLink": "0"
