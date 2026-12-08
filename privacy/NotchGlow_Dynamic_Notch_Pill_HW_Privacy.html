@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — NotchGlow: Dynamic Notch Pill (Huawei AppGallery)</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 820px; margin: 32px auto; padding: 0 20px; line-height: 1.65; color: #1e293b; background: #f8fafc; }
+    .card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 28px 30px; box-shadow: 0 4px 16px rgba(15,23,42,.05); }
+    h1 { font-size: 1.65rem; color: #0f172a; margin-top: 0; }
+    h2 { font-size: 1.12rem; color: #312e81; margin-top: 24px; border-bottom: 1px solid #e2e8f0; padding-bottom: 6px; }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 0.94rem; }
+    th, td { text-align: left; padding: 9px 10px; border: 1px solid #e2e8f0; vertical-align: top; }
+    th { background: #eef2ff; color: #1e1b4b; }
+    code { background: #f1f5f9; padding: 2px 5px; border-radius: 4px; font-size: 0.88em; }
+    .meta { color: #475569; font-size: 0.93rem; margin-bottom: 18px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Privacy Policy — NotchGlow: Dynamic Notch Pill</h1>
+    <p class="meta">
+      <strong>Package Name:</strong> <code>com.n2tstudio.notchglow.pillhw</code><br>
+      <strong>Platform:</strong> Huawei AppGallery (HMS-only Android build)<br>
+      <strong>Developer / Publisher:</strong> N2T Studio<br>
+      <strong>Website:</strong> <a href="https://n2tvn.com">https://n2tvn.com</a><br>
+      <strong>Contact Email:</strong> <a href="mailto:tuannguyen.n2t@gmail.com">tuannguyen.n2t@gmail.com</a><br>
+      <strong>Effective Date:</strong> December 8, 2026
+    </p>
+
+    <h2>1. Overview &amp; On-Device Privacy</h2>
+    <p><strong>NotchGlow: Dynamic Notch Pill</strong> turns your phone's top camera cutout area into a customizable neon capsule showing live charging progress, media playback controls, focus countdown timers, and optional notification previews. No account registration or sign-in is required. All rendering, calibration preferences, and optional notification previews are processed <strong>100% locally on your device</strong> and are never uploaded, sold, or shared by N2T Studio.</p>
+
+    <h2>2. Permissions Used (Matches APK Manifest)</h2>
+    <table>
+      <tr><th>Permission</th><th>Purpose</th></tr>
+      <tr><td><code>android.permission.SYSTEM_ALERT_WINDOW</code></td><td>Draws the customizable dynamic notch pill overlay around your top camera cutout across apps when enabled by you.</td></tr>
+      <tr><td><code>android.permission.FOREGROUND_SERVICE</code> &amp; <code>FOREGROUND_SERVICE_SPECIAL_USE</code></td><td>Keeps the active dynamic pill overlay running reliably with a persistent status notification and quick Stop button.</td></tr>
+      <tr><td><code>android.permission.POST_NOTIFICATIONS</code></td><td>Displays the ongoing foreground service notification so you can stop or open NotchGlow anytime (Android 13+).</td></tr>
+      <tr><td><code>android.permission.BIND_NOTIFICATION_LISTENER_SERVICE</code> <em>(Optional)</em></td><td>Reads incoming notification titles/snippets strictly on-device to show brief pill previews only if you explicitly enable Notification Access in system Settings. Never stored or transmitted.</td></tr>
+      <tr><td><code>android.permission.VIBRATE</code></td><td>Delivers optional tactile haptic feedback when tapping pill controls or toggling settings. Controlled by the in-app Haptic switch.</td></tr>
+      <tr><td><code>android.permission.INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code></td><td>Checks lightweight remote app update notices and optional remote advertising configuration from <code>n2tvn.com</code>.</td></tr>
+    </table>
+
+    <h2>3. Optional Advertising SDK (Yandex Mobile Ads)</h2>
+    <p>This Huawei AppGallery build does <strong>not</strong> include Google Mobile Services, Google AdMob, or <code>AD_ID</code>. It integrates the optional <strong>Yandex Mobile Ads SDK</strong>, which is controlled remotely and may remain disabled. When enabled in the future, Yandex may process technical signals (such as coarse network/device parameters and interaction telemetry) in accordance with the <a href="https://yandex.com/legal/confidential/" rel="noopener">Yandex Privacy Policy</a>.</p>
+
+    <h2>4. Voluntary In-App Feedback</h2>
+    <p>If you choose to submit a suggestion or bug report using the optional <em>Send Feedback</em> option in Settings, only the message you type, app version, device model/OS level, and store identifier (<code>huawei</code>) are sent so we can diagnose and improve the app.</p>
+
+    <h2>5. Data Storage, Retention &amp; Deletion</h2>
+    <p>Style selections, unlocked presets, focus timer settings, and notch calibration coordinates are stored solely in private local app storage (<code>SharedPreferences</code>). Clearing app data or uninstalling the app deletes all local data immediately.</p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>This utility app is not directed to children under 13 (or the equivalent minimum age in your jurisdiction), and we do not knowingly collect personal data from children.</p>
+
+    <h2>7. Changes &amp; Contact</h2>
+    <p>We may update this policy if app features or legal requirements change. For any privacy questions or data deletion inquiries, contact <a href="mailto:tuannguyen.n2t@gmail.com">tuannguyen.n2t@gmail.com</a> or visit <a href="https://n2tvn.com">https://n2tvn.com</a>.</p>
+  </div>
+</body>
+</html>
