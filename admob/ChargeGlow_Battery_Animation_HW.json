@@ -5,9 +5,9 @@
   "interstitialFreq": 5,
   "vip_lock_enabled": true,
   "feedback_url": "",
-  "yandexAppOpenAdId": "",
-  "yandexBannerAdId": "",
-  "yandexInterAdId": "",
-  "yandexNativeAdId": "",
-  "yandexRewardAdId": ""
+  "yandexAppOpenAdId": "R-M-20616775-5",
+  "yandexBannerAdId": "R-M-20616775-1",
+  "yandexInterAdId": "R-M-20616775-2",
+  "yandexNativeAdId": "R-M-20616775-3",
+  "yandexRewardAdId": "R-M-20616775-4"
 }
