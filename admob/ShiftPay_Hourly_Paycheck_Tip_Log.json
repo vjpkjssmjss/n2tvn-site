@@ -1,7 +1,7 @@
 {
   "appName": "ShiftPay: Hourly Paycheck & Tip Log",
   "packageName": "com.n2tstudio.shiftpay.paycheck",
-  "versionCode": 3,
+  "versionCode": 4,
   "NavigationLink": "0",
   "admob_network": "0",
   "interstitialFreq": 5,
