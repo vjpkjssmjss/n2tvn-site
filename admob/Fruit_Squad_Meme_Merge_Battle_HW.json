@@ -1,0 +1,14 @@
+{
+  "app_name": "Fruit Squad: Meme Merge Battle",
+  "package": "com.n2tstudio.fruitsquad.mergehw",
+  "store": "huawei",
+  "versionCode": 1,
+  "NavigationLink": "0",
+  "yandex_network": "0",
+  "interstitialFreq": 5,
+  "yandexAppOpenAdId": "",
+  "yandexBannerAdId": "",
+  "yandexInterAdId": "",
+  "yandexNativeAdId": "",
+  "yandexRewardAdId": ""
+}
