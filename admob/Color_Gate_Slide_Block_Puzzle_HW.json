@@ -1,7 +1,7 @@
 {
   "versionCode": 1,
   "NavigationLink": "0",
-  "yandex_network": "0",
+  "yandex_network": "yandex",
   "interstitialFreq": 5,
   "feedback_url": "",
   "yandexAppOpenAdId": "R-M-20616759-5",
