@@ -2,16 +2,13 @@
   "appName": "DebtPay: Snowball Payoff Plan",
   "packageName": "com.n2tstudio.debtpay.snowball",
   "versionCode": 1,
-  "forceUpdate": false,
   "NavigationLink": "0",
   "admob_network": "0",
   "interstitialFreq": 5,
-  "admob": {
-    "appId": "",
-    "bannerId": "",
-    "interstitialId": "",
-    "appOpenId": "",
-    "nativeId": "",
-    "rewardedId": ""
-  }
+  "admobAppOpenAdId": "",
+  "admobBannerAdId": "",
+  "admobInterAdId": "",
+  "admobNativeAdId": "",
+  "admobRewardAdId": "",
+  "feedback_url": ""
 }
