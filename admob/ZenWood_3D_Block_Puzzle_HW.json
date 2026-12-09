@@ -1,0 +1,14 @@
+{
+  "app_name": "ZenWood 3D: Block Puzzle",
+  "package": "com.n2tstudio.zenwood3d.blockhw",
+  "store": "huawei",
+  "versionCode": 1,
+  "NavigationLink": "0",
+  "yandex_network": "0",
+  "interstitialFreq": 5,
+  "yandexAppOpenAdId": "",
+  "yandexBannerAdId": "",
+  "yandexInterAdId": "",
+  "yandexNativeAdId": "",
+  "yandexRewardAdId": ""
+}
