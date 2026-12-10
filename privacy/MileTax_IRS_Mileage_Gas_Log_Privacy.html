@@ -16,15 +16,17 @@
 <body>
 <div class="card">
   <h1>Privacy Policy — MileTax: IRS Mileage &amp; Gas Log</h1>
-  <p class="meta">Package: <code>com.n2tstudio.miletax.mileage</code> · Effective Date: December 9, 2026<br>
+  <p class="meta">Package: <code>com.n2tstudio.miletax.mileage</code> · Effective Date: December 10, 2026<br>
   Developer: <strong>BINH MINH INVESTMENT AND DEVELOPMENT GROUP COMPANY LIMITED</strong> (N2T Studio)</p>
 
   <h2>1. 100% Offline &amp; Zero Account Login</h2>
-  <p>MileTax: IRS Mileage &amp; Gas Log operates completely offline without requiring user registration, cloud accounts, or banking credentials. All mileage trips, odometer readings, gas fill-ups, vehicle profiles, notes, and IRS tax summaries are stored exclusively in local storage on your Android device.</p>
+  <p>MileTax: IRS Mileage &amp; Gas Log operates completely offline without requiring user registration, cloud accounts, or banking credentials. All mileage trips, odometer readings, gas fill-ups, receipt photos, vehicle profiles, notes, and IRS tax summaries are stored exclusively in local storage on your Android device.</p>
 
   <h2>2. Permissions &amp; Data Usage</h2>
   <ul>
-    <li><strong>Location (<code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code> — Optional, Foreground Only):</strong> Used solely while you actively start the Live GPS Trip Tracker inside the app to calculate trip distance locally on your device. MileTax does <em>not</em> request background location and never transmits or stores your GPS coordinates on external servers. Manual odometer and distance entry work 100% even if location permission is denied.</li>
+    <li><strong>Location (<code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code> — Optional, Foreground Only):</strong> Used solely while you actively start the Live GPS Trip Tracker inside the app to calculate trip distance and display your live route trace locally on your device. MileTax does <em>not</em> request background location and never transmits or stores your GPS coordinates on external servers. Manual odometer and distance entry work 100% even if location permission is denied.</li>
+    <li><strong>Receipt Photo Vault (On-Device Storage):</strong> Receipt photos captured with the system camera or chosen from your gallery are compressed and saved locally inside the app's private storage solely for your own IRS expense records and PDF audit exports.</li>
+    <li><strong>Biometric Unlock (<code>USE_BIOMETRIC</code> — Optional):</strong> Used locally via Android BiometricPrompt only if you enable App Lock in Settings to protect your private mileage and tax vault. MileTax never collects, reads, or transmits biometric data.</li>
     <li><strong>Notifications (<code>POST_NOTIFICATIONS</code> — Optional):</strong> Used to send local daily reminders to log deductible trips.</li>
     <li><strong>Boot Completed (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> Restores your locally scheduled daily reminder after restarting your phone.</li>
     <li><strong>Vibration (<code>VIBRATE</code>):</strong> Provides optional tactile haptic feedback for controls.</li>
