@@ -22,18 +22,19 @@
   <div class="meta">
     <b>Application:</b> SubGuard: Subscription &amp; Bill Tracker (<code>com.n2tstudio.subguard.finance</code>)<br>
     <b>Developer:</b> N2T Studio / BINH MINH INVESTMENT AND DEVELOPMENT GROUP COMPANY LIMITED<br>
-    <b>Effective Date:</b> December 9, 2026
+    <b>Effective Date:</b> December 10, 2026
   </div>
   <p>We take your financial privacy seriously. This Privacy Policy explains how <b>SubGuard: Subscription &amp; Bill Tracker</b> operates, what permissions it uses, how your local records are handled, and how third-party advertising services may process technical identifiers when enabled.</p>
 
   <h2>1. 100% Offline-First Design &amp; No Bank Login</h2>
-  <p>SubGuard helps you track recurring subscriptions, free-trial expirations, bi-weekly paycheck reserves, spending charts, and local PDF/CSV reports. All core features work completely offline on your device.</p>
-  <p>The application requires <b>no account registration, no cloud sync, and no bank or credit card login</b>. Every subscription name, price, renewal date, optional card last-4 note, paycheck budget, theme, and currency preference is stored strictly locally on your Android device (<code>SharedPreferences</code>). Exported PDF reports, CSV spreadsheets, and JSON backups are generated locally and saved only when you explicitly request an export.</p>
+  <p>SubGuard helps you track recurring subscriptions, free-trial expirations, bi-weekly paycheck reserves, multi-currency totals, payment history, spending charts, and local PDF/CSV reports. All core features work completely offline on your device.</p>
+  <p>The application requires <b>no account registration, no cloud sync, and no bank or credit card login</b>. Every subscription name, price, currency, renewal date, optional card last-4 note, paycheck budget, theme, PIN lock hash, and currency preference is stored strictly locally on your Android device (<code>SharedPreferences</code>). Exported PDF reports, CSV spreadsheets, and JSON backups are generated locally and saved only when you explicitly request an export.</p>
 
   <h2>2. Permissions &amp; On-Device Usage</h2>
   <ul>
     <li><b>Notifications — Optional (<code>POST_NOTIFICATIONS</code>):</b> Requested only when you enable or test local bill renewal and free-trial expiration reminders. Used strictly to deliver on-device reminder alerts.</li>
     <li><b>Restore Local Reminders After Reboot (<code>RECEIVE_BOOT_COMPLETED</code>):</b> Used strictly to reschedule your locally configured bill and trial reminders after your phone restarts or changes time zone.</li>
+    <li><b>Biometric App Lock — Optional (<code>USE_BIOMETRIC</code>):</b> Used strictly on-device via the Android system <code>BiometricPrompt</code> when you enable App Lock to protect your subscription and bill records. No biometric template or credential is ever stored or transmitted by SubGuard.</li>
     <li><b>Vibration / Haptics (<code>VIBRATE</code>):</b> Used strictly for subtle tactile feedback on interface controls and saved actions.</li>
     <li><b>Internet &amp; Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</b> Used over encrypted HTTPS to check optional app version updates, fetch remote configuration, submit voluntary in-app feedback, and load advertisements when remote ads are enabled.</li>
     <li><b>Advertising ID (<code>com.google.android.gms.permission.AD_ID</code>):</b> Used by Google AdMob (with Google UMP GDPR consent where required) strictly for advertising delivery, measurement, and personalization choices when remote ads are enabled.</li>
