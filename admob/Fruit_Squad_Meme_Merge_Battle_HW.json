@@ -4,11 +4,11 @@
   "store": "huawei",
   "versionCode": 1,
   "NavigationLink": "0",
-  "yandex_network": "0",
+  "yandex_network": "yandex",
   "interstitialFreq": 5,
-  "yandexAppOpenAdId": "",
-  "yandexBannerAdId": "",
-  "yandexInterAdId": "",
-  "yandexNativeAdId": "",
-  "yandexRewardAdId": ""
+  "yandexAppOpenAdId": "R-M-20635318-1",
+  "yandexBannerAdId": "R-M-20635318-2",
+  "yandexInterAdId": "R-M-20635318-3",
+  "yandexNativeAdId": "R-M-20635318-4",
+  "yandexRewardAdId": "R-M-20635318-5"
 }
