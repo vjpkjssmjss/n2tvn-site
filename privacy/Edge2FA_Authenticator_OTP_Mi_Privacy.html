@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Edge2FA: 2FA Authenticator &amp; OTP</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 820px; margin: 36px auto; padding: 0 20px 48px; line-height: 1.65; color: #0f172a; background: #f2f6fa; }
+  .box { background: #ffffff; border: 1px solid #d7e2ee; border-radius: 16px; padding: 30px; box-shadow: 0 4px 18px rgba(15,23,42,0.06); }
+  h1 { font-size: 26px; color: #0f172a; margin-top: 0; }
+  h2 { font-size: 18px; color: #1d4ed8; margin-top: 26px; border-bottom: 1px solid #e2e8f0; padding-bottom: 6px; }
+  .meta { color: #475569; font-size: 13px; margin-bottom: 18px; }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 8px; }
+  a { color: #1d4ed8; }
+  code { background: #f1f5f9; padding: 1px 5px; border-radius: 4px; font-size: 92%; }
+</style>
+</head>
+<body>
+<div class="box">
+  <h1>Privacy Policy</h1>
+  <div class="meta">
+    <b>Application:</b> Edge2FA: 2FA Authenticator &amp; OTP (<code>com.n2tstudio.edge2fa.otp</code>)<br>
+    <b>Developer:</b> FOUR SEASONS VIET NAM IMPORT EXPORT LIMITED COMPANY (N2T Studio)<br>
+    <b>Effective Date:</b> December 11, 2026
+  </div>
+  <p>Your account security and privacy come first. This Privacy Policy explains how <b>Edge2FA: 2FA Authenticator &amp; OTP</b> generates verification codes offline, what optional permissions it uses, how your local vault and encrypted backups are handled, and how third-party advertising services operate when enabled.</p>
+
+  <h2>1. 100% Offline-First 2FA Vault &amp; Zero Cloud Sync</h2>
+  <p>Edge2FA computes all RFC 6238 / RFC 4226 Time-Based One-Time Passwords (TOTP — SHA1, SHA256, SHA512, 6 or 8 digits) strictly on your Android device without requiring an internet connection or developer account login.</p>
+  <p>Your Base32 secret keys, issuer names, account labels, edge-pin selections, and optional Vault PIN hash are stored exclusively in local device storage with Android cloud auto-backup disabled (<code>allowBackup="false"</code>). We <b>never</b> upload, log, or synchronize your 2FA secrets to any external server.</p>
+
+  <h2>2. Permissions &amp; On-Device Usage</h2>
+  <ul>
+    <li><b>Camera — Optional (<code>CAMERA</code>):</b> Used strictly on-device when you explicitly open the QR scanner to read <code>otpauth://</code> or <code>otpauth-migration://</code> setup codes. Camera frames are never saved or transmitted. You can also add accounts manually or from a photo you pick in your gallery without granting Camera access.</li>
+    <li><b>Display Over Other Apps — Optional (<code>SYSTEM_ALERT_WINDOW</code>):</b> Used strictly when you enable the optional <i>Floating Swipe-Edge OTP Handle</i> so you can slide out your pinned 2FA codes over active login screens and copy them with one tap. The overlay never reads, captures, or inspects screen content from other apps.</li>
+    <li><b>Foreground Service &amp; Notifications — Optional (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_SPECIAL_USE</code>, <code>POST_NOTIFICATIONS</code>):</b> Used strictly while you keep the optional Floating Swipe-Edge OTP Handle active, as required by Android to show a transparent status notification with an instant stop control. Stopping the handle immediately ends the service.</li>
+    <li><b>Vibration / Haptics (<code>VIBRATE</code>):</b> Used strictly for optional tactile confirmation when copying OTP codes (toggleable anytime in Settings).</li>
+    <li><b>Internet &amp; Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</b> Used over encrypted HTTPS only to check optional app updates, fetch remote configuration, transmit voluntary in-app feedback, and load advertisements when remote ads are enabled.</li>
+    <li><b>Advertising ID (<code>com.google.android.gms.permission.AD_ID</code>):</b> Used by Google AdMob (with Google UMP GDPR consent where required) strictly for ad delivery, measurement, and privacy choices when remote ads are enabled.</li>
+    <li><b>Zero Unrelated Personal Data Access:</b> Edge2FA does <b>not</b> access your contacts, SMS messages, call logs, microphone, or GPS location.</li>
+  </ul>
+
+  <h2>3. Encrypted Local Backups &amp; Clipboard Safety</h2>
+  <p>When you choose to export a vault backup (<code>.e2fa</code>), your accounts are encrypted locally on your device using <b>AES-256-GCM</b> derived from your own passphrase (PBKDF2-HMAC-SHA256). When you copy an OTP code, Edge2FA marks clipboard entries as sensitive on Android 13+ (<code>EXTRA_IS_SENSITIVE</code>) to hide codes from keyboard overlays and supports optional automatic clipboard clearing.</p>
+
+  <h2>4. Third-Party Advertising (Google AdMob &amp; UMP GDPR)</h2>
+  <p>To keep the application free, Edge2FA may display advertisements provided by <b>Google AdMob</b> when enabled via remote configuration. In applicable regions (EEA, UK, and Switzerland), privacy consent is gathered through Google's <b>User Messaging Platform (UMP)</b> before ad initialization, and you may review your choices anytime in Settings. Google may process technical identifiers such as the Android Advertising ID (<code>AD_ID</code>), approximate IP-based region, and diagnostic signals as described in <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
+
+  <h2>5. Optional In-App Feedback (Zero PII)</h2>
+  <p>If you voluntarily submit feedback or report an issue inside Settings or the in-app rating sheet, only the message you type and anonymous technical metadata (app package, version, device model, Android SDK level, language locale, timestamp) are transmitted to help improve the app. No 2FA secrets, email addresses, or personal identifiers are ever included.</p>
+
+  <h2>6. Children's Privacy</h2>
+  <p>Edge2FA is a general-audience account security utility not directed to children under 13 years of age. We do not knowingly collect personal information from children.</p>
+
+  <h2>7. Data Deletion &amp; Contact</h2>
+  <p>Because all 2FA keys reside exclusively on your device, deleting accounts inside the app, clearing app storage, or uninstalling Edge2FA permanently erases all stored secrets. For support or privacy inquiries, contact: <a href="mailto:info@san-wa-jp.com">info@san-wa-jp.com</a> | Website: <a href="https://n2tvn.com">https://n2tvn.com</a>.</p>
+</div>
+</body>
+</html>
