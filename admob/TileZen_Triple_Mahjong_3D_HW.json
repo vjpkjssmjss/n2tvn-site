@@ -1,0 +1,15 @@
+{
+  "app_name": "TileZen: Triple Mahjong 3D",
+  "package": "com.n2tstudio.tilezen.mahjonghw",
+  "store": "huawei",
+  "versionCode": 1,
+  "NavigationLink": "0",
+  "yandex_network": "0",
+  "interstitialFreq": 5,
+  "feedback_url": "",
+  "yandexAppOpenAdId": "",
+  "yandexBannerAdId": "",
+  "yandexInterAdId": "",
+  "yandexNativeAdId": "",
+  "yandexRewardAdId": ""
+}
