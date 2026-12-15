@@ -1,9 +1,9 @@
 [
   {
     "admob_network": "0",
-    "admobBannerAdId": "",
-    "admobInterAdId": "",
-    "admobRewardAdId": "",
+    "admobBannerAdId": "ca-app-pub-2410838578391190/9363604563",
+    "admobInterAdId": "ca-app-pub-2410838578391190/2798196213",
+    "admobRewardAdId": "ca-app-pub-2410838578391190/9172032877",
     "interstitialFreq": 5,
     "versionCode": 1,
     "NavigationLink": "0"
