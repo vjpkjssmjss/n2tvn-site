@@ -3,10 +3,10 @@
   "NavigationLink": "0",
   "admob_network": "0",
   "interstitialFreq": 5,
-  "admobAppId": "",
-  "admobAppOpenAdId": "",
-  "admobBannerAdId": "",
-  "admobInterAdId": "",
-  "admobNativeAdId": "",
-  "admobRewardAdId": ""
+  "admobAppId": "ca-app-pub-2410838578391190~9805217025",
+  "admobAppOpenAdId": "ca-app-pub-2410838578391190/5786080967",
+  "admobBannerAdId": "ca-app-pub-2410838578391190/9702797758",
+  "admobInterAdId": "ca-app-pub-2410838578391190/7179053683",
+  "admobNativeAdId": "ca-app-pub-2410838578391190/7076634417",
+  "admobRewardAdId": "ca-app-pub-2410838578391190/5865972018"
 }
