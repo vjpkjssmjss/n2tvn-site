@@ -17,7 +17,7 @@
 <body>
 <div class="box">
   <h1>Privacy Policy — VoltPulse: Battery Health &amp; Charge Alarm</h1>
-  <div class="meta">Package: <code>com.n2tstudio.voltpulse.battery</code> · Developer: N2T Studio (BINH MINH INVESTMENT AND DEVELOPMENT GROUP COMPANY LIMITED) · Effective Date: December 6, 2026</div>
+  <div class="meta">Package: <code>com.n2tstudio.voltpulse.battery</code> · Developer: N2T Studio (BINH MINH INVESTMENT AND DEVELOPMENT GROUP COMPANY LIMITED) · Effective Date: December 15, 2026</div>
   <p>N2T Studio built <strong>VoltPulse: Battery Health &amp; Charge Alarm</strong> as a free, local-first battery monitor, charging speed meter, and full-charge / overheat alarm utility for Android devices. This Privacy Policy describes how data is handled.</p>
   <h2>1. 100% Local Battery Telemetry</h2>
   <p>All hardware battery readings (charge level, current in mA, wattage, voltage in mV, temperature, health status, charging history logs, and alarm thresholds) are read strictly on-device via standard Android <code>BatteryManager</code> APIs and stored locally on your phone. VoltPulse requires no account login and never collects or uploads battery logs, personal files, contacts, location, camera, or microphone data.</p>
@@ -28,6 +28,7 @@
     <li><code>POST_NOTIFICATIONS</code> (Optional, Android 13+): Used to show your active live charging status notification and full-charge / low-battery / overheat alerts when you enable Charge Guard. You may deny this permission and still use the in-app monitor normally.</li>
     <li><code>FOREGROUND_SERVICE</code> &amp; <code>FOREGROUND_SERVICE_SPECIAL_USE</code>: Used strictly when you explicitly turn on <strong>Charge Guard</strong> so the persistent charging monitor can sound your chosen full-charge or overheat alarm reliably while the screen is off.</li>
     <li><code>VIBRATE</code> &amp; <code>WAKE_LOCK</code>: Used solely to trigger vibration/sound notifications cleanly when your configured battery alarm threshold is reached.</li>
+    <li><code>com.samsung.android.iap.permission.BILLING</code>: Used solely to process optional Samsung Galaxy Store In-App Purchases (one-time <strong>Remove Ads</strong> / <strong>VIP Lifetime Pass</strong> and optional auto-renewing monthly <strong>VIP Monthly Pass</strong>) securely via Samsung Checkout. All payment details are handled strictly by Samsung; monthly subscriptions may be managed or canceled anytime in <em>Galaxy Store &rarr; Menu &rarr; Subscriptions</em>.</li>
   </ul>
   <h2>3. Third-Party Advertising &amp; GDPR / EEA Consent</h2>
   <p>We integrate <strong>Google AdMob</strong> and Google's User Messaging Platform (UMP) SDK to request consent in applicable regions (EEA/UK/Switzerland). Learn more at <a href="https://policies.google.com/privacy" target="_blank">Google Privacy &amp; Terms</a>.</p>
