@@ -31,7 +31,7 @@
 
     <h2>2. Permissions Explained</h2>
     <ul>
-      <li><strong>Display Over Other Apps (<code>SYSTEM_ALERT_WINDOW</code>):</strong> Required solely to render your chosen custom Emoji Battery &amp; Status Bar overlay along the top edge of your screen while you use other apps.</li>
+      <li><strong>Accessibility Service (<code>BIND_ACCESSIBILITY_SERVICE</code> / <code>TYPE_ACCESSIBILITY_OVERLAY</code>) &amp; Display Over Other Apps (<code>SYSTEM_ALERT_WINDOW</code>):</strong> Used strictly and exclusively to render your chosen custom Emoji Battery &amp; Status Bar cleanly over Android's top system status bar (aligned around the camera cutout with zero double bars) while you use other apps. Runs 100% on-device — StatusGlow never reads screen text, passwords, notifications, or personal activity, and never transmits any screen data.</li>
       <li><strong>Foreground Service (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_SPECIAL_USE</code>) &amp; Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Used strictly to keep the live status bar overlay responsive and show real-time battery status with a transparent ongoing notification whenever you enable the overlay.</li>
       <li><strong>Vibration (<code>VIBRATE</code>):</strong> Used strictly for optional tactile haptic feedback when customizing styles or triggering status bar gestures.</li>
       <li><strong>Internet &amp; Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used over HTTPS to check optional app updates, read remote ad configuration, display Wi-Fi/network icon states on the custom status bar, and load Google AdMob ads when enabled.</li>
