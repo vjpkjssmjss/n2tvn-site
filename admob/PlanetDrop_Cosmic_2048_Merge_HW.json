@@ -1,0 +1,15 @@
+{
+  "app_name": "PlanetDrop: Cosmic 2048 Merge",
+  "package": "com.n2tstudio.planetdrop.mergehw",
+  "store": "huawei",
+  "versionCode": 1,
+  "NavigationLink": "0",
+  "yandex_network": "0",
+  "interstitialFreq": 5,
+  "feedback_url": "https://n2tvn.com/admob/feedback_config.json",
+  "yandexAppOpenAdId": "",
+  "yandexBannerAdId": "",
+  "yandexInterAdId": "",
+  "yandexNativeAdId": "",
+  "yandexRewardAdId": ""
+}
