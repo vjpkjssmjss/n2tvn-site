@@ -5,7 +5,7 @@
     "admobBannerAdId": "ca-app-pub-2410838578391190/7885506019",
     "admobInterAdId": "ca-app-pub-2410838578391190/3174290727",
     "admobNativeAdId": "ca-app-pub-2410838578391190/4684627601",
-    "interstitialFreq": 5,
+    "interstitialFreq": 3,
     "versionCode": 2,
     "NavigationLink": "0"
   }

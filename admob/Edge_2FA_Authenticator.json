@@ -11,7 +11,7 @@
     "yandexInterAdId": "",
     "yandexNativeAdId": "",
     "yandexRewardAdId": "",
-    "interstitialFreq": 5,
+    "interstitialFreq": 3,
     "versionCode": 1,
     "NavigationLink": "0"
   }

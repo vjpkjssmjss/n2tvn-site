@@ -2,7 +2,7 @@
   "versionCode": 1,
   "NavigationLink": "0",
   "admob_network": "admob",
-  "interstitialFreq": 5,
+  "interstitialFreq": 3,
   "admobAppId": "ca-app-pub-2410838578391190~4253336003",
   "admobAppOpenAdId": "ca-app-pub-2410838578391190/1627172665",
   "admobBannerAdId": "ca-app-pub-2410838578391190/5837880413",
