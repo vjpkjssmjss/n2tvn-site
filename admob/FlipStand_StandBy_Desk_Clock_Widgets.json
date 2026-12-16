@@ -1,7 +1,7 @@
 {
   "versionCode": 1,
   "NavigationLink": "0",
-  "admob_network": "0",
+  "admob_network": "admob",
   "interstitialFreq": 5,
   "admobAppId": "ca-app-pub-2410838578391190~9467948328",
   "admobAppOpenAdId": "ca-app-pub-2410838578391190/8154866658",
