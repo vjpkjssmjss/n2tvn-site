@@ -1,10 +1,11 @@
 [
   {
     "admob_network": "0",
-    "admobAppOpenAdId": "",
-    "admobBannerAdId": "",
-    "admobInterAdId": "",
-    "admobNativeAdId": "",
+    "admobAppOpenAdId": "ca-app-pub-2410838578391190/3730385961",
+    "admobBannerAdId": "ca-app-pub-2410838578391190/6888187298",
+    "admobInterAdId": "ca-app-pub-2410838578391190/4851895946",
+    "admobNativeAdId": "ca-app-pub-2410838578391190/3387925981",
+    "admobRewardedAdId": "ca-app-pub-2410838578391190/8200114015",
     "interstitialFreq": 5,
     "versionCode": 1,
     "NavigationLink": "0",
