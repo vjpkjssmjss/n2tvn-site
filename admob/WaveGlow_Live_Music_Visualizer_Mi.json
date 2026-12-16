@@ -1,0 +1,16 @@
+{
+  "app_name": "Music Visualizer - WaveGlow",
+  "package_name": "com.n2tstudio.waveglow.musicmi",
+  "store": "xiaomi",
+  "admob_network": "0",
+  "admobAppId": "ca-app-pub-2410838578391190~4245838393",
+  "admobAppOpenAdId": "ca-app-pub-2410838578391190/8475893294",
+  "admobBannerAdId": "ca-app-pub-2410838578391190/1238374984",
+  "admobInterAdId": "ca-app-pub-2410838578391190/1573416900",
+  "admobNativeAdId": "ca-app-pub-2410838578391190/9911071920",
+  "admobRewardAdId": "ca-app-pub-2410838578391190/9046738937",
+  "interstitialFreq": 5,
+  "versionCode": 1,
+  "NavigationLink": "0",
+  "feedback_url": ""
+}
