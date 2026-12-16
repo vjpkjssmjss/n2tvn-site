@@ -1,0 +1,19 @@
+[
+  {
+    "app_name": "Voice Recorder - VoxStudio",
+    "package_name": "com.n2tstudio.voxstudio.recmi",
+    "store": "xiaomi",
+    "admob_network": "0",
+    "admobAppId": "ca-app-pub-2410838578391190~2242491583",
+    "admobAppOpenAdId": "ca-app-pub-2410838578391190/3441866490",
+    "admobBannerAdId": "ca-app-pub-2410838578391190/1805351198",
+    "admobInterAdId": "ca-app-pub-2410838578391190/9833895359",
+    "admobNativeAdId": "ca-app-pub-2410838578391190/6866106185",
+    "admobRewardedAdId": "ca-app-pub-2410838578391190/3364001568",
+    "admobRewardAdId": "ca-app-pub-2410838578391190/3364001568",
+    "interstitialFreq": 5,
+    "versionCode": 1,
+    "NavigationLink": "0",
+    "feedback_url": ""
+  }
+]
