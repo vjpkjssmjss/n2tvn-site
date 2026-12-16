@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — AppRule: Per-App Auto Settings</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.65; color: #0f1f18; background: #f7faf8; margin: 0; padding: 24px 16px; }
+    .container { max-width: 780px; margin: 0 auto; background: #ffffff; border-radius: 18px; padding: 32px 28px; border: 1px solid #d8eae0; }
+    h1 { font-size: 26px; margin-top: 0; color: #0f1f18; }
+    h2 { font-size: 18px; margin-top: 26px; color: #059669; }
+    p, li { font-size: 15px; color: #334e41; }
+    .meta { font-size: 13px; color: #4a6357; margin-bottom: 20px; }
+    code { background: #ecf5f0; padding: 2px 6px; border-radius: 6px; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Privacy Policy</h1>
+    <div class="meta">
+      <strong>Application:</strong> AppRule: Per-App Auto Settings<br />
+      <strong>Package Name:</strong> <code>com.n2tstudio.apprule.automation</code><br />
+      <strong>Developer / Publisher:</strong> BINH MINH INVESTMENT AND DEVELOPMENT GROUP COMPANY LIMITED<br />
+      <strong>Effective Date:</strong> December 17, 2026
+    </div>
+
+    <p>This Privacy Policy explains how <strong>AppRule: Per-App Auto Settings</strong> handles information when you install and use our Android application distributed via Samsung Galaxy Store.</p>
+
+    <h2>1. On-Device Automation &amp; Local Processing</h2>
+    <p>All app detection, per-app rule execution, and baseline snapshot restoration run <strong>100% locally on your device</strong>:</p>
+    <ul>
+      <li><strong>Foreground App Detection (<code>PACKAGE_USAGE_STATS</code>):</strong> Used strictly on-device via Android <code>UsageStatsManager</code> to detect which app package is currently in the foreground so your configured rules apply automatically and revert when you exit. Your app usage history is never recorded, stored externally, or uploaded.</li>
+      <li><strong>System Settings Automation (<code>WRITE_SETTINGS</code>):</strong> Used solely to adjust screen rotation, screen-off timeout, and display brightness according to rules you configure, and to restore your previous baseline snapshot on exit.</li>
+      <li><strong>Audio Volume Rules:</strong> Adjusts local media and ringtone streams via <code>AudioManager</code> and restores your prior baseline levels automatically.</li>
+      <li><strong>Installed App List:</strong> Standard Android launcher intent query used solely on-device to display your installed apps in the rule picker and match smart 1-tap presets.</li>
+    </ul>
+
+    <h2>2. Advertising &amp; Third-Party SDKs</h2>
+    <p>To keep the application free of charge, we integrate <strong>Google AdMob</strong> (<code>com.google.android.gms:play-services-ads</code>) and <strong>Google User Messaging Platform (UMP)</strong> for EEA/UK consent management. When enabled, Google AdMob may process limited technical identifiers, including the Android Advertising ID (<code>com.google.android.gms.permission.AD_ID</code>), coarse Country/Region information, device diagnostics, and ad interaction metrics in accordance with Google's Privacy Policy.</p>
+
+    <h2>3. Permissions Explained</h2>
+    <ul>
+      <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>: Used for remote configuration checks, update notices, consent status checks, and advertisements.</li>
+      <li><code>com.google.android.gms.permission.AD_ID</code>: Used by Google AdMob for ad delivery and frequency capping.</li>
+      <li><code>PACKAGE_USAGE_STATS</code> (Usage Access): Optional user-granted permission strictly required to recognize the active foreground app package for per-app automation.</li>
+      <li><code>WRITE_SETTINGS</code> (Modify System Settings): Optional user-granted permission strictly required to apply and restore screen rotation, timeout, and brightness.</li>
+      <li><code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_SPECIAL_USE</code> &amp; <code>POST_NOTIFICATIONS</code>: Keeps the background rule monitor reliable and shows a persistent notification with a one-tap Stop button.</li>
+      <li><code>VIBRATE</code>: Used for subtle tactile feedback on switches and controls.</li>
+    </ul>
+
+    <h2>4. Data Retention &amp; Security</h2>
+    <p>Your per-app rules, presets, baseline system snapshots, activity logs, and theme or Country/Region preferences are stored strictly locally inside Android <code>SharedPreferences</code> and are deleted when you uninstall the app. We do not operate user accounts or sell personal data.</p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>This application is a general-audience productivity utility and is not directed to children under the age of 13. We do not knowingly collect personal information from children under 13.</p>
+
+    <h2>6. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy periodically to reflect app improvements or legal requirements. Updates will be posted on this page with an updated effective date.</p>
+
+    <h2>7. Contact Us</h2>
+    <p>If you have any questions or privacy requests regarding <strong>AppRule: Per-App Auto Settings</strong>, please contact:<br />
+      <strong>BINH MINH INVESTMENT AND DEVELOPMENT GROUP COMPANY LIMITED</strong><br />
+      Email: <a href="mailto:congtybinhminh00@gmail.com">congtybinhminh00@gmail.com</a>
+    </p>
+  </div>
+</body>
+</html>
