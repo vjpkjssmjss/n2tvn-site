@@ -1,0 +1,16 @@
+{
+  "app_name": "Emoji Battery - StatusGlow",
+  "package_name": "com.n2tstudio.statusglow.barmi",
+  "store": "xiaomi",
+  "admob_network": "0",
+  "admobAppId": "ca-app-pub-2410838578391190~7782447087",
+  "admobAppOpenAdId": "ca-app-pub-2410838578391190/6209656757",
+  "admobBannerAdId": "ca-app-pub-2410838578391190/2270411749",
+  "admobInterAdId": "ca-app-pub-2410838578391190/6469365412",
+  "admobNativeAdId": "ca-app-pub-2410838578391190/1214324257",
+  "admobRewardAdId": "ca-app-pub-2410838578391190/9334513545",
+  "interstitialFreq": 5,
+  "versionCode": 1,
+  "NavigationLink": "0",
+  "feedback_url": ""
+}
