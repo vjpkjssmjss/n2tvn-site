@@ -1,13 +1,13 @@
 [
   {
     "admob_network": "0",
-    "admobAppOpenAdId": "ca-app-pub-2410838578391190/9584747839",
+    "admobAppOpenAdId": "",
     "admobBannerAdId": "ca-app-pub-2410838578391190/6958584499",
     "admobInterAdId": "ca-app-pub-2410838578391190/5755369378",
     "admobNativeAdId": "",
     "admobRewardAdId": "ca-app-pub-2410838578391190/4442287707",
     "interstitialFreq": 5,
     "versionCode": 6,
-    "NavigationLink": "0"
+    "NavigationLink": "https://apps.samsung.com/appquery/appDetail.as?appId=com.n2tstudio.squadrush.arcade"
   }
 ]
