@@ -1,0 +1,13 @@
+{
+  "admob_network": "0",
+  "admobAppOpenAdId": "",
+  "admobBannerAdId": "",
+  "admobInterAdId": "",
+  "admobNativeAdId": "",
+  "admobRewardAdId": "",
+  "interstitialFreq": 5,
+  "vip_lock_enabled": true,
+  "feedback_url": "",
+  "versionCode": 1,
+  "NavigationLink": "0"
+}
