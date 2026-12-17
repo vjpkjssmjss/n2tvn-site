@@ -21,29 +21,29 @@
       <strong>Application:</strong> Face Draw: Character Maker<br />
       <strong>Package Name:</strong> <code>com.n2tstudio.facedraw.character</code><br />
       <strong>Developer / Publisher:</strong> BINH MINH INVESTMENT AND DEVELOPMENT GROUP COMPANY LIMITED<br />
-      <strong>Effective Date:</strong> December 15, 2026
+      <strong>Effective Date:</strong> December 17, 2026
     </div>
 
     <p>This Privacy Policy explains how <strong>Face Draw: Character Maker</strong> handles information when you install and use our creative character face drawing studio distributed via Samsung Galaxy Store.</p>
 
     <h2>1. Local-First Processing &amp; Storage</h2>
-    <p>All drawings, stickers, speech bubbles, imported gallery photos, smart face-erased images, collectible photo frames, and exported PNG artworks are processed and stored <strong>100% locally on your device</strong>:</p>
+    <p>All character drawings, face stickers, speech bubbles, imported gallery photos, offline AI face auto-fit (BlazeFace LiteRT), smart face-erased images, collectible photo frames, and exported PNG artworks are processed and stored <strong>100% locally on your device</strong>:</p>
     <ul>
       <li><strong>Artwork Gallery:</strong> Saved PNG creations are stored inside your device's local application storage and Pictures folder (<code>Pictures/FaceDrawStudio</code>).</li>
-      <li><strong>Preferences &amp; Progress:</strong> Favorite characters, drawn collection progress, unlocked 3D characters and frames, challenge best scores and streaks, Light/Dark theme, face guide preference, and sound effects settings are stored locally via Android <code>SharedPreferences</code>.</li>
+      <li><strong>Preferences &amp; Progress:</strong> Favorite characters, drawn collection progress, unlocked 3D characters and frames, rewarded video unlock counts, challenge best scores and streaks, Light/Dark theme, face guide preference, and sound effects settings are stored locally via Android <code>SharedPreferences</code>.</li>
     </ul>
     <p>We do not require an account or sign-in, and we never upload, collect, or transmit your personal photos or drawings to any external server.</p>
 
-    <h2>2. Advertising &amp; Remote Configuration</h2>
-    <p>To keep Face Draw: Character Maker free to use, we integrate <strong>Google AdMob</strong> (<code>com.google.android.gms:play-services-ads</code>) and fetch a lightweight remote configuration JSON to manage ad unit identifiers and application update checks. Google AdMob may process technical identifiers including the Android Advertising ID (<code>com.google.android.gms.permission.AD_ID</code>), coarse Country/Region information, device diagnostics, and ad interaction metrics in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
+    <h2>2. Advertising, In-App Purchases &amp; Remote Configuration</h2>
+    <p>To keep Face Draw: Character Maker free to use, we integrate <strong>Google AdMob</strong> (<code>com.google.android.gms:play-services-ads</code>) with <strong>Google UMP GDPR Consent</strong> (<code>com.google.android.ump:user-messaging-platform</code>) where applicable, <strong>Samsung Galaxy Store In-App Purchases</strong> (optional Remove Ads, VIP Monthly Pass, and VIP Lifetime Pass upgrades), and a lightweight remote configuration JSON to manage ad unit identifiers and application update checks. Google AdMob may process technical identifiers including the Android Advertising ID (<code>com.google.android.gms.permission.AD_ID</code>), coarse Country/Region information, device diagnostics, and ad interaction metrics in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. We never collect, view, or store your payment details.</p>
 
     <h2>3. Permissions Explained</h2>
     <ul>
       <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>: Used to fetch remote configuration JSON, verify app update availability, check ad connectivity, and load Google AdMob advertisements.</li>
-      <li><code>com.google.android.gms.permission.AD_ID</code>: Used by Google AdMob for advertising delivery, rewarded unlock fulfillment, and frequency capping.</li>
-      <li><strong>Samsung In-App Purchase Billing (<code>com.samsung.android.iap.permission.BILLING</code>):</strong> Used exclusively by the Samsung Galaxy Store In-App Purchase SDK to securely process and restore optional Remove Ads and VIP Pass upgrades (one-time or monthly subscription). We never collect, view, or store your payment details.</li>
-      <li><code>WRITE_EXTERNAL_STORAGE</code> (Android 9 and lower only): Used solely to save your finished PNG artworks into your device Pictures folder.</li>
-      <li><strong>Android Photo Picker:</strong> Accessed only when you explicitly choose an image from your device to customize its face locally.</li>
+      <li><code>com.google.android.gms.permission.AD_ID</code>: Used by Google AdMob for advertising delivery, tiered rewarded video unlocks, and frequency capping.</li>
+      <li><strong>Samsung In-App Purchase Billing (<code>com.samsung.android.iap.permission.BILLING</code>):</strong> Used exclusively by the Samsung Galaxy Store In-App Purchase SDK (<code>com.samsung.developer:iap:6.5.2</code>) to securely process and restore optional Remove Ads, VIP Monthly Pass (auto-recurring subscription), and VIP Lifetime Pass upgrades. We never collect, view, or store your payment details.</li>
+      <li><strong>Camera &amp; Photo Picker:</strong> Face Draw: Character Maker does <strong>not</strong> request or require the Android <code>CAMERA</code> permission. The system Android Photo Picker is accessed strictly when you explicitly choose an existing picture from your device gallery to customize its face locally.</li>
+      <li><code>WRITE_EXTERNAL_STORAGE</code> (Android 9 / API 28 and lower only): Used solely to save your finished PNG artworks into your device <code>Pictures/FaceDrawStudio</code> folder. On Android 10+, MediaStore scoped storage is used without requiring broad storage permissions.</li>
     </ul>
 
     <h2>4. Data Retention &amp; Deletion</h2>
