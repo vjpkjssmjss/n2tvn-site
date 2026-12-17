@@ -4,12 +4,12 @@
   "store": "huawei",
   "versionCode": 1,
   "NavigationLink": "0",
-  "yandex_network": "0",
+  "yandex_network": "yandex",
   "interstitialFreq": 5,
   "feedback_url": "https://n2tvn.com/admob/feedback_config.json",
-  "yandexAppOpenAdId": "",
-  "yandexBannerAdId": "",
-  "yandexInterAdId": "",
-  "yandexNativeAdId": "",
-  "yandexRewardAdId": ""
+  "yandexAppOpenAdId": "R-M-20683479-2",
+  "yandexBannerAdId": "R-M-20683479-1",
+  "yandexInterAdId": "R-M-20683479-3",
+  "yandexNativeAdId": "R-M-20683479-4",
+  "yandexRewardAdId": "R-M-20683479-5"
 }
