@@ -20,7 +20,7 @@
     <p class="meta">
       <strong>Application:</strong> BodyTune AI: Body &amp; Face Editor (<code>com.n2tstudio.bodytune.editor</code>)<br />
       <strong>Publisher:</strong> BINH MINH INVESTMENT AND DEVELOPMENT GROUP COMPANY LIMITED<br />
-      <strong>Effective Date:</strong> December 15, 2026
+      <strong>Effective Date:</strong> December 17, 2026
     </p>
 
     <p>
@@ -31,7 +31,7 @@
     <h2>1. 100% On-Device Photo &amp; Face/Body Processing</h2>
     <p>
       All image editing operations — including body reshaping, facial landmark detection (powered locally by on-device ML Kit),
-      skin smoothing, blemish healing, teeth whitening, muscle shading overlays, portrait filters, and draft storage —
+      AI scene protection, skin smoothing, blemish healing, teeth whitening, muscle shading overlays, portrait filters, and draft storage —
       are executed <strong>exclusively on your device</strong>.
     </p>
     <ul>
@@ -44,10 +44,10 @@
     <ul>
       <li><code>CAMERA</code>: Requested only when you choose to take a new photo directly inside the app.</li>
       <li><code>READ_MEDIA_IMAGES</code> / Android Photo Picker &amp; MediaStore: Used solely to open the photos you explicitly choose to edit and to save your exported images to your device gallery (<code>Pictures/BodyTune AI</code>).</li>
-      <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>: Used to fetch remote application configuration, verify version updates, and deliver advertisements.</li>
+      <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>: Used to fetch remote application configuration, verify version updates, validate network availability, and deliver advertisements.</li>
       <li><code>com.google.android.gms.permission.AD_ID</code>: Used by Google AdMob in compliance with platform advertising policies and your consent preferences.</li>
-      <li><strong>Samsung In-App Purchase Billing (<code>com.samsung.android.iap.permission.BILLING</code>):</strong> Used exclusively by the Samsung Galaxy Store In-App Purchase SDK to securely process and restore optional Remove Ads and VIP Pass upgrades (one-time or monthly subscription). We never collect, view, or store your payment details.</li>
-      <li><code>VIBRATE</code>: Used for optional subtle tactile haptic feedback when adjusting studio sliders.</li>
+      <li><strong>Samsung In-App Purchase Billing (<code>com.samsung.android.iap.permission.BILLING</code>):</strong> Used exclusively by the Samsung Galaxy Store In-App Purchase SDK (<code>6.5.2</code>) to securely process, verify, and restore optional upgrades — Remove Ads Forever (one-time), VIP Monthly Pass (auto-recurring monthly subscription, cancelable anytime in Samsung Galaxy Store), and VIP Lifetime Pass (one-time). We never collect, view, or store your payment card or billing details.</li>
+      <li><code>VIBRATE</code>: Used for optional subtle tactile haptic feedback when adjusting studio sliders and tools.</li>
     </ul>
 
     <h2>3. Advertising &amp; Consent Management (Google AdMob &amp; UMP)</h2>
@@ -55,7 +55,8 @@
       BodyTune AI integrates <strong>Google AdMob</strong> and the <strong>Google User Messaging Platform (UMP) SDK</strong>
       to support free access to the app. Depending on your region (such as the EEA, UK, or Switzerland), you may be asked to
       manage your personalized or non-personalized advertising consent choices via Google's consent form, and you can update
-      these choices anytime from <em>Settings &rarr; Ad Privacy Options</em> when applicable.
+      these choices anytime from <em>Settings &rarr; Ad Privacy Options</em> when applicable. Users who purchase an optional
+      Remove Ads or VIP upgrade do not see advertisements.
     </p>
     <p>
       Google AdMob may automatically collect limited device signals (such as Advertising ID, coarse IP-derived location,
