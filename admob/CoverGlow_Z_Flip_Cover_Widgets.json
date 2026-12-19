@@ -1,0 +1,13 @@
+{
+  "app_name": "CoverGlow Flip",
+  "package_name": "com.n2tstudio.coverglow.flip",
+  "versionCode": 1,
+  "admob_network": "0",
+  "interstitialFreq": 5,
+  "admobAppId": "",
+  "admobBannerAdId": "",
+  "admobInterstitialAdId": "",
+  "admobRewardedAdId": "",
+  "admobAppOpenAdId": "",
+  "updateUrl": "https://galaxystore.samsung.com/detail/com.n2tstudio.coverglow.flip"
+}
