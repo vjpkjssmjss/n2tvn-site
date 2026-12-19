@@ -1,0 +1,13 @@
+{
+  "app_name": "EdgeSwipe Pro: One-Hand Gestures & Quick Ball",
+  "package_name": "com.n2tstudio.edgeswipe.gestures",
+  "versionCode": 1,
+  "admob_network": "0",
+  "interstitialFreq": 5,
+  "admobAppId": "",
+  "admobBannerAdId": "",
+  "admobInterstitialAdId": "",
+  "admobRewardedAdId": "",
+  "admobAppOpenAdId": "",
+  "updateUrl": "https://galaxystore.samsung.com/detail/com.n2tstudio.edgeswipe.gestures"
+}
