@@ -2,10 +2,10 @@
   "versionCode": 1,
   "NavigationLink": "0",
   "admob_network": "0",
-  "admobAppOpenAdId": "",
-  "admobBannerAdId": "",
-  "admobInterAdId": "",
-  "admobNativeAdId": "",
+  "admobAppOpenAdId": "ca-app-pub-2410838578391190/1808807934",
+  "admobBannerAdId": "ca-app-pub-2410838578391190/4783968400",
+  "admobInterAdId": "ca-app-pub-2410838578391190/9276555210",
+  "admobNativeAdId": "ca-app-pub-2410838578391190/2367531934",
   "interstitialFreq": 5,
   "feedback_url": ""
 }
