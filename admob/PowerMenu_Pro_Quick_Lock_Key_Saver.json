@@ -9,5 +9,10 @@
   "admobInterstitialAdId": "",
   "admobRewardedAdId": "",
   "admobAppOpenAdId": "",
-  "updateUrl": "https://galaxystore.samsung.com/detail/com.n2tstudio.powermenu.quick"
+  "updateUrl": "https://galaxystore.samsung.com/detail/com.n2tstudio.powermenu.quick",
+  "admob_app_id": "ca-app-pub-2410838578391190~4928961147",
+  "banner_id": "ca-app-pub-2410838578391190/6569666671",
+  "interstitial_id": "ca-app-pub-2410838578391190/1400779672",
+  "rewarded_id": "ca-app-pub-2410838578391190/4240208777",
+  "app_open_id": "ca-app-pub-2410838578391190/2302797807"
 }
