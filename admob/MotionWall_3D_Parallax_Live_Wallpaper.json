@@ -1,0 +1,14 @@
+[
+  {
+    "admob_network": "0",
+    "admobAppId": "ca-app-pub-2410838578391190~2140301226",
+    "admobAppOpenAdId": "ca-app-pub-2410838578391190/4502740686",
+    "admobBannerAdId": "ca-app-pub-2410838578391190/4410920542",
+    "admobInterAdId": "ca-app-pub-2410838578391190/7911181850",
+    "admobNativeAdId": "ca-app-pub-2410838578391190/9956404038",
+    "admobRewardAdId": "ca-app-pub-2410838578391190/6574370253",
+    "interstitialFreq": 3,
+    "versionCode": 1,
+    "NavigationLink": "https://apps.samsung.com/appquery/appDetail.as?appId=com.n2tstudio.motionwall.parallax3d"
+  }
+]
