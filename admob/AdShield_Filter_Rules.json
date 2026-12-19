@@ -1,0 +1,45 @@
+{
+  "version": "2026.12.19",
+  "updated_at": "2026-12-19T17:40:00+07:00",
+  "extra_rules": {
+    "ecommerce_popups": [
+      "||shp.ee^$popup,third-party",
+      "||s.shopee.vn^$popup,third-party",
+      "||shope.ee^$popup,third-party",
+      "||c.lazada.vn^$popup,third-party",
+      "||s.lazada.vn^$popup,third-party",
+      "||go.isclix.com^$popup,third-party",
+      "||fast.accesstrade.com.vn^$third-party",
+      "||click.accesstrade.vn^$popup,third-party",
+      "||aff.shopee.vn^$popup,third-party",
+      "||tracking.shopee.vn^$third-party",
+      "||redirect.viglink.com^$third-party",
+      "||popads.net^$popup",
+      "||popcash.net^$popup",
+      "||propellerads.com^$popup",
+      "||exoclick.com^$popup",
+      "||hilltopads.net^$popup",
+      "||onclickalgo.com^$popup",
+      "||adsterra.com^$popup"
+    ],
+    "core_ads": [
+      "||doubleclick.net^$third-party",
+      "||googlesyndication.com^$third-party",
+      "||adservice.google.com^$third-party",
+      "||taboola.com^$third-party",
+      "||outbrain.com^$third-party",
+      "||mgid.com^$third-party",
+      "||admicro.vn^$third-party",
+      "||eclick.vn^$third-party",
+      "||ants.vn^$third-party",
+      "||adnetwork.vn^$third-party"
+    ],
+    "privacy_trackers": [
+      "||google-analytics.com^$third-party",
+      "||hotjar.com^$third-party",
+      "||mixpanel.com^$third-party",
+      "||clarity.ms^$third-party",
+      "||scorecardresearch.com^$third-party"
+    ]
+  }
+}

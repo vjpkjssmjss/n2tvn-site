@@ -1,0 +1,17 @@
+{
+  "app_name": "AdShield: Web & Pop-up Blocker",
+  "package_name": "com.n2tstudio.adshield.blocker",
+  "versionCode": 1,
+  "admob_network": "0",
+  "interstitialFreq": 5,
+  "admobAppId": "",
+  "admobBannerAdId": "",
+  "admobInterAdId": "",
+  "admobInterstitialAdId": "",
+  "admobRewardedAdId": "",
+  "admobAppOpenAdId": "",
+  "admobNativeAdId": "",
+  "rulesUpdateUrl": "https://n2tvn.com/admob/AdShield_Filter_Rules.json",
+  "NavigationLink": "0",
+  "updateUrl": "https://apps.samsung.com/appquery/appDetail.as?appId=com.n2tstudio.adshield.blocker"
+}

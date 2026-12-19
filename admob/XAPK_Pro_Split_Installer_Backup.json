@@ -1,0 +1,16 @@
+{
+  "app_name": "XAPK Pro: Split APK Installer & Backup",
+  "package_name": "com.n2tstudio.xapkpro.installer",
+  "versionCode": 1,
+  "admob_network": "0",
+  "interstitialFreq": 5,
+  "admobAppId": "",
+  "admobBannerAdId": "",
+  "admobInterAdId": "",
+  "admobInterstitialAdId": "",
+  "admobRewardedAdId": "",
+  "admobAppOpenAdId": "",
+  "admobNativeAdId": "",
+  "NavigationLink": "0",
+  "updateUrl": "https://apps.samsung.com/appquery/appDetail.as?appId=com.n2tstudio.xapkpro.installer"
+}
