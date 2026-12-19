@@ -9,5 +9,10 @@
   "admobInterstitialAdId": "",
   "admobRewardedAdId": "",
   "admobAppOpenAdId": "",
-  "updateUrl": "https://galaxystore.samsung.com/detail/com.n2tstudio.screendim.oled"
+  "updateUrl": "https://galaxystore.samsung.com/detail/com.n2tstudio.screendim.oled",
+  "admob_app_id": "ca-app-pub-2410838578391190~2199176820",
+  "banner_id": "ca-app-pub-2410838578391190/4961071539",
+  "interstitial_id": "ca-app-pub-2410838578391190/2414799249",
+  "rewarded_id": "ca-app-pub-2410838578391190/4849390897",
+  "app_open_id": "ca-app-pub-2410838578391190/6622829531"
 }
