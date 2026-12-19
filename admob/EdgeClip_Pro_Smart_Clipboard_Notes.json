@@ -1,0 +1,13 @@
+{
+  "app_name": "EdgeClip Pro: Smart Clipboard & Edge Notes",
+  "package_name": "com.n2tstudio.edgeclip.notes",
+  "versionCode": 1,
+  "admob_network": "0",
+  "interstitialFreq": 5,
+  "admobAppId": "",
+  "admobBannerAdId": "",
+  "admobInterstitialAdId": "",
+  "admobRewardedAdId": "",
+  "admobAppOpenAdId": "",
+  "updateUrl": "https://galaxystore.samsung.com/detail/com.n2tstudio.edgeclip.notes"
+}
