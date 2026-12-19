@@ -3,7 +3,7 @@
   "package_name": "com.n2tstudio.swipeclean.cleaner",
   "versionCode": 1,
   "admob_network": "0",
-  "interstitialFreq": 5,
+  "interstitialFreq": 3,
   "admobAppId": "ca-app-pub-2410838578391190~6571014178",
   "admobBannerAdId": "ca-app-pub-2410838578391190/7809586995",
   "admobInterAdId": "ca-app-pub-2410838578391190/3870341981",

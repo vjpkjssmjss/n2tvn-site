@@ -3,7 +3,7 @@
   "package_name": "com.n2tstudio.xapkpro.installer",
   "versionCode": 1,
   "admob_network": "0",
-  "interstitialFreq": 5,
+  "interstitialFreq": 3,
   "admobAppId": "ca-app-pub-2410838578391190~7237549384",
   "admobBannerAdId": "ca-app-pub-2410838578391190/5241620635",
   "admobInterAdId": "ca-app-pub-2410838578391190/8622462442",

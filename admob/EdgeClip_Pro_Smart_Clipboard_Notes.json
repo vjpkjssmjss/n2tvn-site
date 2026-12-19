@@ -3,7 +3,7 @@
   "package_name": "com.n2tstudio.edgeclip.notes",
   "versionCode": 1,
   "admob_network": "0",
-  "interstitialFreq": 5,
+  "interstitialFreq": 3,
   "admobAppId": "ca-app-pub-2410838578391190~2088688154",
   "admobBannerAdId": "ca-app-pub-2410838578391190/1601602999",
   "admobInterstitialAdId": "ca-app-pub-2410838578391190/4306465410",

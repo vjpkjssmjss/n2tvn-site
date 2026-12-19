@@ -3,7 +3,7 @@
   "package_name": "com.n2tstudio.adshield.blocker",
   "versionCode": 1,
   "admob_network": "0",
-  "interstitialFreq": 5,
+  "interstitialFreq": 3,
   "admobAppId": "ca-app-pub-2410838578391190~4914638372",
   "admobBannerAdId": "ca-app-pub-2410838578391190/5538646872",
   "admobInterAdId": "ca-app-pub-2410838578391190/4225565205",

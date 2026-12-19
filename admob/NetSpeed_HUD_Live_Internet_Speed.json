@@ -3,7 +3,7 @@
   "package_name": "com.n2tstudio.netspeed.hud",
   "versionCode": 1,
   "admob_network": "0",
-  "interstitialFreq": 5,
+  "interstitialFreq": 3,
   "admobAppId": "",
   "admobBannerAdId": "",
   "admobInterstitialAdId": "",

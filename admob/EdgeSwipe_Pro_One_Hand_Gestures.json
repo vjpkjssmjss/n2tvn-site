@@ -3,7 +3,7 @@
   "package_name": "com.n2tstudio.edgeswipe.gestures",
   "versionCode": 1,
   "admob_network": "0",
-  "interstitialFreq": 5,
+  "interstitialFreq": 3,
   "admobAppId": "ca-app-pub-2410838578391190~9945804904",
   "admobBannerAdId": "ca-app-pub-2410838578391190/9754233214",
   "admobInterstitialAdId": "ca-app-pub-2410838578391190/8660322599",

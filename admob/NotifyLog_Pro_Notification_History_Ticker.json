@@ -3,7 +3,7 @@
   "package_name": "com.n2tstudio.notifylog.ticker",
   "versionCode": 1,
   "admob_network": "0",
-  "interstitialFreq": 5,
+  "interstitialFreq": 3,
   "admobAppId": "ca-app-pub-2410838578391190~3513450462",
   "admobBannerAdId": "ca-app-pub-2410838578391190/1705544775",
   "admobInterstitialAdId": "ca-app-pub-2410838578391190/8079381439",
