@@ -1,0 +1,13 @@
+{
+  "app_name": "PowerMenu Pro",
+  "package_name": "com.n2tstudio.powermenu.quick",
+  "versionCode": 1,
+  "admob_network": "0",
+  "interstitialFreq": 5,
+  "admobAppId": "",
+  "admobBannerAdId": "",
+  "admobInterstitialAdId": "",
+  "admobRewardedAdId": "",
+  "admobAppOpenAdId": "",
+  "updateUrl": "https://galaxystore.samsung.com/detail/com.n2tstudio.powermenu.quick"
+}
