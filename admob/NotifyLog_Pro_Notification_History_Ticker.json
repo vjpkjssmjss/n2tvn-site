@@ -4,10 +4,10 @@
   "versionCode": 1,
   "admob_network": "0",
   "interstitialFreq": 5,
-  "admobAppId": "",
-  "admobBannerAdId": "",
-  "admobInterstitialAdId": "",
-  "admobRewardedAdId": "",
-  "admobAppOpenAdId": "",
+  "admobAppId": "ca-app-pub-2410838578391190~3513450462",
+  "admobBannerAdId": "ca-app-pub-2410838578391190/1705544775",
+  "admobInterstitialAdId": "ca-app-pub-2410838578391190/8079381439",
+  "admobRewardedAdId": "ca-app-pub-2410838578391190/1216946848",
+  "admobAppOpenAdId": "ca-app-pub-2410838578391190/9175648713",
   "updateUrl": "https://galaxystore.samsung.com/detail/com.n2tstudio.notifylog.ticker"
 }
