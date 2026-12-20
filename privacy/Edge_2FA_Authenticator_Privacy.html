@@ -19,7 +19,7 @@
     <p class="meta">
       <strong>Application:</strong> Edge 2FA Authenticator (<code>com.n2tstudio.edge2fa.authenticator</code>)<br />
       <strong>Developer / Publisher:</strong> BINH MINH INVESTMENT AND DEVELOPMENT GROUP COMPANY LIMITED<br />
-      <strong>Effective Date:</strong> December 15, 2026
+      <strong>Effective Date:</strong> December 20, 2026
     </p>
 
     <h2>1. Overview &amp; 100% On-Device 2FA Secret Storage</h2>
@@ -30,15 +30,19 @@
     <h2>2. Permissions Used by the Application</h2>
     <ul>
       <li><strong>Camera (<code>android.permission.CAMERA</code>):</strong> Used strictly on your device to scan <code>otpauth://</code> 2FA setup QR codes when you tap Scan QR. No camera images or video streams leave your device.</li>
-      <li><strong>Appear on Top / Screen Edge Handle (<code>android.permission.SYSTEM_ALERT_WINDOW</code> &amp; <code>FOREGROUND_SERVICE_SPECIAL_USE</code>):</strong> Optional permission requested only when you enable the Floating Quick Edge Handle so you can view and copy pinned OTP verification codes over active login apps. The Application never reads, captures, or records screen content from other apps.</li>
+      <li><strong>Appear on Top / Screen Edge Handle (<code>android.permission.SYSTEM_ALERT_WINDOW</code>, <code>FOREGROUND_SERVICE</code> &amp; <code>FOREGROUND_SERVICE_SPECIAL_USE</code>):</strong> Optional permission requested only when you enable the Floating Quick Edge Handle so you can view and copy pinned OTP verification codes over active login apps. The Application never reads, captures, or records screen content from other apps.</li>
+      <li><strong>Notifications (<code>android.permission.POST_NOTIFICATIONS</code>):</strong> Optional permission used on Android 13+ strictly to display the low-priority status notification required by Android while the optional Floating Quick Edge Handle foreground service is enabled.</li>
+      <li><strong>Samsung In-App Purchases &amp; Billing (<code>com.samsung.android.iap.permission.BILLING</code>):</strong> Used strictly to process optional VIP Lifetime Pass, VIP Monthly Pass subscriptions, and Remove Ads purchases securely via Samsung Checkout / Samsung Galaxy Store IAP, and to restore your previously purchased items. We never collect, process, or store your payment card details or Samsung account credentials.</li>
       <li><strong>Samsung One UI Edge Panel:</strong> Integrates with Samsung CocktailBar to render your pinned TOTP verification codes inside Samsung Edge Panels.</li>
-      <li><strong>Internet, Network State &amp; Advertising ID (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>com.google.android.gms.permission.AD_ID</code>):</strong> Used to verify mandatory app version updates and load advertising configuration.</li>
-      <li><strong>Samsung Galaxy Store In-App Purchases (<code>com.samsung.android.iap.permission.BILLING</code>):</strong> Used solely to process optional Samsung Galaxy Store In-App Purchases (one-time <strong>Remove Ads</strong> / <strong>VIP Lifetime Pass</strong> and optional auto-renewing monthly <strong>VIP Monthly Pass</strong>) securely via Samsung Checkout. All payment details are handled strictly by Samsung; monthly subscriptions may be managed or canceled anytime in <em>Galaxy Store &rarr; Menu &rarr; Subscriptions</em>.</li>
+      <li><strong>Internet, Network State &amp; Advertising ID (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>com.google.android.gms.permission.AD_ID</code>):</strong> Used to verify mandatory app version updates, load advertising configuration, and submit optional Zero-PII user feedback.</li>
     </ul>
 
-    <h2>3. Advertising &amp; Third-Party Services (Google AdMob)</h2>
+    <h2>3. Advertising, GDPR Consent &amp; Samsung In-App Purchases</h2>
     <p>
-      To support free availability, the Application integrates the Google Mobile Ads SDK (Google AdMob). When advertising is enabled, Google AdMob may automatically collect and process your device's Google Advertising ID (<code>AD_ID</code>), approximate Country/Region inferred from IP address, device diagnostics, and ad interaction events for ad delivery, frequency capping, and fraud prevention in accordance with Google's Privacy Policy.
+      To support free availability, the Application integrates the Google Mobile Ads SDK (Google AdMob) together with Google's User Messaging Platform (UMP) for GDPR/regional consent where applicable. When advertising is enabled (for non-VIP / non-Ad-Free users), Google AdMob may automatically collect and process your device's Google Advertising ID (<code>AD_ID</code>), approximate Country/Region inferred from IP address, device diagnostics, and ad interaction events for ad delivery, frequency capping, and fraud prevention in accordance with Google's Privacy Policy.
+    </p>
+    <p>
+      Optional in-app purchases and subscriptions (<code>edge2fa_remove_ads</code>, <code>edge2fa_vip_monthly</code>, <code>edge2fa_vip_pass</code>) are billed exclusively by Samsung Electronics through Samsung Galaxy Store In-App Purchase (Samsung Checkout). You may manage or cancel subscriptions at any time in Galaxy Store &rarr; Subscriptions.
     </p>
 
     <h2>4. Encrypted Local Backups</h2>
