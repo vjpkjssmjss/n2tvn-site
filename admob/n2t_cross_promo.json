@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "enabled": true,
+  "updated_at": "2026-12-20",
+  "max_items": 3,
+  "section_title": "More Galaxy Tools by N2T",
+  "section_subtitle": "Handcrafted AMOLED, Audio & Gaming apps for Samsung",
+  "apps": [
+    {
+      "pkg": "com.n2tstudio.neonedge.sidebar",
+      "title": "NeonEdge: Edge Panel",
+      "tagline": "Custom sidebar, app dock & glowing RGB edge lighting",
+      "badge": "TOP",
+      "group": "custom",
+      "priority": 100,
+      "icon_url": "https://n2tvn.com/icons/neonedge.png",
+      "store_url": "https://apps.samsung.com/appquery/appDetail.as?appId=com.n2tstudio.neonedge.sidebar"
+    },
+    {
+      "pkg": "com.n2tstudio.fingerglow.animation",
+      "title": "FingerGlow: Live Animation",
+      "tagline": "3D neon fingerprint animations & AMOLED lock effects",
+      "badge": "HOT",
+      "group": "custom",
+      "priority": 95,
+      "icon_url": "https://n2tvn.com/icons/fingerglow.png",
+      "store_url": "https://apps.samsung.com/appquery/appDetail.as?appId=com.n2tstudio.fingerglow.animation"
+    },
+    {
+      "pkg": "com.n2tstudio.volstyle.panel",
+      "title": "VolStyle: Volume Panel",
+      "tagline": "Glowing RGB, AMOLED & Liquid Glass volume sliders",
+      "badge": "HOT",
+      "group": "custom",
+      "priority": 92,
+      "icon_url": "https://n2tvn.com/icons/volstyle.png",
+      "store_url": "https://apps.samsung.com/appquery/appDetail.as?appId=com.n2tstudio.volstyle.panel"
+    },
+    {
+      "pkg": "com.n2tstudio.auraaod.clock",
+      "title": "AuraAOD: AMOLED Clock",
+      "tagline": "Always-On Display neon clocks & edge notifications",
+      "badge": "PRO",
+      "group": "custom",
+      "priority": 90,
+      "icon_url": "https://n2tvn.com/icons/auraaod.png",
+      "store_url": "https://apps.samsung.com/appquery/appDetail.as?appId=com.n2tstudio.auraaod.clock"
+    },
+    {
+      "pkg": "com.thumbarc.launcher.onehand",
+      "title": "Thumb Arc: One-Hand Home",
+      "tagline": "Radial thumb launcher for effortless one-hand reach",
+      "badge": "NEW",
+      "group": "custom",
+      "priority": 88,
+      "icon_url": "https://n2tvn.com/icons/thumbarc.png",
+      "store_url": "https://apps.samsung.com/appquery/appDetail.as?appId=com.thumbarc.launcher.onehand"
+    },
+    {
+      "pkg": "com.n2tstudio.notchglow.island",
+      "title": "NotchGlow: Camera Pill",
+      "tagline": "Dynamic Island music, timer & neon charging ring",
+      "badge": "NEW",
+      "group": "custom",
+      "priority": 85,
+      "icon_url": "https://n2tvn.com/icons/notchglow.png",
+      "store_url": "https://apps.samsung.com/appquery/appDetail.as?appId=com.n2tstudio.notchglow.island"
+    },
+    {
+      "pkg": "com.n2tstudio.maxvol.equalizer",
+      "title": "MaxVol Pro: Bass & EQ",
+      "tagline": "200% extra volume booster & 10-band studio equalizer",
+      "badge": "TOP",
+      "group": "audio",
+      "priority": 89,
+      "icon_url": "https://n2tvn.com/icons/maxvol.png",
+      "store_url": "https://apps.samsung.com/appquery/appDetail.as?appId=com.n2tstudio.maxvol.equalizer"
+    },
+    {
+      "pkg": "com.n2tstudio.gameturbo.fps",
+      "title": "Game Turbo: Crosshair FPS",
+      "tagline": "28 floating pro crosshairs, live FPS & ping HUD",
+      "badge": "HOT",
+      "group": "gaming",
+      "priority": 91,
+      "icon_url": "https://n2tvn.com/icons/gameturbo.png",
+      "store_url": "https://apps.samsung.com/appquery/appDetail.as?appId=com.n2tstudio.gameturbo.fps"
+    }
+  ]
+}
