@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — SnapText: Screen OCR &amp; Instant Translate</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; line-height: 1.65; color: #141923; background: #f7f6f2; margin: 0; padding: 24px; }
+    .wrap { max-width: 820px; margin: 0 auto; background: #ffffff; border-radius: 16px; padding: 32px; border: 1px solid #e5e3dc; box-shadow: 0 4px 20px rgba(20, 25, 35, 0.05); }
+    h1 { font-size: 1.65rem; color: #141923; margin-top: 0; font-family: Georgia, serif; }
+    h2 { font-size: 1.15rem; color: #1d4ed8; margin-top: 24px; border-bottom: 1px solid #e5e3dc; padding-bottom: 6px; }
+    code { background: #efece4; padding: 2px 6px; border-radius: 5px; font-size: 0.92em; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    .meta { color: #4e586b; font-size: 0.95rem; margin-bottom: 20px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Privacy Policy</h1>
+    <p class="meta">
+      <strong>Application:</strong> SnapText: Screen OCR &amp; Instant Translate<br />
+      <strong>Package ID:</strong> <code>com.n2tstudio.snaptext.ocr</code><br />
+      <strong>Developer / Publisher:</strong> BINH MINH INVESTMENT AND DEVELOPMENT GROUP COMPANY LIMITED (N2T Studio)<br />
+      <strong>Effective Date:</strong> December 20, 2026
+    </p>
+
+    <h2>1. Overview &amp; On-Device OCR Commitment</h2>
+    <p>SnapText performs optical character recognition (OCR), interactive word highlighting, and structured smart data extraction (OTP codes, URLs, emails, phone numbers, currency amounts, and dates) 100% locally on your device using on-device ML Kit text recognition. Your screen captures, gallery photos, and saved Clip Vault entries are never uploaded to our servers.</p>
+
+    <h2>2. Permissions &amp; How They Are Used</h2>
+    <ul>
+      <li><strong>Screen Capture (<code>FOREGROUND_SERVICE</code> &amp; <code>FOREGROUND_SERVICE_MEDIA_PROJECTION</code>):</strong> Activated strictly when you explicitly tap Screen OCR, the optional Floating Trigger Bubble, or the Quick Settings Tile and confirm the Android system screen capture prompt. Captures a single frame locally for OCR and stops immediately.</li>
+      <li><strong>Display Over Other Apps / Floating Overlay (<code>SYSTEM_ALERT_WINDOW</code> &amp; <code>FOREGROUND_SERVICE_SPECIAL_USE</code>):</strong> Optional permission requested only if you choose to enable the compact Floating Trigger Bubble so you can launch on-demand screen OCR over other apps. You can disable it anytime from Settings or the status notification.</li>
+      <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Used solely to display a quiet system status notification while a single-frame screen capture runs or while the user-enabled floating trigger button is active.</li>
+      <li><strong>Vibration (<code>VIBRATE</code>):</strong> Provides subtle tactile haptic feedback when tapping or swiping across words to highlight text.</li>
+      <li><strong>Image Import (Android Photo Picker / SAF):</strong> Uses Android Storage Access Framework without requesting broad storage permissions; grants temporary read access solely to the single image you choose.</li>
+      <li><strong>Internet &amp; Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used for optional online translation when you tap Translate, remote safety/update configuration checks, and compliant advertising when enabled.</li>
+      <li><strong>In-App Billing &amp; Advertising ID (<code>com.samsung.android.iap.permission.BILLING</code>, <code>com.google.android.gms.permission.AD_ID</code>):</strong> Used for the optional one-time Lifetime Pro upgrade and compliant ads when remotely enabled.</li>
+    </ul>
+
+    <h2>3. Online Translation</h2>
+    <p>When you actively tap Translate while connected to the internet, only the text snippet you submit for translation is transmitted over encrypted HTTPS to return your requested translation. When offline, SnapText automatically falls back to its built-in local glossary and offline smart entity extractor.</p>
+
+    <h2>4. Advertising &amp; Advertising ID (AD_ID)</h2>
+    <p>This application integrates the Google AdMob SDK to support free access when remote advertising is enabled. Google AdMob may process your device's Advertising ID (<code>AD_ID</code>), IP address, and non-personal diagnostic signals in accordance with Google's Privacy Policy and regional consent frameworks (including GDPR/UMP where applicable). Users who purchase the optional one-time Lifetime Pro upgrade enjoy a 100% ad-free experience.</p>
+
+    <h2>5. In-App Purchases &amp; Billing</h2>
+    <p>Optional Lifetime Pro upgrades are processed securely through store In-App Purchase (IAP) billing. We never collect, inspect, or store your payment card or billing credentials.</p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>This application is a general-audience productivity utility and is not directed to children under the age of 13. We do not knowingly collect personal information from children.</p>
+
+    <h2>7. Local Data Retention &amp; Control</h2>
+    <p>All Clip Vault notes, starred clips, and settings are stored strictly on your device. You may delete individual clips anytime inside the Vault tab or erase all stored data by clearing app storage or uninstalling the application.</p>
+
+    <h2>8. Contact Information</h2>
+    <p>If you have any questions about this Privacy Policy, please contact:<br />
+      <strong>BINH MINH INVESTMENT AND DEVELOPMENT GROUP COMPANY LIMITED</strong><br />
+      Email: <a href="mailto:congtybinhminh00@gmail.com">congtybinhminh00@gmail.com</a><br />
+      Website: <a href="https://n2tvn.com">https://n2tvn.com</a>
+    </p>
+  </div>
+</body>
+</html>
