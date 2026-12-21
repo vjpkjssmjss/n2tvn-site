@@ -1,0 +1,11 @@
+{
+  "admob_network": "0",
+  "interstitialFreq": 3,
+  "versionCode": 1,
+  "NavigationLink": "0",
+  "updateMessage": "New InkSpin Medallion OLED discs and fling physics are ready!",
+  "bannerId": "ca-app-pub-3940256099942544/6300978111",
+  "interstitialId": "ca-app-pub-3940256099942544/1033173712",
+  "rewardedId": "ca-app-pub-3940256099942544/5224354917",
+  "appOpenId": "ca-app-pub-3940256099942544/9257395921"
+}
