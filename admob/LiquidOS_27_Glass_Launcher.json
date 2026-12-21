@@ -1,0 +1,12 @@
+{
+  "app_name": "LiquidOS 27: Glass Launcher",
+  "package_name": "com.n2tstudio.liquidos27.launcher",
+  "admob_network": "0",
+  "interstitialFreq": 3,
+  "versionCode": 1,
+  "NavigationLink": "0",
+  "app_open_id": "",
+  "banner_id": "",
+  "interstitial_id": "",
+  "rewarded_id": ""
+}
