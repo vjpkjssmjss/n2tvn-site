@@ -1,0 +1,15 @@
+{
+  "appName": "PrismRing: Fold & Edge Ring Launcher",
+  "packageName": "com.n2tstudio.prismring.launcher",
+  "admob_network": "0",
+  "banner_id": "",
+  "interstitial_id": "",
+  "rewarded_id": "",
+  "app_open_id": "",
+  "interstitialFreq": 3,
+  "cooldownSeconds": 60,
+  "versionCode": 1,
+  "forceUpdate": false,
+  "NavigationLink": "0",
+  "storeUrl": "https://galaxystore.samsung.com/detail/com.n2tstudio.prismring.launcher"
+}
