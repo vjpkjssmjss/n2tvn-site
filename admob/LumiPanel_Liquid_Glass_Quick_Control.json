@@ -1,0 +1,14 @@
+[
+  {
+    "admob_network": "0",
+    "admob_app_id": "ca-app-pub-2410838578391190~9146110580",
+    "banner_id": "ca-app-pub-3940256099942544/6300978111",
+    "interstitial_id": "ca-app-pub-3940256099942544/1033173712",
+    "native_id": "ca-app-pub-3940256099942544/2247696110",
+    "rewarded_id": "ca-app-pub-3940256099942544/5224354917",
+    "interstitialFreq": 3,
+    "versionCode": 1,
+    "NavigationLink": "0",
+    "updateUrl": "samsungapps://ProductDetail/com.n2tstudio.lumipanel.control"
+  }
+]
