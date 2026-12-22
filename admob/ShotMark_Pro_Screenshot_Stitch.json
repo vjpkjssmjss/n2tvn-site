@@ -1,15 +1,11 @@
 [
   {
-    "ads_enabled": true,
-    "admob_network": "admob",
-    "ad_test_mode": true,
+    "ads_enabled": false,
+    "admob_network": "0",
+    "ad_test_mode": false,
     "antiblock_enabled": false,
     "vip_v2_enabled": true,
     "cross_promo_enabled": true,
-    "testAppOpenAdId": "ca-app-pub-3940256099942544/9257395921",
-    "testBannerAdId": "ca-app-pub-3940256099942544/6300978111",
-    "testInterAdId": "ca-app-pub-3940256099942544/1033173712",
-    "testRewardAdId": "ca-app-pub-3940256099942544/5224354917",
     "admobAppOpenAdId": "ca-app-pub-2410838578391190/9114003765",
     "admobBannerAdId": "ca-app-pub-2410838578391190/4121706543",
     "admobInterAdId": "ca-app-pub-2410838578391190/2548595410",
