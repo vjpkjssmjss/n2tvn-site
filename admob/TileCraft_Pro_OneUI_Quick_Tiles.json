@@ -1,0 +1,27 @@
+[
+  {
+    "ads_enabled": false,
+    "admob_network": "0",
+    "ad_test_mode": false,
+    "antiblock": false,
+    "admobAppId": "ca-app-pub-2410838578391190~8926301504",
+    "admobAppOpenAdId": "ca-app-pub-2410838578391190/6017242146",
+    "admobBannerAdId": "ca-app-pub-2410838578391190/1848244493",
+    "admobInterAdId": "ca-app-pub-2410838578391190/9142933086",
+    "admobRewardAdId": "ca-app-pub-2410838578391190/6034901512",
+    "interstitialFreq": 3,
+    "versionCode": 1,
+    "NavigationLink": "0",
+    "vip_v2": {
+      "remove_ads_sku": "tilecraft_remove_ads",
+      "monthly_sku": "tilecraft_vip_monthly",
+      "lifetime_sku": "tilecraft_vip_lifetime",
+      "reward_ladder": [3, 5, 7]
+    },
+    "cross_promo": [
+      "com.n2tstudio.podsglow.battery",
+      "com.n2tstudio.pulseled.notify",
+      "com.n2tstudio.folderglass.widgets"
+    ]
+  }
+]
