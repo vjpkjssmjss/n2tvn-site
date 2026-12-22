@@ -1,8 +1,8 @@
 [
   {
-    "ads_enabled": false,
-    "admob_network": "0",
-    "ad_test_mode": false,
+    "ads_enabled": true,
+    "admob_network": "admob",
+    "ad_test_mode": true,
     "antiblock_enabled": false,
     "vip_v2_enabled": true,
     "cross_promo_enabled": true,
@@ -12,6 +12,10 @@
     "admobRewardAdId": "ca-app-pub-2410838578391190/8603575714",
     "interstitialFreq": 3,
     "versionCode": 1,
-    "NavigationLink": "0"
+    "NavigationLink": "0",
+    "testAppOpenAdId": "ca-app-pub-3940256099942544/9257395921",
+    "testBannerAdId": "ca-app-pub-3940256099942544/6300978111",
+    "testInterAdId": "ca-app-pub-3940256099942544/1033173712",
+    "testRewardAdId": "ca-app-pub-3940256099942544/5224354917"
   }
 ]
