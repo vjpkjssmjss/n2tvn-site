@@ -1,0 +1,27 @@
+[
+  {
+    "ads_enabled": false,
+    "admob_network": "0",
+    "ad_test_mode": false,
+    "antiblock": false,
+    "admobAppId": "ca-app-pub-2410838578391190~2125089439",
+    "admobAppOpenAdId": "ca-app-pub-2410838578391190/2037459526",
+    "admobBannerAdId": "ca-app-pub-2410838578391190/7098214518",
+    "admobInterAdId": "ca-app-pub-2410838578391190/3367028073",
+    "admobRewardAdId": "ca-app-pub-2410838578391190/8766519402",
+    "interstitialFreq": 3,
+    "versionCode": 1,
+    "NavigationLink": "0",
+    "vip_v2": {
+      "remove_ads_sku": "vinylglass_remove_ads",
+      "monthly_sku": "vinylglass_vip_monthly",
+      "lifetime_sku": "vinylglass_vip_lifetime",
+      "reward_ladder": [3, 5, 7]
+    },
+    "cross_promo": [
+      "com.n2tstudio.maxvol.equalizer",
+      "com.n2tstudio.folderglass.widgets",
+      "com.n2tstudio.neonedge.sidebar"
+    ]
+  }
+]
