@@ -1,0 +1,17 @@
+[
+  {
+    "ads_enabled": false,
+    "admob_network": "0",
+    "ad_test_mode": false,
+    "antiblock_enabled": false,
+    "vip_v2_enabled": true,
+    "cross_promo_enabled": true,
+    "admobAppOpenAdId": "ca-app-pub-2410838578391190/6947005420",
+    "admobBannerAdId": "ca-app-pub-2410838578391190/9680979972",
+    "admobInterAdId": "ca-app-pub-2410838578391190/8367898305",
+    "admobRewardAdId": "ca-app-pub-2410838578391190/5741734965",
+    "interstitialFreq": 3,
+    "versionCode": 1,
+    "NavigationLink": "0"
+  }
+]
