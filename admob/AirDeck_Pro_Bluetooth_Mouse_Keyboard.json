@@ -1,0 +1,27 @@
+[
+  {
+    "ads_enabled": false,
+    "admob_network": "0",
+    "ad_test_mode": false,
+    "antiblock": false,
+    "admobAppId": "ca-app-pub-2410838578391190~6702768314",
+    "admobAppOpenAdId": "ca-app-pub-2410838578391190/7611012530",
+    "admobBannerAdId": "ca-app-pub-2410838578391190/1841323871",
+    "admobInterAdId": "ca-app-pub-2410838578391190/9033418187",
+    "admobRewardAdId": "ca-app-pub-2410838578391190/6373118330",
+    "interstitialFreq": 3,
+    "versionCode": 1,
+    "NavigationLink": "0",
+    "vip_v2": {
+      "remove_ads_sku": "airdeck_remove_ads",
+      "monthly_sku": "airdeck_vip_monthly",
+      "lifetime_sku": "airdeck_vip_lifetime",
+      "reward_ladder": [3, 5, 7]
+    },
+    "cross_promo": [
+      "com.n2tstudio.blueswitch.bluetooth",
+      "com.n2tstudio.keycraft.mapper",
+      "com.n2tstudio.touchguard.lock"
+    ]
+  }
+]
