@@ -1,0 +1,22 @@
+[
+  {
+    "ads_enabled": false,
+    "admob_network": "0",
+    "ad_test_mode": false,
+    "antiblock": false,
+    "admobAppId": "ca-app-pub-2410838578391190~3333333333",
+    "admobAppOpenAdId": "",
+    "admobBannerAdId": "",
+    "admobInterAdId": "",
+    "admobRewardAdId": "",
+    "interstitialFreq": 3,
+    "versionCode": 1,
+    "NavigationLink": "0",
+    "vip_v2": {
+      "remove_ads_sku": "pixelcare_remove_ads",
+      "monthly_sku": "pixelcare_vip_monthly",
+      "lifetime_sku": "pixelcare_vip_lifetime",
+      "reward_ladder": [3, 5, 7]
+    }
+  }
+]
