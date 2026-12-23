@@ -1598,6 +1598,7 @@
       </a>
 
       <nav class="nav-links" aria-label="Primary navigation">
+        <a href="/apps/">Apps Hub</a>
         <a href="#spotlight" data-i18n="nav_spotlight">Spotlight</a>
         <a href="#catalog" data-i18n="nav_catalog">Catalog</a>
         <a href="#ecosystem" data-i18n="nav_ecosystem">Stores</a>
@@ -1623,6 +1624,7 @@
     </header>
 
     <nav class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation">
+      <a href="/apps/">Apps Hub (Top 12)</a>
       <a href="#spotlight" data-i18n="nav_spotlight">Spotlight</a>
       <a href="#catalog" data-i18n="nav_catalog">Catalog</a>
       <a href="#ecosystem" data-i18n="nav_ecosystem">Stores</a>
@@ -1948,6 +1950,8 @@
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="/assets/catalog.js"></script>
+  <script src="/apps/apps-data.js"></script>
+  <script src="/apps/store-modal.js"></script>
   <script>
     (function () {
       const CATALOG = Array.isArray(window.N2T_CATALOG) ? window.N2T_CATALOG : [];
@@ -2477,11 +2481,14 @@
       let activeApp = null;
 
       function openAppModal(appId) {
+        heroDrop.classList.remove('open');
+        closeCmd();
+        if (window.N2TStoreModal && window.N2TStoreModal.open(appId)) {
+          return;
+        }
         const app = CATALOG.find((a) => a.id === appId);
         if (!app) return;
         activeApp = app;
-        heroDrop.classList.remove('open');
-        closeCmd();
 
         el('modalIcon').src = app.icon;
         el('modalIcon').alt = app.name;
@@ -2582,8 +2589,11 @@
       buildBentoSpotlight();
       applyLang();
 
-      // Deep-link open if URL has #app=<id>
-      if (location.hash.startsWith('#app=')) {
+      // Deep-link open if URL has ?app=<slug> or #app=<id>
+      const urlAppParam = new URLSearchParams(location.search).get('app');
+      if (urlAppParam) {
+        openAppModal(urlAppParam);
+      } else if (location.hash.startsWith('#app=')) {
         const id = decodeURIComponent(location.hash.slice(5));
         if (id) openAppModal(id);
       }

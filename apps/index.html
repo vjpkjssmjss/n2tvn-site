@@ -440,6 +440,7 @@
         inset 0 1px 0 var(--specular);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
+      cursor: pointer;
       transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
     }
 
@@ -606,6 +607,22 @@
       -webkit-line-clamp: 2;
       -webkit-box-orient: vertical;
       overflow: hidden;
+    }
+
+    .app-specs {
+      margin-top: 6px;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .app-specs .spec-cta {
+      color: #7DD3FC;
+      font-weight: 700;
     }
 
     /* Action Buttons Row */
@@ -947,6 +964,8 @@
       <span>Support: <a href="mailto:tuan@n2tvn.com">tuan@n2tvn.com</a></span>
       <span class="sep">&bull;</span>
       <a id="privacyTrigger" href="https://n2tvn.com/" target="_blank" rel="noopener noreferrer">Privacy Policies</a>
+      <span class="sep">&bull;</span>
+      <a href="/">All 157+ Apps &nearr;</a>
     </footer>
   </main>
 
@@ -962,166 +981,32 @@
     </div>
   </div>
 
+  <script src="/apps/apps-data.js"></script>
+  <script src="/apps/store-modal.js"></script>
   <script>
     (function () {
-      const APPS = [
-        {
-          slug: "volstyle",
-          name: "VolStyle: Custom Volume Panel",
-          pkg: "com.n2tstudio.volstyle.panel",
-          miPkg: "com.n2tstudio.volstyle.slider",
-          icon: "./icons/volstyle.webp",
-          tag: "HOT #1",
-          tagClass: "tag-hot",
-          cat: "Personalization",
-          desc: "Neon, iOS & RGB custom volume sliders for Galaxy",
-          privacy: "/privacy/VolStyle_Custom_Volume_Panel_Privacy.html",
-          keywords: "volume slider sound panel ios rgb neon bar"
-        },
-        {
-          slug: "coverglow",
-          name: "CoverGlow Flip: Cover Widgets",
-          pkg: "com.n2tstudio.coverglow.flip",
-          miPkg: null,
-          icon: "./icons/coverglow.webp",
-          tag: "Z FLIP",
-          tagClass: "tag-flip",
-          cat: "Personalization",
-          desc: "Interactive cover screen widgets & clocks for Z Flip",
-          privacy: "/privacy/CoverGlow_Z_Flip_Cover_Widgets_Privacy.html",
-          keywords: "z flip5 flip6 flip7 cover screen widget clock flex window"
-        },
-        {
-          slug: "auraaod",
-          name: "AuraAOD: Always On AMOLED Clock",
-          pkg: "com.n2tstudio.auraaod.clock",
-          miPkg: "com.n2tstudio.auraaod.amoled",
-          icon: "./icons/auraaod.webp",
-          tag: "AMOLED",
-          tagClass: "tag-cyan",
-          cat: "Personalization",
-          desc: "Glowing AMOLED Always-On clocks & edge alerts",
-          privacy: "/privacy/AuraAOD_Always_On_AMOLED_Clock_Privacy.html",
-          keywords: "aod always on display lock screen clock oled edge notification"
-        },
-        {
-          slug: "neonedge",
-          name: "NeonEdge: Edge Panel & Sidebar",
-          pkg: "com.n2tstudio.neonedge.sidebar",
-          miPkg: "com.n2tstudio.neonedge.panel",
-          icon: "./icons/neonedge.webp",
-          tag: "TOP RATED",
-          tagClass: "tag-violet",
-          cat: "Personalization",
-          desc: "Glowing edge lighting & one-hand app sidebar",
-          privacy: "/privacy/NeonEdge_Custom_Edge_Panel_Privacy.html",
-          keywords: "edge panel sidebar lighting shortcut dock one hand"
-        },
-        {
-          slug: "fontaura",
-          name: "FontAura: Stylish Fonts & Bio",
-          pkg: "com.n2tstudio.fontaura.style",
-          miPkg: "com.n2tstudio.fontaura.fontmi",
-          icon: "./icons/fontaura.webp",
-          tag: "NEW",
-          tagClass: "tag-green",
-          cat: "Personalization",
-          desc: "Aesthetic stylish fonts, symbols & bio maker",
-          privacy: "/privacy/FontAura_Stylish_Fonts_Bio_Privacy.html",
-          keywords: "fonts stylish text fancy keyboard bio nickname symbols"
-        },
-        {
-          slug: "fingerglow",
-          name: "FingerGlow: Fingerprint Animation",
-          pkg: "com.n2tstudio.fingerglow.animation",
-          miPkg: "com.n2tstudio.fingerglow.livewall",
-          icon: "./icons/fingerglow.webp",
-          tag: "VIRAL",
-          tagClass: "tag-hot",
-          cat: "Personalization",
-          desc: "3D neon fingerprint unlock live animations",
-          privacy: "/privacy/FingerGlow_Fingerprint_Live_Animation_Privacy.html",
-          keywords: "fingerprint unlock animation 3d neon lockscreen live wallpaper"
-        },
-        {
-          slug: "maxvol",
-          name: "MaxVol Pro: Volume Booster & EQ",
-          pkg: "com.n2tstudio.maxvol.equalizer",
-          miPkg: "com.n2tstudio.maxvol.booster",
-          icon: "./icons/maxvol.webp",
-          tag: "AUDIO",
-          tagClass: "tag-amber",
-          cat: "Audio",
-          desc: "Extra volume booster & 10-band bass equalizer",
-          privacy: "/privacy/MaxVol_Volume_Booster_Bass_EQ_Privacy.html",
-          keywords: "volume booster bass equalizer loud speaker 200% eq music"
-        },
-        {
-          slug: "chargeglow",
-          name: "ChargeGlow: Battery Animation",
-          pkg: "com.n2tstudio.chargeglow.battery",
-          miPkg: "com.n2tstudio.chargeglow.live",
-          icon: "./icons/chargeglow.webp",
-          tag: "GLOW",
-          tagClass: "tag-green",
-          cat: "Personalization",
-          desc: "3D neon charging animations & battery alerts",
-          privacy: "/privacy/ChargeGlow_Battery_Animation_Privacy.html",
-          keywords: "charging animation battery fast charge neon effect alarm"
-        },
-        {
-          slug: "notchglow",
-          name: "NotchGlow: Dynamic Island Pill",
-          pkg: "com.n2tstudio.notchglow.island",
-          miPkg: "com.n2tstudio.notchglow.pill",
-          icon: "./icons/notchglow.webp",
-          tag: "POPULAR",
-          tagClass: "tag-violet",
-          cat: "Personalization",
-          desc: "Interactive camera cutout pill & music visualizer",
-          privacy: "/privacy/NotchGlow_Dynamic_Island_Pill_Privacy.html",
-          keywords: "dynamic island notch pill punch hole camera music popup"
-        },
-        {
-          slug: "thumbarc",
-          name: "Thumb Arc Launcher: One-Hand",
-          pkg: "com.thumbarc.launcher.onehand",
-          miPkg: null,
-          icon: "./icons/thumbarc.webp",
-          tag: "ONE-HAND",
-          tagClass: "tag-cyan",
-          cat: "Personalization",
-          desc: "Fast thumb-arc radial launcher for big phones",
-          privacy: "/privacy/Thumb_Arc_Launcher_Privacy.html",
-          keywords: "launcher one hand thumb arc radial home screen ultra"
-        },
-        {
-          slug: "gameturbo",
-          name: "Game Turbo: Crosshair & FPS Pro",
-          pkg: "com.n2tstudio.gameturbo.fps",
-          miPkg: null,
-          icon: "./icons/gameturbo.webp",
-          tag: "GAMING",
-          tagClass: "tag-amber",
-          cat: "Gaming",
-          desc: "Custom FPS crosshair overlay & real-time monitor",
-          privacy: "/privacy/GameTurbo_Crosshair_FPS_Pro_Privacy.html",
-          keywords: "game turbo crosshair aim scope fps monitor pubg codm"
-        },
-        {
-          slug: "waveclean",
-          name: "Speaker Cleaner & dB Meter",
-          pkg: "com.n2tstudio.waveclean.sound",
-          miPkg: "com.n2tstudio.waveclean.cleaner",
-          icon: "./icons/waveclean.webp",
-          tag: "TOOLS",
-          tagClass: "tag-cyan",
-          cat: "Audio",
-          desc: "Eject water & dust from speakers with sound waves",
-          privacy: "/privacy/WaveClean_Speaker_dB_Meter_Privacy.html",
-          keywords: "waveclean speaker cleaner eject water dust sound decibel db meter"
-        }
-      ];
+      const STORE = window.N2T_STORE_DATA || { flagshipIds: [], apps: [] };
+      const byId = new Map((STORE.apps || []).map(a => [a.id, a]));
+      const APPS = (STORE.flagshipIds || [])
+        .map(id => byId.get(id))
+        .filter(Boolean)
+        .map(a => ({
+          id: a.id,
+          slug: a.slug,
+          name: a.name,
+          pkg: a.pkg,
+          miPkg: a.miPkg || null,
+          icon: a.icon,
+          tag: a.tag,
+          tagClass: a.tagClass || "tag-cyan",
+          cat: a.bioCat || "Personalization",
+          desc: a.shortDesc || a.about || "",
+          version: a.version || "v1.0.0",
+          size: a.size || "6.8 MB",
+          screenCount: a.screenCount || 0,
+          privacy: a.privacy || "/",
+          keywords: a.keywords || ""
+        }));
 
       const gridEl = document.getElementById("appsGrid");
       const emptyEl = document.getElementById("emptyState");
@@ -1245,8 +1130,17 @@
              </div>`
           : "";
 
+        const specLine = `
+          <div class="app-specs">
+            <span>${esc(app.version)}</span>
+            <span>&middot;</span>
+            <span>${esc(app.size)}</span>
+            ${app.screenCount ? `<span>&middot;</span><span class="spec-cta">${app.screenCount} screenshots &rsaquo;</span>` : `<span class="spec-cta">Details &rsaquo;</span>`}
+          </div>
+        `;
+
         return `
-          <article class="app-card${isFeatured ? " featured" : ""}" data-slug="${esc(app.slug)}">
+          <article class="app-card${isFeatured ? " featured" : ""}" data-slug="${esc(app.slug)}" data-app-id="${esc(app.id)}">
             ${featuredRibbon}
             <div class="card-layout">
               <div class="card-top">
@@ -1260,6 +1154,7 @@
                   </div>
                   <h2 class="app-name">${esc(app.name)}</h2>
                   <p class="app-desc">${esc(app.desc)}</p>
+                  ${specLine}
                 </div>
               </div>
               <div class="card-actions">
@@ -1370,8 +1265,16 @@
 
       gridEl.addEventListener("click", (e) => {
         const copyBtn = e.target.closest("[data-copy-name]");
-        if (!copyBtn) return;
-        copyToClipboard(copyBtn.getAttribute("data-copy-name"), copyBtn);
+        if (copyBtn) {
+          e.stopPropagation();
+          copyToClipboard(copyBtn.getAttribute("data-copy-name"), copyBtn);
+          return;
+        }
+        if (e.target.closest("a.btn")) return;
+        const card = e.target.closest(".app-card[data-app-id]");
+        if (card && window.N2TStoreModal) {
+          window.N2TStoreModal.open(card.getAttribute("data-app-id"));
+        }
       });
 
       // Privacy policies modal
@@ -1401,6 +1304,11 @@
       });
 
       render();
+
+      // Auto-open Store Detail Modal when linked with ?app=<slug>
+      if (initialFeatured && window.N2TStoreModal) {
+        window.N2TStoreModal.open(initialFeatured.id, { updateUrl: false });
+      }
     })();
   </script>
 </body>
