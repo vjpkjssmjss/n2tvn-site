@@ -1,188 +1,358 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="canonical" href="https://n2tvn.com/">
-  <title>N2T Studio — Independent Android Apps &amp; 3D Games</title>
-  <meta name="description" content="Official website of N2T Studio — an independent mobile software studio in Vietnam building fast Android utilities, customization tools, and 3D arcade &amp; puzzle games.">
-  <meta name="theme-color" content="#081022">
+  <title>N2T Studio — Next-Gen Android Apps, Launchers &amp; 3D Games</title>
+  <meta name="description" content="Official hub of N2T Studio — an independent mobile software studio in Vietnam crafting 150+ native Android launchers, liquid-glass widgets, smart utilities, and 3D games distributed globally.">
+  <meta name="theme-color" content="#040712">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="/apple-touch-icon.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="N2T Studio">
-  <meta property="og:title" content="N2T Studio — Independent Android Apps &amp; 3D Games">
-  <meta property="og:description" content="Fast, reliable Android utilities and engaging 3D arcade &amp; puzzle games crafted by N2T Studio.">
+  <meta property="og:title" content="N2T Studio — Next-Gen Android Apps, Launchers &amp; 3D Games">
+  <meta property="og:description" content="Explore 150+ native Android launchers, widgets, audio utilities, and 3D games crafted by N2T Studio.">
   <meta property="og:url" content="https://n2tvn.com/">
   <meta property="og:image" content="https://n2tvn.com/og-cover.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="N2T Studio — Independent Android Apps &amp; 3D Games">
-  <meta name="twitter:description" content="Fast, reliable Android utilities and engaging 3D arcade &amp; puzzle games crafted by N2T Studio.">
+  <meta name="twitter:title" content="N2T Studio — Next-Gen Android Apps, Launchers &amp; 3D Games">
+  <meta name="twitter:description" content="Explore 150+ native Android launchers, widgets, audio utilities, and 3D games crafted by N2T Studio.">
   <meta name="twitter:image" content="https://n2tvn.com/og-cover.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
   <style>
     :root {
-      --bg: #070d1d;
-      --bg-soft: #0c152c;
-      --card: rgba(15, 25, 50, 0.78);
-      --card-hover: rgba(20, 34, 68, 0.94);
-      --border: rgba(148, 163, 184, 0.16);
-      --border-accent: rgba(56, 189, 248, 0.42);
-      --text: #f1f5f9;
-      --muted: #94a3b8;
+      --bg: #040712;
+      --bg-elevated: #090f22;
+      --surface: rgba(13, 20, 40, 0.72);
+      --surface-solid: #0d1428;
+      --surface-hover: rgba(20, 31, 60, 0.9);
+      --surface-glass: rgba(8, 13, 28, 0.76);
+      --border: rgba(148, 163, 184, 0.14);
+      --border-strong: rgba(148, 163, 184, 0.24);
+      --border-glow: rgba(56, 189, 248, 0.45);
+      --text: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --muted: #8b9bb4;
       --accent: #38bdf8;
       --accent-2: #818cf8;
       --accent-3: #34d399;
-      --shadow: 0 20px 50px rgba(2, 6, 23, 0.55);
-      --radius: 20px;
+      --accent-warm: #f59e0b;
+      --grid-dot: rgba(148, 163, 184, 0.11);
+      --shadow-sm: 0 8px 24px rgba(2, 6, 23, 0.35);
+      --shadow-lg: 0 24px 60px rgba(2, 6, 23, 0.65);
+      --radius-xl: 26px;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
     }
 
-    * { box-sizing: border-box; }
+    html[data-theme="light"] {
+      --bg: #f6f8fc;
+      --bg-elevated: #ffffff;
+      --surface: rgba(255, 255, 255, 0.86);
+      --surface-solid: #ffffff;
+      --surface-hover: #ffffff;
+      --surface-glass: rgba(255, 255, 255, 0.82);
+      --border: rgba(15, 23, 42, 0.09);
+      --border-strong: rgba(15, 23, 42, 0.16);
+      --border-glow: rgba(14, 165, 233, 0.45);
+      --text: #0f172a;
+      --text-secondary: #334155;
+      --muted: #64748b;
+      --accent: #0284c7;
+      --accent-2: #4f46e5;
+      --accent-3: #059669;
+      --grid-dot: rgba(15, 23, 42, 0.07);
+      --shadow-sm: 0 8px 24px rgba(15, 23, 42, 0.06);
+      --shadow-lg: 0 24px 54px rgba(15, 23, 42, 0.11);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
+
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Helvetica Neue", Arial, sans-serif;
-      background:
-        radial-gradient(900px 520px at 10% -5%, rgba(56, 189, 248, 0.16), transparent 60%),
-        radial-gradient(800px 500px at 90% 5%, rgba(129, 140, 248, 0.15), transparent 60%),
-        linear-gradient(180deg, #070d1d 0%, #0a1226 55%, #070c1a 100%);
+      font-family: var(--font-sans);
+      background-color: var(--bg);
       color: var(--text);
       line-height: 1.6;
       min-height: 100vh;
+      overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    /* Ambient Mesh + Dot Grid Backdrop */
+    .ambient-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background-image:
+        radial-gradient(920px 520px at 14% -8%, rgba(56, 189, 248, 0.16), transparent 62%),
+        radial-gradient(840px 500px at 88% 0%, rgba(129, 140, 248, 0.16), transparent 60%),
+        radial-gradient(640px 440px at 50% 42%, rgba(52, 211, 153, 0.06), transparent 65%),
+        radial-gradient(var(--grid-dot) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 100% 100%, 28px 28px;
+    }
+
+    html[data-theme="light"] .ambient-bg {
+      background-image:
+        radial-gradient(920px 520px at 14% -8%, rgba(14, 165, 233, 0.12), transparent 62%),
+        radial-gradient(840px 500px at 88% 0%, rgba(99, 102, 241, 0.11), transparent 60%),
+        radial-gradient(var(--grid-dot) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 28px 28px;
     }
 
     a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; }
 
     .container {
       width: 100%;
-      max-width: 1160px;
+      max-width: 1220px;
       margin: 0 auto;
       padding: 0 24px;
     }
 
-    /* Header */
-    header {
+    /* Floating Glass Header */
+    .header-wrap {
       position: sticky;
-      top: 0;
-      z-index: 40;
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      background: rgba(7, 13, 29, 0.78);
-      border-bottom: 1px solid var(--border);
+      top: 14px;
+      z-index: 60;
+      padding: 0 20px;
+      margin-top: 14px;
     }
 
-    .nav {
+    header.nav-pill {
+      max-width: 1220px;
+      margin: 0 auto;
+      height: 66px;
+      padding: 0 18px 0 20px;
+      border-radius: 999px;
+      background: var(--surface-glass);
+      border: 1px solid var(--border);
+      backdrop-filter: blur(20px) saturate(160%);
+      -webkit-backdrop-filter: blur(20px) saturate(160%);
+      box-shadow: var(--shadow-sm);
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 72px;
-      gap: 20px;
+      gap: 16px;
     }
 
     .brand {
       display: inline-flex;
       align-items: center;
-      gap: 12px;
+      gap: 11px;
       font-weight: 800;
-      font-size: 1.15rem;
-      letter-spacing: -0.02em;
+      font-size: 1.08rem;
+      letter-spacing: -0.03em;
+      white-space: nowrap;
     }
 
     .brand img {
-      height: 36px;
+      height: 30px;
       width: auto;
       display: block;
+      transition: background 0.2s ease, padding 0.2s ease;
     }
 
-    .brand-badge {
-      font-size: 0.72rem;
-      font-weight: 600;
+    html[data-theme="light"] .brand img {
+      background: #0b1328;
+      padding: 5px 9px;
+      height: 34px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.16);
+    }
+
+    .brand-pill {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      padding: 3px 9px;
+      border-radius: 999px;
       color: var(--accent);
       background: rgba(56, 189, 248, 0.12);
       border: 1px solid rgba(56, 189, 248, 0.28);
-      padding: 2px 8px;
-      border-radius: 999px;
-      letter-spacing: 0.03em;
     }
 
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 26px;
-      font-size: 0.94rem;
-      font-weight: 500;
-      color: #cbd5e1;
+      gap: 6px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-secondary);
     }
 
-    .nav-links a:hover { color: var(--accent); }
+    .nav-links a {
+      padding: 8px 14px;
+      border-radius: 999px;
+      transition: background 0.16s ease, color 0.16s ease;
+    }
+
+    .nav-links a:hover {
+      background: rgba(148, 163, 184, 0.11);
+      color: var(--text);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .icon-btn {
+      height: 38px;
+      min-width: 38px;
+      padding: 0 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(148, 163, 184, 0.08);
+      color: var(--text-secondary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      cursor: pointer;
+      font-size: 0.84rem;
+      font-weight: 600;
+      transition: border-color 0.18s ease, background 0.18s ease, color 0.18s ease;
+    }
+
+    .icon-btn:hover {
+      border-color: var(--border-glow);
+      color: var(--text);
+      background: rgba(56, 189, 248, 0.1);
+    }
+
+    .kbd {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      padding: 1px 6px;
+      border-radius: 6px;
+      border: 1px solid var(--border-strong);
+      color: var(--muted);
+    }
 
     .nav-cta {
-      padding: 9px 18px;
+      height: 38px;
+      padding: 0 18px;
       border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: #fff;
       background: linear-gradient(135deg, #0ea5e9, #6366f1);
-      color: #fff !important;
-      font-weight: 600;
-      font-size: 0.88rem;
-      box-shadow: 0 8px 20px rgba(14, 165, 233, 0.28);
+      box-shadow: 0 8px 22px rgba(14, 165, 233, 0.3);
       transition: transform 0.18s ease, box-shadow 0.18s ease;
+      white-space: nowrap;
     }
 
     .nav-cta:hover {
       transform: translateY(-1px);
-      box-shadow: 0 12px 26px rgba(14, 165, 233, 0.38);
+      box-shadow: 0 12px 28px rgba(14, 165, 233, 0.42);
     }
 
-    /* Hero */
+    .mobile-menu-btn {
+      display: none;
+    }
+
+    .mobile-drawer {
+      display: none;
+      max-width: 1220px;
+      margin: 10px auto 0;
+      padding: 14px;
+      border-radius: 22px;
+      background: var(--surface-solid);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-lg);
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .mobile-drawer.open { display: flex; }
+
+    .mobile-drawer a {
+      padding: 11px 14px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      color: var(--text-secondary);
+    }
+
+    .mobile-drawer a:hover {
+      background: rgba(56, 189, 248, 0.1);
+      color: var(--accent);
+    }
+
+    /* Hero Section */
     .hero {
-      padding: 78px 0 54px;
+      padding: 46px 0 32px;
       text-align: center;
     }
 
     .eyebrow {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      padding: 6px 14px;
+      gap: 9px;
+      padding: 6px 15px 6px 11px;
       border-radius: 999px;
       font-size: 0.82rem;
       font-weight: 600;
-      color: #bae6fd;
-      background: rgba(56, 189, 248, 0.1);
-      border: 1px solid rgba(56, 189, 248, 0.28);
-      margin-bottom: 20px;
+      color: var(--text-secondary);
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 18px;
     }
 
-    .dot {
-      width: 8px;
-      height: 8px;
+    .live-dot {
+      width: 9px;
+      height: 9px;
       border-radius: 50%;
-      background: var(--accent-3);
-      box-shadow: 0 0 10px var(--accent-3);
+      background: #10b981;
+      box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.2), 0 0 14px #10b981;
+      animation: pulse 2.2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.18); opacity: 0.78; }
     }
 
     .hero h1 {
-      margin: 0 auto 18px;
-      max-width: 820px;
-      font-size: clamp(2.2rem, 5vw, 3.6rem);
-      line-height: 1.12;
-      font-weight: 850;
-      letter-spacing: -0.03em;
+      margin: 0 auto 16px;
+      max-width: 960px;
+      font-size: clamp(2.15rem, 4.7vw, 3.65rem);
+      line-height: 1.09;
+      font-weight: 800;
+      letter-spacing: -0.04em;
     }
 
     .gradient-text {
-      background: linear-gradient(90deg, #38bdf8 0%, #818cf8 55%, #34d399 100%);
+      background: linear-gradient(95deg, #38bdf8 0%, #818cf8 48%, #34d399 100%);
       -webkit-background-clip: text;
       background-clip: text;
       color: transparent;
     }
 
-    .hero p {
-      margin: 0 auto 30px;
+    .hero-lead {
+      margin: 0 auto 24px;
       max-width: 680px;
-      font-size: 1.08rem;
+      font-size: clamp(0.96rem, 1.5vw, 1.08rem);
       color: var(--muted);
     }
 
@@ -190,79 +360,180 @@
       display: flex;
       justify-content: center;
       flex-wrap: wrap;
-      gap: 14px;
-      margin-bottom: 46px;
+      gap: 12px;
+      margin-bottom: 30px;
     }
 
     .btn-primary {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      padding: 13px 26px;
-      border-radius: 14px;
+      gap: 9px;
+      padding: 14px 28px;
+      border-radius: 15px;
       font-weight: 700;
       font-size: 0.96rem;
       background: linear-gradient(135deg, #0ea5e9, #6366f1);
       color: #fff;
-      box-shadow: 0 12px 30px rgba(14, 165, 233, 0.3);
-      transition: transform 0.18s ease, box-shadow 0.18s ease;
+      border: 0;
+      cursor: pointer;
+      box-shadow: 0 14px 34px rgba(14, 165, 233, 0.34);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
 
     .btn-primary:hover {
       transform: translateY(-2px);
-      box-shadow: 0 16px 34px rgba(14, 165, 233, 0.4);
+      box-shadow: 0 18px 40px rgba(14, 165, 233, 0.46);
     }
 
     .btn-secondary {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      padding: 13px 24px;
-      border-radius: 14px;
+      gap: 9px;
+      padding: 14px 24px;
+      border-radius: 15px;
       font-weight: 600;
       font-size: 0.96rem;
-      background: rgba(15, 23, 42, 0.75);
-      border: 1px solid var(--border);
-      color: #e2e8f0;
-      transition: border-color 0.18s ease, background 0.18s ease;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      color: var(--text);
+      cursor: pointer;
+      transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease;
     }
 
     .btn-secondary:hover {
-      border-color: var(--border-accent);
-      background: rgba(30, 41, 59, 0.85);
+      transform: translateY(-2px);
+      border-color: var(--border-glow);
+      background: var(--surface-hover);
     }
 
-    .stats {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
+    /* Icon Showcase Marquee */
+    .marquee-shell {
+      position: relative;
+      overflow: hidden;
+      margin: 0 auto 30px;
+      padding: 8px 0;
+      mask-image: linear-gradient(90deg, transparent 0%, #000 10%, #000 90%, transparent 100%);
+      -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 10%, #000 90%, transparent 100%);
+    }
+
+    .marquee-track {
+      display: flex;
       gap: 16px;
-      max-width: 960px;
+      width: max-content;
+      animation: scrollLeft 48s linear infinite;
+    }
+
+    .marquee-track.reverse {
+      margin-top: 14px;
+      animation: scrollRight 54s linear infinite;
+    }
+
+    .marquee-shell:hover .marquee-track {
+      animation-play-state: paused;
+    }
+
+    @keyframes scrollLeft {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+
+    @keyframes scrollRight {
+      from { transform: translateX(-50%); }
+      to { transform: translateX(0); }
+    }
+
+    .marquee-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      padding: 8px 16px 8px 8px;
+      border-radius: 18px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      cursor: pointer;
+      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .marquee-chip:hover {
+      transform: translateY(-3px) scale(1.02);
+      border-color: var(--border-glow);
+      background: var(--surface-hover);
+    }
+
+    .marquee-chip img {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      object-fit: cover;
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.35);
+    }
+
+    .marquee-chip-info {
+      text-align: left;
+      line-height: 1.25;
+    }
+
+    .marquee-chip-name {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--text);
+      white-space: nowrap;
+    }
+
+    .marquee-chip-tag {
+      font-size: 0.72rem;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    /* Bento Metrics Strip */
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+      max-width: 1040px;
       margin: 0 auto;
     }
 
-    .stat-card {
-      background: var(--card);
+    .metric-card {
+      background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 18px 16px;
-      text-align: center;
+      border-radius: var(--radius-lg);
+      padding: 20px 18px;
+      text-align: left;
+      position: relative;
+      overflow: hidden;
+      transition: border-color 0.2s ease, transform 0.2s ease;
     }
 
-    .stat-value {
-      font-size: 1.55rem;
+    .metric-card:hover {
+      border-color: var(--border-glow);
+      transform: translateY(-2px);
+    }
+
+    .metric-val {
+      font-size: 1.75rem;
       font-weight: 800;
-      color: #fff;
-      letter-spacing: -0.02em;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      color: var(--text);
     }
 
-    .stat-label {
-      font-size: 0.82rem;
+    .metric-lbl {
+      font-size: 0.83rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      margin-top: 4px;
+    }
+
+    .metric-sub {
+      font-size: 0.75rem;
       color: var(--muted);
       margin-top: 2px;
     }
 
-    /* Section Headings */
-    section { padding: 54px 0; }
+    /* Sections */
+    section { padding: 58px 0; }
 
     .section-head {
       display: flex;
@@ -273,101 +544,308 @@
       margin-bottom: 28px;
     }
 
+    .section-kicker {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
     .section-title {
       margin: 0 0 6px;
-      font-size: clamp(1.6rem, 3vw, 2.15rem);
+      font-size: clamp(1.65rem, 3.1vw, 2.3rem);
       font-weight: 800;
-      letter-spacing: -0.025em;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
     }
 
     .section-sub {
       margin: 0;
       color: var(--muted);
       font-size: 0.96rem;
+      max-width: 600px;
     }
 
-    /* Filter Pills */
-    .filters {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .filter-btn {
-      appearance: none;
-      border: 1px solid var(--border);
-      background: rgba(15, 23, 42, 0.7);
-      color: #cbd5e1;
-      padding: 8px 16px;
-      border-radius: 999px;
-      font-size: 0.86rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.16s ease;
-    }
-
-    .filter-btn:hover {
-      border-color: var(--border-accent);
-      color: #fff;
-    }
-
-    .filter-btn.active {
-      background: linear-gradient(135deg, rgba(14, 165, 233, 0.25), rgba(99, 102, 241, 0.28));
-      border-color: var(--accent);
-      color: #fff;
-    }
-
-    /* App Grid */
-    .grid {
+    /* Spotlight Grid */
+    .spotlight-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 20px;
     }
 
-    .app-card {
-      background: var(--card);
+    .spot-card {
+      position: relative;
+      border-radius: var(--radius-xl);
+      padding: 24px;
+      background:
+        linear-gradient(155deg, rgba(56, 189, 248, 0.08), rgba(129, 140, 248, 0.06) 45%, transparent 75%),
+        var(--surface);
       border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 20px;
+      box-shadow: var(--shadow-sm);
       display: flex;
       flex-direction: column;
       gap: 14px;
-      box-shadow: var(--shadow);
-      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+      cursor: pointer;
+      overflow: hidden;
+      transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .spot-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(360px circle at var(--mx, 50%) var(--my, 0%), rgba(56, 189, 248, 0.14), transparent 60%);
+      opacity: 0;
+      transition: opacity 0.25s ease;
+      pointer-events: none;
+    }
+
+    .spot-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-glow);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .spot-card:hover::before { opacity: 1; }
+
+    /* Catalog Toolbar */
+    .catalog-toolbar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      padding: 18px;
+      margin-bottom: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .toolbar-top {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .search-box {
+      position: relative;
+      flex: 1;
+      min-width: 240px;
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 15px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--muted);
+      pointer-events: none;
+    }
+
+    .search-input {
+      width: 100%;
+      height: 46px;
+      padding: 0 42px 0 44px;
+      border-radius: 14px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-elevated);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.94rem;
+      outline: none;
+      transition: border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .search-input::placeholder { color: var(--muted); }
+
+    .search-input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.16);
+    }
+
+    .search-clear {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      border: 0;
+      background: rgba(148, 163, 184, 0.16);
+      color: var(--text);
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+    }
+
+    .search-clear.visible { display: inline-flex; }
+
+    .sort-select {
+      height: 46px;
+      padding: 0 16px;
+      border-radius: 14px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-elevated);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      outline: none;
+    }
+
+    .filters-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .filter-pill {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: rgba(148, 163, 184, 0.07);
+      color: var(--text-secondary);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      transition: all 0.16s ease;
+    }
+
+    .filter-pill:hover {
+      border-color: var(--border-glow);
+      color: var(--text);
+    }
+
+    .filter-pill.active {
+      background: linear-gradient(135deg, rgba(14, 165, 233, 0.22), rgba(99, 102, 241, 0.26));
+      border-color: var(--accent);
+      color: var(--text);
+      box-shadow: 0 4px 14px rgba(14, 165, 233, 0.18);
+    }
+
+    .pill-count {
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 1px 7px;
+      border-radius: 999px;
+      background: rgba(148, 163, 184, 0.16);
+      color: var(--muted);
+    }
+
+    .filter-pill.active .pill-count {
+      background: rgba(56, 189, 248, 0.25);
+      color: var(--accent);
+    }
+
+    /* App Grid & Cards */
+    .catalog-meta-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px;
+      font-size: 0.86rem;
+      color: var(--muted);
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .app-card {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
     }
 
     .app-card:hover {
       transform: translateY(-4px);
-      border-color: var(--border-accent);
-      background: var(--card-hover);
+      border-color: var(--border-glow);
+      background: var(--surface-hover);
+      box-shadow: var(--shadow-lg);
     }
 
-    .app-card.hidden { display: none; }
+    .card-badge {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      font-size: 0.66rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 999px;
+    }
+
+    .badge-new {
+      color: #052e16;
+      background: linear-gradient(135deg, #34d399, #38bdf8);
+    }
+
+    .badge-flagship {
+      color: #e0e7ff;
+      background: linear-gradient(135deg, #4f46e5, #0ea5e9);
+    }
 
     .app-top {
       display: flex;
       align-items: center;
       gap: 14px;
+      padding-right: 48px;
     }
 
     .app-icon {
       width: 64px;
       height: 64px;
-      border-radius: 16px;
+      border-radius: 17px;
       object-fit: cover;
       flex-shrink: 0;
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.35);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 10px 22px rgba(0, 0, 0, 0.32);
+      transition: transform 0.22s ease;
+    }
+
+    .app-card:hover .app-icon,
+    .spot-card:hover .app-icon {
+      transform: scale(1.05);
     }
 
     .app-meta { min-width: 0; }
 
     .app-name {
-      margin: 0 0 4px;
-      font-size: 1.03rem;
+      margin: 0 0 5px;
+      font-size: 1rem;
       font-weight: 750;
-      line-height: 1.28;
-      color: #fff;
+      line-height: 1.26;
+      color: var(--text);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
     }
 
     .tag-row {
@@ -377,36 +855,35 @@
     }
 
     .tag {
-      font-size: 0.72rem;
-      font-weight: 600;
+      font-size: 0.7rem;
+      font-weight: 700;
       padding: 2px 9px;
       border-radius: 999px;
-      letter-spacing: 0.02em;
+      letter-spacing: 0.01em;
     }
 
-    .tag-game {
-      color: #c4b5fd;
-      background: rgba(139, 92, 246, 0.16);
-      border: 1px solid rgba(139, 92, 246, 0.32);
-    }
+    .tag-launcher { color: #f472b6; background: rgba(244, 114, 182, 0.14); border: 1px solid rgba(244, 114, 182, 0.3); }
+    .tag-personalization { color: #a78bfa; background: rgba(139, 92, 246, 0.15); border: 1px solid rgba(139, 92, 246, 0.32); }
+    .tag-utility { color: #38bdf8; background: rgba(14, 165, 233, 0.14); border: 1px solid rgba(56, 189, 248, 0.3); }
+    .tag-audio { color: #fbbf24; background: rgba(245, 158, 11, 0.14); border: 1px solid rgba(245, 158, 11, 0.3); }
+    .tag-game { color: #34d399; background: rgba(16, 185, 129, 0.14); border: 1px solid rgba(52, 211, 153, 0.3); }
+    .tag-offline { color: var(--muted); background: rgba(148, 163, 184, 0.1); border: 1px solid var(--border); }
 
-    .tag-tool {
-      color: #7dd3fc;
-      background: rgba(14, 165, 233, 0.15);
-      border: 1px solid rgba(56, 189, 248, 0.3);
-    }
-
-    .tag-offline {
-      color: #6ee7b7;
-      background: rgba(16, 185, 129, 0.14);
-      border: 1px solid rgba(52, 211, 153, 0.28);
-    }
+    html[data-theme="light"] .tag-launcher { color: #be185d; }
+    html[data-theme="light"] .tag-personalization { color: #6d28d9; }
+    html[data-theme="light"] .tag-utility { color: #0369a1; }
+    html[data-theme="light"] .tag-audio { color: #b45309; }
+    html[data-theme="light"] .tag-game { color: #047857; }
 
     .app-desc {
       margin: 0;
-      font-size: 0.89rem;
-      color: #cbd5e1;
+      font-size: 0.875rem;
+      color: var(--text-secondary);
       flex: 1;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
     }
 
     .app-footer {
@@ -415,44 +892,124 @@
       justify-content: space-between;
       gap: 10px;
       padding-top: 12px;
-      border-top: 1px solid rgba(148, 163, 184, 0.12);
-      font-size: 0.78rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.76rem;
     }
 
     .pkg {
       color: var(--muted);
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-family: var(--font-mono);
       overflow: hidden;
       text-overflow: ellipsis;
+      white-space: nowrap;
+      max-width: 65%;
+    }
+
+    .card-actions-inline {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
       white-space: nowrap;
     }
 
     .policy-link {
       color: var(--accent);
-      font-weight: 600;
-      white-space: nowrap;
+      font-weight: 700;
     }
 
     .policy-link:hover { text-decoration: underline; }
 
-    /* Pillars / About */
+    .load-more-wrap {
+      margin-top: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 54px 20px;
+      background: var(--surface);
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius-xl);
+      color: var(--muted);
+    }
+
+    /* Ecosystem Strip */
+    .stores-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .store-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 20px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .store-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--border-glow);
+    }
+
+    .store-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 1rem;
+      color: #fff;
+      margin-bottom: 4px;
+    }
+
+    .store-card h3 {
+      margin: 0;
+      font-size: 0.96rem;
+      font-weight: 750;
+    }
+
+    .store-card p {
+      margin: 0;
+      font-size: 0.8rem;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+
+    /* Pillars */
     .pillars {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 20px;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
     }
 
     .pillar {
-      background: var(--card);
+      background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: var(--radius);
+      border-radius: var(--radius-lg);
       padding: 24px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .pillar:hover {
+      border-color: var(--border-glow);
+      transform: translateY(-2px);
     }
 
     .pillar-icon {
       width: 44px;
       height: 44px;
-      border-radius: 12px;
+      border-radius: 13px;
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -464,33 +1021,36 @@
 
     .pillar h3 {
       margin: 0 0 8px;
-      font-size: 1.06rem;
+      font-size: 1.03rem;
       font-weight: 750;
     }
 
     .pillar p {
       margin: 0;
-      font-size: 0.91rem;
+      font-size: 0.88rem;
       color: var(--muted);
     }
 
-    /* Contact Card */
+    /* Contact Box */
     .contact-box {
-      background: linear-gradient(135deg, rgba(14, 30, 62, 0.92), rgba(20, 24, 58, 0.92));
-      border: 1px solid var(--border-accent);
-      border-radius: 24px;
-      padding: 36px;
+      background:
+        radial-gradient(600px 300px at 0% 0%, rgba(56, 189, 248, 0.15), transparent 65%),
+        radial-gradient(500px 280px at 100% 100%, rgba(129, 140, 248, 0.14), transparent 65%),
+        var(--surface);
+      border: 1px solid var(--border-glow);
+      border-radius: var(--radius-xl);
+      padding: 38px;
       display: grid;
-      grid-template-columns: 1.2fr 1fr;
-      gap: 28px;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 32px;
       align-items: center;
-      box-shadow: var(--shadow);
+      box-shadow: var(--shadow-lg);
     }
 
     .contact-list {
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 11px;
     }
 
     .contact-item {
@@ -500,19 +1060,53 @@
       gap: 12px;
       padding: 13px 16px;
       border-radius: 14px;
-      background: rgba(7, 13, 29, 0.65);
+      background: var(--bg-elevated);
       border: 1px solid var(--border);
-      font-size: 0.9rem;
+      font-size: 0.88rem;
     }
 
-    .contact-item span { color: var(--muted); font-size: 0.82rem; }
-    .contact-item a { color: #7dd3fc; font-weight: 600; word-break: break-all; }
-    .contact-item a:hover { text-decoration: underline; }
+    .contact-item-left {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .contact-item-left span {
+      color: var(--muted);
+      font-size: 0.76rem;
+      font-weight: 600;
+    }
+
+    .contact-item-left a {
+      color: var(--accent);
+      font-weight: 700;
+      word-break: break-all;
+    }
+
+    .contact-item-left a:hover { text-decoration: underline; }
+
+    .copy-mini {
+      border: 1px solid var(--border-strong);
+      background: transparent;
+      color: var(--text-secondary);
+      border-radius: 9px;
+      padding: 5px 10px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: all 0.16s ease;
+    }
+
+    .copy-mini:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
 
     /* Footer */
     footer {
       border-top: 1px solid var(--border);
-      padding: 28px 0 42px;
+      padding: 32px 0 46px;
       margin-top: 24px;
       color: var(--muted);
       font-size: 0.86rem;
@@ -529,365 +1123,489 @@
     .footer-links {
       display: flex;
       flex-wrap: wrap;
-      gap: 18px;
+      gap: 20px;
+      font-weight: 600;
     }
 
     .footer-links a:hover { color: var(--accent); }
 
-    @media (max-width: 960px) {
-      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .pillars { grid-template-columns: 1fr; }
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 120;
+      background: rgba(2, 6, 23, 0.72);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    .modal-card {
+      width: 100%;
+      max-width: 560px;
+      border-radius: 26px;
+      background: var(--surface-solid);
+      border: 1px solid var(--border-strong);
+      box-shadow: 0 32px 80px rgba(0, 0, 0, 0.6);
+      padding: 28px;
+      position: relative;
+      animation: modalIn 0.2s cubic-bezier(0.2, 0.9, 0.2, 1);
+    }
+
+    @keyframes modalIn {
+      from { opacity: 0; transform: translateY(14px) scale(0.97); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 18px;
+      right: 18px;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: rgba(148, 163, 184, 0.1);
+      color: var(--text);
+      font-size: 1.15rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-close:hover { border-color: var(--accent); color: var(--accent); }
+
+    .modal-head {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin-bottom: 18px;
+      padding-right: 36px;
+    }
+
+    .modal-icon {
+      width: 82px;
+      height: 82px;
+      border-radius: 22px;
+      object-fit: cover;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.38);
+      flex-shrink: 0;
+    }
+
+    .modal-title {
+      margin: 0 0 8px;
+      font-size: 1.32rem;
+      font-weight: 800;
+      line-height: 1.22;
+    }
+
+    .modal-desc {
+      margin: 0 0 20px;
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      line-height: 1.65;
+    }
+
+    .modal-info-box {
+      padding: 14px 16px;
+      border-radius: 16px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .modal-info-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.84rem;
+    }
+
+    .modal-info-row span.lbl { color: var(--muted); font-weight: 600; }
+    .modal-info-row code {
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      color: var(--text);
+      word-break: break-all;
+    }
+
+    .modal-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .modal-actions a {
+      flex: 1;
+      justify-content: center;
+      min-width: 170px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      z-index: 200;
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: var(--text);
+      color: var(--bg);
+      font-size: 0.84rem;
+      font-weight: 700;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Back to Top */
+    .top-btn {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 50;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-solid);
+      color: var(--text);
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .top-btn.visible { opacity: 1; pointer-events: auto; }
+    .top-btn:hover { transform: translateY(-2px); border-color: var(--accent); color: var(--accent); }
+
+    @media (max-width: 1080px) {
+      .grid, .spotlight-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .stores-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .pillars { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .metrics-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 820px) {
+      .nav-links, .nav-cta, .kbd { display: none; }
+      .mobile-menu-btn { display: inline-flex; }
       .contact-box { grid-template-columns: 1fr; padding: 26px; }
-      .stats { grid-template-columns: repeat(2, 1fr); }
     }
 
     @media (max-width: 640px) {
-      .nav-links { display: none; }
-      .grid { grid-template-columns: 1fr; }
-      .hero { padding: 54px 0 36px; }
+      .header-wrap { padding: 0 12px; top: 10px; }
+      header.nav-pill { height: 58px; padding: 0 10px 0 14px; gap: 8px; }
+      .brand { font-size: 0.98rem; gap: 8px; }
+      .brand img { height: 26px; }
+      .brand-pill { display: none; }
+      .nav-actions { gap: 6px; }
+      .icon-btn { height: 36px; width: 36px; min-width: 36px; padding: 0; }
+      .container { padding: 0 16px; }
+      .grid, .spotlight-grid, .pillars { grid-template-columns: 1fr; }
+      .stores-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .hero { padding: 34px 0 24px; }
+      .hero h1 { font-size: 1.98rem; }
+      .eyebrow { font-size: 0.75rem; padding: 5px 12px; }
+      .modal-card { padding: 22px; }
     }
   </style>
 </head>
 <body>
-  <header>
-    <div class="container nav">
+  <div class="ambient-bg" aria-hidden="true"></div>
+
+  <div class="header-wrap">
+    <header class="nav-pill">
       <a class="brand" href="#top">
         <img src="/logo.svg" alt="N2T Studio Logo">
         <span>N2T Studio</span>
-        <span class="brand-badge">ANDROID</span>
+        <span class="brand-pill" id="navAppCount">150+ APPS</span>
       </a>
+
       <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#spotlight">Spotlight</a>
         <a href="#catalog">Catalog</a>
-        <a href="#about">About</a>
-        <a href="#contact">Support</a>
+        <a href="#ecosystem">Ecosystem</a>
+        <a href="#standards">Standards</a>
         <a href="/app-ads.txt">app-ads.txt</a>
-        <a class="nav-cta" href="#contact">Contact Studio</a>
       </nav>
-    </div>
-  </header>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="quickSearchBtn" type="button" title="Search apps (Ctrl+K)">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="kbd">Ctrl K</span>
+        </button>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle color theme" title="Switch Light / Dark theme">
+          <svg id="iconSun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg id="iconMoon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <a class="nav-cta" href="#contact">Support</a>
+        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Open menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <nav class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation">
+      <a href="#spotlight">Spotlight Releases</a>
+      <a href="#catalog">Full App Catalog</a>
+      <a href="#ecosystem">Global App Stores</a>
+      <a href="#standards">Engineering Standards</a>
+      <a href="#contact">Developer Support</a>
+      <a href="/app-ads.txt">app-ads.txt</a>
+    </nav>
+  </div>
 
   <main id="top">
     <section class="hero">
       <div class="container">
         <div class="eyebrow">
-          <span class="dot"></span>
-          Independent Mobile Software Studio • Vietnam
-        </div>
-        <h1>
-          Crafting <span class="gradient-text">3D Casual Games</span> &amp; Smart Android Utilities
-        </h1>
-        <p>
-          N2T Studio builds lightweight, native Android applications and engaging offline-friendly games engineered for smooth performance across modern phones, tablets, and foldable devices.
-        </p>
-        <div class="hero-actions">
-          <a class="btn-primary" href="#catalog">Explore Games &amp; Apps</a>
-          <a class="btn-secondary" href="#contact">Developer Support</a>
+          <span class="live-dot"></span>
+          <span>Independent Android Studio • Vietnam • Updated Dec 2026</span>
         </div>
 
-        <div class="stats">
-          <div class="stat-card">
-            <div class="stat-value">30+</div>
-            <div class="stat-label">Published Android Releases</div>
+        <h1>
+          Crafting <span class="gradient-text">Next-Gen Android</span><br>Apps, Launchers &amp; 3D Games
+        </h1>
+
+        <p class="hero-lead">
+          N2T Studio designs ultra-fast native Android software, liquid-glass customization suites, audio &amp; network utilities, and tactile 3D arcade games built for modern phones and foldables.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn-primary" href="#catalog">
+            <span>Explore Full Catalog</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+          </a>
+          <a class="btn-secondary" href="#spotlight">Latest Dec 2026 Drops</a>
+          <a class="btn-secondary" href="#contact">Developer Support</a>
+        </div>
+      </div>
+
+      <!-- Dual-Row Interactive App Showcase Marquee -->
+      <div class="marquee-shell" aria-label="Featured N2T Studio app icons">
+        <div class="marquee-track" id="marqueeRow1"></div>
+        <div class="marquee-track reverse" id="marqueeRow2"></div>
+      </div>
+
+      <div class="container">
+        <div class="metrics-grid">
+          <div class="metric-card">
+            <div class="metric-val" id="statTotalApps">157+</div>
+            <div class="metric-lbl">Original Android Titles</div>
+            <div class="metric-sub">Launchers, Widgets, Tools &amp; Games</div>
           </div>
-          <div class="stat-card">
-            <div class="stat-value">API 35+</div>
-            <div class="stat-label">Modern Android Target SDK</div>
+          <div class="metric-card">
+            <div class="metric-val">5 Stores</div>
+            <div class="metric-lbl">Global Distribution</div>
+            <div class="metric-sub">Samsung, Xiaomi, Huawei, RuStore &amp; more</div>
           </div>
-          <div class="stat-card">
-            <div class="stat-value">100%</div>
-            <div class="stat-label">Signed &amp; Verified Releases</div>
+          <div class="metric-card">
+            <div class="metric-val">API 35+</div>
+            <div class="metric-lbl">Android 15 &amp; 16 Ready</div>
+            <div class="metric-sub">Edge-to-Edge &amp; 16KB Page Aligned</div>
           </div>
-          <div class="stat-card">
-            <div class="stat-value">Global</div>
-            <div class="stat-label">Multi-Language Distribution</div>
+          <div class="metric-card">
+            <div class="metric-val">100%</div>
+            <div class="metric-lbl">Signed &amp; Privacy-First</div>
+            <div class="metric-sub">Public Policy &amp; Verified app-ads.txt</div>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- Spotlight Releases -->
+    <section id="spotlight">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Featured Highlights</span>
+            <h2 class="section-title">New Drops &amp; Flagship Releases</h2>
+            <p class="section-sub">Our newest liquid-glass launchers, 4D gyro wallpapers, AI camera helpers, and top-downloaded utilities.</p>
+          </div>
+          <a class="btn-secondary" href="#catalog" id="viewNewFilterBtn">View All New Releases →</a>
+        </div>
+
+        <div class="spotlight-grid" id="spotlightGrid"></div>
+      </div>
+    </section>
+
+    <!-- Full Interactive Catalog -->
     <section id="catalog">
       <div class="container">
         <div class="section-head">
           <div>
-            <h2 class="section-title">Featured Games &amp; Applications</h2>
-            <p class="section-sub">Selected original titles developed and maintained by N2T Studio.</p>
-          </div>
-          <div class="filters" role="tablist" aria-label="Filter catalog">
-            <button class="filter-btn active" data-filter="all" type="button">All (12)</button>
-            <button class="filter-btn" data-filter="game" type="button">Games (6)</button>
-            <button class="filter-btn" data-filter="tool" type="button">Utilities &amp; Personalization (6)</button>
+            <span class="section-kicker">Complete Portfolio</span>
+            <h2 class="section-title">Official App &amp; Game Catalog</h2>
+            <p class="section-sub">Search, filter by category, or inspect any release to view its package ID and public Privacy Policy.</p>
           </div>
         </div>
 
-        <div class="grid" id="appGrid">
-          <!-- GAMES -->
-          <article class="app-card" data-category="game">
-            <div class="app-top">
-              <img class="app-icon" src="/assets/icons/squad_rush.png" alt="Squad Rush 3D: Monster Arena icon" loading="lazy">
-              <div class="app-meta">
-                <h3 class="app-name">Squad Rush 3D: Monster Arena</h3>
-                <div class="tag-row">
-                  <span class="tag tag-game">3D Action Runner</span>
-                  <span class="tag tag-offline">Offline</span>
-                </div>
-              </div>
+        <div class="catalog-toolbar">
+          <div class="toolbar-top">
+            <div class="search-box">
+              <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <input class="search-input" id="searchInput" type="search" placeholder="Search 157 apps by name, feature, or package ID (e.g. LiquidOS, NeonEdge, EQ)..." autocomplete="off">
+              <button class="search-clear" id="searchClear" type="button" aria-label="Clear search">×</button>
             </div>
-            <p class="app-desc">Fast-paced 3D crowd-runner action game with tactical math gates, recruitable beast allies, dynamic obstacle courses, and 10 giant monster bosses.</p>
-            <div class="app-footer">
-              <span class="pkg">com.n2tstudio.squadrush.arcade</span>
-              <a class="policy-link" href="/privacy/Squad_Rush_3D_Monster_Arena_Privacy.html">Privacy Policy</a>
-            </div>
-          </article>
+            <select class="sort-select" id="sortSelect" aria-label="Sort releases">
+              <option value="featured">Sort: Featured &amp; Newest</option>
+              <option value="newest">Sort: New Releases First</option>
+              <option value="az">Sort: Name (A → Z)</option>
+            </select>
+          </div>
 
-          <article class="app-card" data-category="game">
-            <div class="app-top">
-              <img class="app-icon" src="/assets/icons/12_slimes.png" alt="12 Slimes: 100 Days Defense icon" loading="lazy">
-              <div class="app-meta">
-                <h3 class="app-name">12 Slimes: 100 Days Defense</h3>
-                <div class="tag-row">
-                  <span class="tag tag-game">Tower Defense RPG</span>
-                  <span class="tag tag-offline">Offline</span>
-                </div>
-              </div>
-            </div>
-            <p class="app-desc">Command 12 unique soft-body Slime heroes, upgrade an evolving 5-tier Fortress, trigger Ultra Fusion combos, and survive 100 days of island bosses.</p>
-            <div class="app-footer">
-              <span class="pkg">com.n2tstudio.slimeisland.defense</span>
-              <a class="policy-link" href="/privacy/12_Slimes_100_Days_Defense_Privacy.html">Privacy Policy</a>
-            </div>
-          </article>
+          <div class="filters-row" id="filterRow" role="tablist" aria-label="Filter apps by category"></div>
+        </div>
 
-          <article class="app-card" data-category="game">
-            <div class="app-top">
-              <img class="app-icon" src="/assets/icons/slime_rush.png" alt="Slime Rush 3D: Jelly Squad icon" loading="lazy">
-              <div class="app-meta">
-                <h3 class="app-name">Slime Rush 3D: Jelly Squad</h3>
-                <div class="tag-row">
-                  <span class="tag tag-game">3D Arcade</span>
-                  <span class="tag tag-offline">Offline</span>
-                </div>
-              </div>
-            </div>
-            <p class="app-desc">Lead a bouncy squad of elastic Jelly Slimes through multiplier gates, unlock 12 Slime skins, explore 5 island biomes, and defeat 10 giant bosses.</p>
-            <div class="app-footer">
-              <span class="pkg">com.n2tstudio.slimerush.arcade</span>
-              <a class="policy-link" href="/privacy/Slime_Rush_3D_Jelly_Squad_Privacy.html">Privacy Policy</a>
-            </div>
-          </article>
+        <div class="catalog-meta-bar">
+          <div id="catalogCountText">Showing releases...</div>
+          <div>Click any card for quick details &amp; support shortcuts</div>
+        </div>
 
-          <article class="app-card" data-category="game">
-            <div class="app-top">
-              <img class="app-icon" src="/assets/icons/zenwood.png" alt="ZenWood 3D: Block Puzzle icon" loading="lazy">
-              <div class="app-meta">
-                <h3 class="app-name">ZenWood 3D: Block Puzzle</h3>
-                <div class="tag-row">
-                  <span class="tag tag-game">3D Puzzle</span>
-                  <span class="tag tag-offline">Offline</span>
-                </div>
-              </div>
-            </div>
-            <p class="app-desc">Relaxing tactile wooden block puzzle crafted with warm 3D materials, combo streak clears, soothing audio feedback, and endless brain-training modes.</p>
-            <div class="app-footer">
-              <span class="pkg">com.n2tstudio.zenwood3d.puzzle</span>
-              <a class="policy-link" href="/privacy/ZenWood_3D_Block_Puzzle_Privacy.html">Privacy Policy</a>
-            </div>
-          </article>
+        <div class="grid" id="appGrid"></div>
 
-          <article class="app-card" data-category="game">
-            <div class="app-top">
-              <img class="app-icon" src="/assets/icons/emoji_pair.png" alt="Emoji Pair Connect Puzzle icon" loading="lazy">
-              <div class="app-meta">
-                <h3 class="app-name">Emoji Pair Connect Puzzle</h3>
-                <div class="tag-row">
-                  <span class="tag tag-game">Casual Puzzle</span>
-                  <span class="tag tag-offline">Offline</span>
-                </div>
-              </div>
-            </div>
-            <p class="app-desc">Match expressive emoji pairs through clever logic associations, multi-level challenges, smart hints, and crisp visual boards for all ages.</p>
-            <div class="app-footer">
-              <span class="pkg">com.n2tstudio.emojipair.puzzle</span>
-              <a class="policy-link" href="/privacy/Emoji_Pair_Connect_Puzzle_Privacy.html">Privacy Policy</a>
-            </div>
-          </article>
+        <div class="load-more-wrap" id="loadMoreWrap"></div>
+      </div>
+    </section>
 
-          <article class="app-card" data-category="game">
-            <div class="app-top">
-              <img class="app-icon" src="/assets/icons/neon_war.png" alt="Neon War: Heaven vs Hell icon" loading="lazy">
-              <div class="app-meta">
-                <h3 class="app-name">Neon War: Heaven vs Hell</h3>
-                <div class="tag-row">
-                  <span class="tag tag-game">Tactical Arcade</span>
-                  <span class="tag tag-offline">Offline</span>
-                </div>
-              </div>
-            </div>
-            <p class="app-desc">High-contrast neon strategy arena featuring intense faction clashes, glowing particle effects, power upgrades, and rapid wave battles.</p>
-            <div class="app-footer">
-              <span class="pkg">com.n2tstudio.heavenhell.battle</span>
-              <a class="policy-link" href="/privacy/Neon_War_Heaven_vs_Hell_Privacy.html">Privacy Policy</a>
-            </div>
-          </article>
+    <!-- Multi-Store Distribution Ecosystem -->
+    <section id="ecosystem">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Multi-Store Footprint</span>
+            <h2 class="section-title">Global Distribution Ecosystem</h2>
+            <p class="section-sub">Every N2T Studio release is tailored, localized, and independently signed for major Android storefronts worldwide.</p>
+          </div>
+        </div>
 
-          <!-- UTILITIES & TOOLS -->
-          <article class="app-card" data-category="tool">
-            <div class="app-top">
-              <img class="app-icon" src="/assets/icons/waveclean.png" alt="WaveClean: Speaker &amp; dB Meter icon" loading="lazy">
-              <div class="app-meta">
-                <h3 class="app-name">WaveClean: Speaker &amp; dB Meter</h3>
-                <div class="tag-row">
-                  <span class="tag tag-tool">Audio Utility</span>
-                </div>
-              </div>
-            </div>
-            <p class="app-desc">Acoustic toolkit combining modulated sound-wave speaker water eject, a real-time dB SPL decibel sound meter, and stereo L/R frequency generator.</p>
-            <div class="app-footer">
-              <span class="pkg">com.n2tstudio.waveclean.sound</span>
-              <a class="policy-link" href="/privacy/WaveClean_Speaker_dB_Meter_Privacy.html">Privacy Policy</a>
-            </div>
-          </article>
-
-          <article class="app-card" data-category="tool">
-            <div class="app-top">
-              <img class="app-icon" src="/assets/icons/wifi_radar.png" alt="WiFi Speed Test &amp; Signal Radar icon" loading="lazy">
-              <div class="app-meta">
-                <h3 class="app-name">WiFi Speed Test &amp; Signal Radar</h3>
-                <div class="tag-row">
-                  <span class="tag tag-tool">Network Tool</span>
-                </div>
-              </div>
-            </div>
-            <p class="app-desc">Multi-stream internet speed test, live 2.4/5/6 GHz WiFi dBm signal radar, channel congestion analyzer, LAN device scanner, and global ping monitor.</p>
-            <div class="app-footer">
-              <span class="pkg">com.n2tstudio.wifispeed.radar</span>
-              <a class="policy-link" href="/privacy/WiFi_Speed_Test_Signal_Radar_Privacy.html">Privacy Policy</a>
-            </div>
-          </article>
-
-          <article class="app-card" data-category="tool">
-            <div class="app-top">
-              <img class="app-icon" src="/assets/icons/chargeglow.png" alt="ChargeGlow: Battery Animation icon" loading="lazy">
-              <div class="app-meta">
-                <h3 class="app-name">ChargeGlow: Battery Animation</h3>
-                <div class="tag-row">
-                  <span class="tag tag-tool">Personalization</span>
-                </div>
-              </div>
-            </div>
-            <p class="app-desc">60fps neon and plasma charging animations paired with live battery voltage, temperature, health telemetry, and customizable charge alarms.</p>
-            <div class="app-footer">
-              <span class="pkg">com.n2tstudio.chargeglow.battery</span>
-              <a class="policy-link" href="/privacy/ChargeGlow_Battery_Animation_Privacy.html">Privacy Policy</a>
-            </div>
-          </article>
-
-          <article class="app-card" data-category="tool">
-            <div class="app-top">
-              <img class="app-icon" src="/assets/icons/boostpro.png" alt="Boost Pro: Phone Optimize &amp; GFX icon" loading="lazy">
-              <div class="app-meta">
-                <h3 class="app-name">Boost Pro: Phone Optimize &amp; GFX</h3>
-                <div class="tag-row">
-                  <span class="tag tag-tool">System Utility</span>
-                </div>
-              </div>
-            </div>
-            <p class="app-desc">Real-time device telemetry dashboard offering storage diagnostics, memory usage insights, thermal tracking, and display optimization profiles.</p>
-            <div class="app-footer">
-              <span class="pkg">com.n2tstudio.boostpro.optimizer</span>
-              <a class="policy-link" href="/privacy/BoostPro_Phone_Optimize_GFX_Privacy.html">Privacy Policy</a>
-            </div>
-          </article>
-
-          <article class="app-card" data-category="tool">
-            <div class="app-top">
-              <img class="app-icon" src="/assets/icons/gameturbo.png" alt="Game Turbo: Crosshair &amp; FPS Pro icon" loading="lazy">
-              <div class="app-meta">
-                <h3 class="app-name">Game Turbo: Crosshair &amp; FPS Pro</h3>
-                <div class="tag-row">
-                  <span class="tag tag-tool">Gaming Utility</span>
-                </div>
-              </div>
-            </div>
-            <p class="app-desc">Precision game launcher and companion suite with customizable crosshair overlays, frame rate monitoring, and quick game-session shortcuts.</p>
-            <div class="app-footer">
-              <span class="pkg">com.n2tstudio.gameturbo.fps</span>
-              <a class="policy-link" href="/privacy/GameTurbo_Crosshair_FPS_Pro_Privacy.html">Privacy Policy</a>
-            </div>
-          </article>
-
-          <article class="app-card" data-category="tool">
-            <div class="app-top">
-              <img class="app-icon" src="/assets/icons/fingerglow.png" alt="FingerGlow: Fingerprint Live Animation icon" loading="lazy">
-              <div class="app-meta">
-                <h3 class="app-name">FingerGlow: Fingerprint Live</h3>
-                <div class="tag-row">
-                  <span class="tag tag-tool">Personalization</span>
-                </div>
-              </div>
-            </div>
-            <p class="app-desc">Vibrant neon fingerprint live wallpaper and animated touch visual themes tailored for AMOLED screens with smooth frame pacing.</p>
-            <div class="app-footer">
-              <span class="pkg">com.n2tstudio.fingerglow.animation</span>
-              <a class="policy-link" href="/privacy/FingerGlow_Fingerprint_Live_Animation_Privacy.html">Privacy Policy</a>
-            </div>
-          </article>
+        <div class="stores-grid">
+          <div class="store-card">
+            <div class="store-icon" style="background:linear-gradient(135deg,#2563eb,#38bdf8)">G</div>
+            <h3>Samsung Galaxy Store</h3>
+            <p>Optimized for One UI, Galaxy Z Fold/Flip cover screens, Edge Panels &amp; AMOLED displays.</p>
+          </div>
+          <div class="store-card">
+            <div class="store-icon" style="background:linear-gradient(135deg,#f97316,#fb923c)">M</div>
+            <h3>Xiaomi GetApps</h3>
+            <p>Localized across 30+ global languages with lightweight APKs engineered for HyperOS.</p>
+          </div>
+          <div class="store-card">
+            <div class="store-icon" style="background:linear-gradient(135deg,#e11d48,#f43f5e)">H</div>
+            <h3>Huawei AppGallery</h3>
+            <p>Clean HMS-compatible builds distributed globally across 78+ regional storefronts.</p>
+          </div>
+          <div class="store-card">
+            <div class="store-icon" style="background:linear-gradient(135deg,#0ea5e9,#6366f1)">R</div>
+            <h3>RuStore</h3>
+            <p>Dedicated localized Russian releases featuring 3D puzzles, tools &amp; Yandex integration.</p>
+          </div>
+          <div class="store-card">
+            <div class="store-icon" style="background:linear-gradient(135deg,#10b981,#06b6d4)">A</div>
+            <h3>Direct &amp; Open Android</h3>
+            <p>Verified <code>app-ads.txt</code>, transparent public policies, and ARM64 native compliance.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="about">
+    <!-- Engineering Standards -->
+    <section id="standards">
       <div class="container">
         <div class="section-head">
           <div>
-            <h2 class="section-title">Engineering Standards</h2>
-            <p class="section-sub">How we design, verify, and maintain every release at N2T Studio.</p>
+            <span class="section-kicker">Craftsmanship</span>
+            <h2 class="section-title">Engineering &amp; Quality Standards</h2>
+            <p class="section-sub">Every app passes strict device verification, performance checks, and privacy audits before launch.</p>
           </div>
         </div>
+
         <div class="pillars">
           <div class="pillar">
             <div class="pillar-icon">⚡</div>
-            <h3>Native Speed &amp; Clean UI</h3>
-            <p>Built natively for Android with lightweight package sizes, responsive Light &amp; Dark themes, and smooth 60fps interaction across phones, tablets, and foldables.</p>
+            <h3>Native 60fps Fluidity</h3>
+            <p>Built cleanly in Kotlin &amp; modern Android SDKs with compact APK sizes, Edge-to-Edge UI, and smooth AMOLED animation pacing.</p>
           </div>
           <div class="pillar">
             <div class="pillar-icon">🛡️</div>
             <h3>Transparent Privacy</h3>
-            <p>Every application ships with an explicit, publicly accessible Privacy Policy explaining requested permissions, local-first storage, and advertising practices.</p>
+            <p>Every single release ships with a dedicated public Privacy Policy on n2tvn.com documenting permissions and local-first storage.</p>
+          </div>
+          <div class="pillar">
+            <div class="pillar-icon">📱</div>
+            <h3>Modern Hardware Ready</h3>
+            <p>Targeting Android 15 (API 35+), 16KB memory page alignment, adaptive full-bleed icons, and responsive tablet &amp; foldable layouts.</p>
           </div>
           <div class="pillar">
             <div class="pillar-icon">🌍</div>
-            <h3>Global Store Compliance</h3>
-            <p>Signed production releases targeting Android 15 (API 35), verified app-ads.txt ownership, and continuous quality updates guided by real player feedback.</p>
+            <h3>Verified Compliance</h3>
+            <p>Production-signed APKs, authorized <code>app-ads.txt</code> seller records, GDPR/UMP consent flows, and continuous user-driven updates.</p>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- Contact & Support -->
     <section id="contact">
       <div class="container">
         <div class="contact-box">
           <div>
+            <span class="section-kicker">Direct Channels</span>
             <h2 class="section-title">Contact &amp; Developer Support</h2>
-            <p class="section-sub" style="margin-top: 8px;">
-              Have a question, bug report, feature request, or publishing inquiry? Reach out to our team directly through the official channels below.
+            <p class="section-sub" style="margin-top: 10px;">
+              Have feedback, a bug report, feature request, or publishing inquiry? Reach our engineering team directly via the official channels below.
             </p>
           </div>
           <div class="contact-list">
             <div class="contact-item">
-              <span>Developer Support</span>
-              <a href="mailto:tuannguyen.n2t@gmail.com">tuannguyen.n2t@gmail.com</a>
+              <div class="contact-item-left">
+                <span>Developer &amp; User Support</span>
+                <a href="mailto:tuannguyen.n2t@gmail.com">tuannguyen.n2t@gmail.com</a>
+              </div>
+              <button class="copy-mini" data-copy="tuannguyen.n2t@gmail.com" type="button">Copy</button>
             </div>
             <div class="contact-item">
-              <span>Business &amp; Compliance</span>
-              <a href="mailto:congtybinhminh00@gmail.com">congtybinhminh00@gmail.com</a>
+              <div class="contact-item-left">
+                <span>Business &amp; Store Compliance</span>
+                <a href="mailto:congtybinhminh00@gmail.com">congtybinhminh00@gmail.com</a>
+              </div>
+              <button class="copy-mini" data-copy="congtybinhminh00@gmail.com" type="button">Copy</button>
             </div>
             <div class="contact-item">
-              <span>Official Community</span>
-              <a href="https://www.facebook.com/tuannguyen.n2tvn" target="_blank" rel="noopener noreferrer">facebook.com/tuannguyen.n2tvn</a>
+              <div class="contact-item-left">
+                <span>Official Community Page</span>
+                <a href="https://www.facebook.com/tuannguyen.n2tvn" target="_blank" rel="noopener noreferrer">facebook.com/tuannguyen.n2tvn</a>
+              </div>
+              <a class="copy-mini" href="https://www.facebook.com/tuannguyen.n2tvn" target="_blank" rel="noopener noreferrer">Visit</a>
             </div>
             <div class="contact-item">
-              <span>Authorized Sellers</span>
-              <a href="/app-ads.txt">https://n2tvn.com/app-ads.txt</a>
+              <div class="contact-item-left">
+                <span>Authorized Digital Sellers</span>
+                <a href="/app-ads.txt">https://n2tvn.com/app-ads.txt</a>
+              </div>
+              <a class="copy-mini" href="/app-ads.txt">Open</a>
             </div>
           </div>
         </div>
@@ -897,34 +1615,436 @@
 
   <footer>
     <div class="container footer-inner">
-      <div>© 2026 <strong>N2T Studio</strong>. All rights reserved. Based in Vietnam.</div>
+      <div>© 2026 <strong>N2T Studio</strong>. All rights reserved. Crafted in Vietnam.</div>
       <div class="footer-links">
-        <a href="#catalog">Games &amp; Apps</a>
-        <a href="#about">Standards</a>
+        <a href="#spotlight">Spotlight</a>
+        <a href="#catalog">Catalog</a>
+        <a href="#ecosystem">Stores</a>
+        <a href="#standards">Standards</a>
         <a href="#contact">Support</a>
         <a href="/app-ads.txt">app-ads.txt</a>
       </div>
     </div>
   </footer>
 
+  <!-- App Quick-View Modal -->
+  <div class="modal-backdrop" id="appModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close modal">×</button>
+      <div class="modal-head">
+        <img class="modal-icon" id="modalIcon" src="" alt="">
+        <div>
+          <h3 class="modal-title" id="modalTitle">App Name</h3>
+          <div class="tag-row" id="modalTags"></div>
+        </div>
+      </div>
+      <p class="modal-desc" id="modalDesc"></p>
+      <div class="modal-info-box">
+        <div class="modal-info-row">
+          <span class="lbl">Package ID</span>
+          <div style="display:flex;align-items:center;gap:8px;min-width:0;">
+            <code id="modalPkg"></code>
+            <button class="copy-mini" id="modalCopyPkg" type="button">Copy</button>
+          </div>
+        </div>
+        <div class="modal-info-row">
+          <span class="lbl">Platform</span>
+          <span>Android (API 35+ Edge-to-Edge)</span>
+        </div>
+        <div class="modal-info-row">
+          <span class="lbl">Publisher</span>
+          <span>N2T Studio • Signed Production APK</span>
+        </div>
+      </div>
+      <div class="modal-actions">
+        <a class="btn-primary" id="modalPrivacyBtn" href="#" target="_blank" rel="noopener noreferrer">View Privacy Policy</a>
+        <a class="btn-secondary" id="modalSupportBtn" href="#">Contact Support</a>
+      </div>
+    </div>
+  </div>
+
+  <button class="top-btn" id="backToTop" type="button" aria-label="Back to top" title="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/assets/catalog.js"></script>
   <script>
     (function () {
-      var buttons = document.querySelectorAll('.filter-btn');
-      var cards = document.querySelectorAll('.app-card');
-      buttons.forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          buttons.forEach(function (b) { b.classList.remove('active'); });
-          btn.classList.add('active');
-          var filter = btn.getAttribute('data-filter');
-          cards.forEach(function (card) {
-            if (filter === 'all' || card.getAttribute('data-category') === filter) {
-              card.classList.remove('hidden');
-            } else {
-              card.classList.add('hidden');
-            }
+      const CATALOG = Array.isArray(window.N2T_CATALOG) ? window.N2T_CATALOG : [];
+      const PAGE_SIZE = 24;
+
+      const state = {
+        filter: 'all',
+        search: '',
+        sort: 'featured',
+        visibleCount: PAGE_SIZE
+      };
+
+      const CATEGORY_META = [
+        { key: 'all', label: 'All Releases' },
+        { key: 'new', label: 'New Drops' },
+        { key: 'launcher', label: 'Launchers' },
+        { key: 'personalization', label: 'Widgets & Visuals' },
+        { key: 'utility', label: 'Utilities & Tools' },
+        { key: 'audio', label: 'Audio & Media' },
+        { key: 'game', label: '3D Games' }
+      ];
+
+      const TAG_CLASS = {
+        launcher: 'tag-launcher',
+        personalization: 'tag-personalization',
+        utility: 'tag-utility',
+        audio: 'tag-audio',
+        game: 'tag-game'
+      };
+
+      const el = (id) => document.getElementById(id);
+      const escapeHtml = (str) => String(str || '').replace(/[&<>"']/g, (m) => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[m]));
+
+      // Toast helper
+      let toastTimer = null;
+      function showToast(msg) {
+        const t = el('toast');
+        t.textContent = msg;
+        t.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => t.classList.remove('show'), 2100);
+      }
+
+      function copyText(text, label) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(() => showToast(label || 'Copied to clipboard'));
+        } else {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          showToast(label || 'Copied to clipboard');
+        }
+      }
+
+      // Theme persistence
+      const htmlEl = document.documentElement;
+      const savedTheme = localStorage.getItem('n2t-theme');
+      if (savedTheme === 'light' || savedTheme === 'dark') {
+        htmlEl.setAttribute('data-theme', savedTheme);
+      }
+      function syncThemeIcons() {
+        const isDark = htmlEl.getAttribute('data-theme') !== 'light';
+        el('iconSun').style.display = isDark ? 'block' : 'none';
+        el('iconMoon').style.display = isDark ? 'none' : 'block';
+      }
+      syncThemeIcons();
+      el('themeToggle').addEventListener('click', () => {
+        const next = htmlEl.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+        htmlEl.setAttribute('data-theme', next);
+        localStorage.setItem('n2t-theme', next);
+        syncThemeIcons();
+      });
+
+      // Mobile drawer
+      const drawer = el('mobileDrawer');
+      el('mobileMenuBtn').addEventListener('click', () => drawer.classList.toggle('open'));
+      drawer.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => drawer.classList.remove('open')));
+
+      // Dynamic counts
+      el('navAppCount').textContent = CATALOG.length + ' APPS';
+      el('statTotalApps').textContent = CATALOG.length + '+';
+
+      // Build Hero Dual-Row Icon Marquee
+      function buildMarquee() {
+        const pool = CATALOG.slice(0, 32);
+        const row1 = pool.filter((_, i) => i % 2 === 0);
+        const row2 = pool.filter((_, i) => i % 2 === 1);
+
+        const renderRow = (items) => items.concat(items).map((app) => `
+          <div class="marquee-chip" data-app-id="${escapeHtml(app.id)}" role="button" tabindex="0">
+            <img src="${escapeHtml(app.icon)}" alt="${escapeHtml(app.name)}" loading="eager" width="44" height="44">
+            <div class="marquee-chip-info">
+              <div class="marquee-chip-name">${escapeHtml(app.name.split(':')[0])}</div>
+              <div class="marquee-chip-tag">${escapeHtml(app.tag)}</div>
+            </div>
+          </div>
+        `).join('');
+
+        el('marqueeRow1').innerHTML = renderRow(row1);
+        el('marqueeRow2').innerHTML = renderRow(row2);
+      }
+
+      // Build Spotlight 6 Cards
+      function buildSpotlight() {
+        const picks = CATALOG.filter((a) => a.featured).slice(0, 6);
+        el('spotlightGrid').innerHTML = picks.map((app) => {
+          const badge = app.isNew
+            ? '<span class="card-badge badge-new">NEW</span>'
+            : '<span class="card-badge badge-flagship">FLAGSHIP</span>';
+          const tagCls = TAG_CLASS[app.category] || 'tag-utility';
+          return `
+            <article class="spot-card" data-app-id="${escapeHtml(app.id)}" tabindex="0">
+              ${badge}
+              <div class="app-top">
+                <img class="app-icon" src="${escapeHtml(app.icon)}" alt="${escapeHtml(app.name)} icon" loading="lazy" width="64" height="64">
+                <div class="app-meta">
+                  <h3 class="app-name">${escapeHtml(app.name)}</h3>
+                  <div class="tag-row">
+                    <span class="tag ${tagCls}">${escapeHtml(app.tag)}</span>
+                    ${app.offline ? '<span class="tag tag-offline">Offline</span>' : ''}
+                  </div>
+                </div>
+              </div>
+              <p class="app-desc">${escapeHtml(app.desc)}</p>
+              <div class="app-footer">
+                <span class="pkg">${escapeHtml(app.pkg)}</span>
+                <div class="card-actions-inline">
+                  <a class="policy-link" href="${escapeHtml(app.privacy)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Privacy ↗</a>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join('');
+
+        // Cursor glow tracking on spotlight cards
+        document.querySelectorAll('.spot-card').forEach((card) => {
+          card.addEventListener('pointermove', (e) => {
+            const rect = card.getBoundingClientRect();
+            card.style.setProperty('--mx', (e.clientX - rect.left) + 'px');
+            card.style.setProperty('--my', (e.clientY - rect.top) + 'px');
           });
         });
+      }
+
+      // Build Category Filter Pills
+      function buildFilters() {
+        const countFor = (key) => {
+          if (key === 'all') return CATALOG.length;
+          if (key === 'new') return CATALOG.filter((a) => a.isNew).length;
+          return CATALOG.filter((a) => a.category === key).length;
+        };
+
+        el('filterRow').innerHTML = CATEGORY_META.map((c) => `
+          <button class="filter-pill ${c.key === state.filter ? 'active' : ''}" data-filter="${c.key}" type="button">
+            <span>${escapeHtml(c.label)}</span>
+            <span class="pill-count">${countFor(c.key)}</span>
+          </button>
+        `).join('');
+
+        el('filterRow').querySelectorAll('.filter-pill').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            state.filter = btn.getAttribute('data-filter');
+            state.visibleCount = PAGE_SIZE;
+            el('filterRow').querySelectorAll('.filter-pill').forEach((b) => b.classList.remove('active'));
+            btn.classList.add('active');
+            renderCatalog();
+          });
+        });
+      }
+
+      function getFilteredApps() {
+        const q = state.search.trim().toLowerCase();
+        let list = CATALOG.filter((app) => {
+          if (state.filter === 'new' && !app.isNew) return false;
+          if (state.filter !== 'all' && state.filter !== 'new' && app.category !== state.filter) return false;
+          if (q) {
+            const hay = (app.name + ' ' + app.desc + ' ' + app.pkg + ' ' + app.tag + ' ' + app.category).toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+
+        if (state.sort === 'az') {
+          list = list.slice().sort((a, b) => a.name.localeCompare(b.name));
+        } else if (state.sort === 'newest') {
+          list = list.slice().sort((a, b) => (b.isNew - a.isNew) || (b.featured - a.featured));
+        }
+        return list;
+      }
+
+      function renderCatalog() {
+        const list = getFilteredApps();
+        const total = list.length;
+        const shown = list.slice(0, state.visibleCount);
+        const grid = el('appGrid');
+        const loadWrap = el('loadMoreWrap');
+
+        if (total === 0) {
+          el('catalogCountText').textContent = '0 matching releases';
+          grid.innerHTML = '';
+          loadWrap.innerHTML = `
+            <div class="empty-state" style="width:100%">
+              <p style="margin:0 0 12px;font-weight:700;color:var(--text);">No matching apps found for "${escapeHtml(state.search)}"</p>
+              <button class="btn-secondary" id="resetFilterBtn" type="button">Reset Search &amp; Filters</button>
+            </div>
+          `;
+          el('resetFilterBtn').addEventListener('click', () => {
+            state.search = '';
+            state.filter = 'all';
+            state.visibleCount = PAGE_SIZE;
+            el('searchInput').value = '';
+            el('searchClear').classList.remove('visible');
+            buildFilters();
+            renderCatalog();
+          });
+          return;
+        }
+
+        el('catalogCountText').textContent = `Showing ${shown.length} of ${total} official N2T Studio releases`;
+
+        grid.innerHTML = shown.map((app) => {
+          const tagCls = TAG_CLASS[app.category] || 'tag-utility';
+          const badge = app.isNew
+            ? '<span class="card-badge badge-new">NEW</span>'
+            : (app.featured ? '<span class="card-badge badge-flagship">TOP</span>' : '');
+          return `
+            <article class="app-card" data-app-id="${escapeHtml(app.id)}" tabindex="0">
+              ${badge}
+              <div class="app-top">
+                <img class="app-icon" src="${escapeHtml(app.icon)}" alt="${escapeHtml(app.name)} icon" loading="lazy" width="64" height="64">
+                <div class="app-meta">
+                  <h3 class="app-name">${escapeHtml(app.name)}</h3>
+                  <div class="tag-row">
+                    <span class="tag ${tagCls}">${escapeHtml(app.tag)}</span>
+                    ${app.offline ? '<span class="tag tag-offline">Offline</span>' : ''}
+                  </div>
+                </div>
+              </div>
+              <p class="app-desc">${escapeHtml(app.desc)}</p>
+              <div class="app-footer">
+                <span class="pkg" title="${escapeHtml(app.pkg)}">${escapeHtml(app.pkg)}</span>
+                <div class="card-actions-inline">
+                  <a class="policy-link" href="${escapeHtml(app.privacy)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Privacy ↗</a>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join('');
+
+        if (shown.length < total) {
+          const rem = total - shown.length;
+          const nextBatch = Math.min(24, rem);
+          loadWrap.innerHTML = `
+            <button class="btn-primary" id="loadMoreBtn" type="button">Load ${nextBatch} More Apps</button>
+            <button class="btn-secondary" id="showAllBtn" type="button">Show All (${total})</button>
+          `;
+          el('loadMoreBtn').addEventListener('click', () => {
+            state.visibleCount += 24;
+            renderCatalog();
+          });
+          el('showAllBtn').addEventListener('click', () => {
+            state.visibleCount = total;
+            renderCatalog();
+          });
+        } else {
+          loadWrap.innerHTML = '';
+        }
+      }
+
+      // Modal logic
+      const modal = el('appModal');
+      let currentModalPkg = '';
+      function openModal(appId) {
+        const app = CATALOG.find((a) => a.id === appId);
+        if (!app) return;
+        currentModalPkg = app.pkg;
+        el('modalIcon').src = app.icon;
+        el('modalIcon').alt = app.name;
+        el('modalTitle').textContent = app.name;
+        const tagCls = TAG_CLASS[app.category] || 'tag-utility';
+        el('modalTags').innerHTML = `
+          <span class="tag ${tagCls}">${escapeHtml(app.tag)}</span>
+          ${app.isNew ? '<span class="tag" style="color:#34d399;background:rgba(16,185,129,0.16);border:1px solid rgba(52,211,153,0.34)">New Release</span>' : ''}
+          ${app.offline ? '<span class="tag tag-offline">Offline Ready</span>' : ''}
+        `;
+        el('modalDesc').textContent = app.desc;
+        el('modalPkg').textContent = app.pkg;
+        el('modalPrivacyBtn').href = app.privacy;
+        const subj = encodeURIComponent(`[N2T Support] ${app.name} (${app.pkg})`);
+        el('modalSupportBtn').href = `mailto:tuannguyen.n2t@gmail.com?subject=${subj}`;
+        modal.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeModal() {
+        modal.classList.remove('open');
+        document.body.style.overflow = '';
+      }
+
+      el('modalClose').addEventListener('click', closeModal);
+      modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+      el('modalCopyPkg').addEventListener('click', () => copyText(currentModalPkg, 'Package ID copied'));
+
+      // Delegate click/enter on cards & marquee chips
+      document.addEventListener('click', (e) => {
+        const card = e.target.closest('[data-app-id]');
+        if (card) openModal(card.getAttribute('data-app-id'));
       });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+          e.preventDefault();
+          el('catalog').scrollIntoView({ behavior: 'smooth' });
+          setTimeout(() => el('searchInput').focus(), 250);
+        }
+        if (e.key === 'Enter' && document.activeElement && document.activeElement.hasAttribute('data-app-id')) {
+          openModal(document.activeElement.getAttribute('data-app-id'));
+        }
+      });
+
+      // Search & Sort events
+      const searchInput = el('searchInput');
+      const searchClear = el('searchClear');
+      searchInput.addEventListener('input', () => {
+        state.search = searchInput.value;
+        state.visibleCount = PAGE_SIZE;
+        searchClear.classList.toggle('visible', state.search.length > 0);
+        renderCatalog();
+      });
+      searchClear.addEventListener('click', () => {
+        searchInput.value = '';
+        state.search = '';
+        searchClear.classList.remove('visible');
+        renderCatalog();
+        searchInput.focus();
+      });
+      el('sortSelect').addEventListener('change', (e) => {
+        state.sort = e.target.value;
+        renderCatalog();
+      });
+
+      el('quickSearchBtn').addEventListener('click', () => {
+        el('catalog').scrollIntoView({ behavior: 'smooth' });
+        setTimeout(() => searchInput.focus(), 280);
+      });
+
+      el('viewNewFilterBtn').addEventListener('click', () => {
+        state.filter = 'new';
+        state.visibleCount = PAGE_SIZE;
+        buildFilters();
+        renderCatalog();
+      });
+
+      // Contact copy buttons
+      document.querySelectorAll('[data-copy]').forEach((btn) => {
+        btn.addEventListener('click', () => copyText(btn.getAttribute('data-copy'), 'Email copied to clipboard'));
+      });
+
+      // Back to top
+      const topBtn = el('backToTop');
+      window.addEventListener('scroll', () => {
+        topBtn.classList.toggle('visible', window.scrollY > 520);
+      }, { passive: true });
+      topBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+      // Init
+      buildMarquee();
+      buildSpotlight();
+      buildFilters();
+      renderCatalog();
     })();
   </script>
 </body>
