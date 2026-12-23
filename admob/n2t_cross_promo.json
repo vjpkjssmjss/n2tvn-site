@@ -1,7 +1,7 @@
 {
   "version": 1,
   "enabled": true,
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-23",
   "max_items": 3,
   "section_title": "More Galaxy Tools by N2T",
   "section_subtitle": "Handcrafted AMOLED, Audio & Gaming apps for Samsung",
@@ -85,6 +85,26 @@
       "priority": 91,
       "icon_url": "https://n2tvn.com/icons/gameturbo.png",
       "store_url": "https://apps.samsung.com/appquery/appDetail.as?appId=com.n2tstudio.gameturbo.fps"
+    },
+    {
+      "pkg": "com.n2tstudio.zenwood3d.puzzle",
+      "title": "ZenWood 3D: Block Puzzle",
+      "tagline": "36 relaxing 3D wood block stages, ASMR sounds & offline play",
+      "badge": "GAME",
+      "group": "gaming",
+      "priority": 87,
+      "icon_url": "https://n2tvn.com/icons/zenwood3d.png",
+      "store_url": "https://apps.samsung.com/appquery/appDetail.as?appId=com.n2tstudio.zenwood3d.puzzle"
+    },
+    {
+      "pkg": "com.n2tstudio.slimeisland.defense",
+      "title": "12 Slimes: 100 Days TD RPG",
+      "tagline": "Survive 100 days of waves with 12 slime heroes & epic bosses",
+      "badge": "GAME",
+      "group": "gaming",
+      "priority": 86,
+      "icon_url": "https://n2tvn.com/icons/slimes12.png",
+      "store_url": "https://apps.samsung.com/appquery/appDetail.as?appId=com.n2tstudio.slimeisland.defense"
     }
   ]
 }
