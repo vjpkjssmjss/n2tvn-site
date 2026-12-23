@@ -1,0 +1,16 @@
+[
+  {
+    "admob_network": "0",
+    "ads_enabled": false,
+    "ad_test_mode": false,
+    "antiblock_enabled": false,
+    "admobAppOpenAdId": "",
+    "admobBannerAdId": "",
+    "admobInterAdId": "",
+    "admobInterstitialAdId": "",
+    "admobRewardedAdId": "",
+    "interstitialFreq": 3,
+    "versionCode": 1,
+    "NavigationLink": "0"
+  }
+]
