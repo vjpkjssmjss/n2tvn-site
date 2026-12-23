@@ -6,7 +6,7 @@
     "admobInterAdId": "ca-app-pub-2410838578391190/7188064060",
     "admobNativeAdId": "ca-app-pub-2410838578391190/4210721946",
     "admobRewardAdId": "ca-app-pub-2410838578391190/2897640275",
-    "interstitialFreq": 3,
+    "interstitialFreq": 2,
     "versionCode": 1,
     "NavigationLink": "0",
     "yandex_backfill_enabled": "0",
