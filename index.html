@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="canonical" href="https://n2tvn.com/">
   <title>N2T Studio — Next-Gen Android Apps, Launchers &amp; 3D Games</title>
-  <meta name="description" content="Official hub of N2T Studio — an independent mobile software studio in Vietnam crafting 150+ native Android launchers, liquid-glass widgets, smart utilities, and 3D games distributed globally.">
-  <meta name="theme-color" content="#040712">
+  <meta name="description" content="Official hub of N2T Studio — an independent mobile software studio in Vietnam crafting 157+ native Android launchers, liquid-glass widgets, smart utilities, and 3D games.">
+  <meta name="theme-color" content="#050814">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="/apple-touch-icon.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -14,15 +14,11 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="N2T Studio">
   <meta property="og:title" content="N2T Studio — Next-Gen Android Apps, Launchers &amp; 3D Games">
-  <meta property="og:description" content="Explore 150+ native Android launchers, widgets, audio utilities, and 3D games crafted by N2T Studio.">
+  <meta property="og:description" content="Explore 157+ native Android launchers, widgets, audio utilities, and 3D games crafted by N2T Studio.">
   <meta property="og:url" content="https://n2tvn.com/">
   <meta property="og:image" content="https://n2tvn.com/og-cover.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="N2T Studio — Next-Gen Android Apps, Launchers &amp; 3D Games">
-  <meta name="twitter:description" content="Explore 150+ native Android launchers, widgets, audio utilities, and 3D games crafted by N2T Studio.">
-  <meta name="twitter:image" content="https://n2tvn.com/og-cover.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -30,51 +26,57 @@
 
   <style>
     :root {
-      --bg: #040712;
-      --bg-elevated: #090f22;
-      --surface: rgba(13, 20, 40, 0.72);
-      --surface-solid: #0d1428;
-      --surface-hover: rgba(20, 31, 60, 0.9);
-      --surface-glass: rgba(8, 13, 28, 0.76);
-      --border: rgba(148, 163, 184, 0.14);
+      --bg: #050814;
+      --bg-2: #0a1024;
+      --surface: rgba(14, 21, 42, 0.72);
+      --surface-solid: #0e162e;
+      --surface-hover: rgba(21, 32, 62, 0.92);
+      --glass: rgba(9, 14, 30, 0.78);
+      --glass-strong: rgba(12, 18, 38, 0.92);
+      --border: rgba(148, 163, 184, 0.13);
       --border-strong: rgba(148, 163, 184, 0.24);
-      --border-glow: rgba(56, 189, 248, 0.45);
+      --border-specular: rgba(255, 255, 255, 0.14);
+      --border-glow: rgba(56, 189, 248, 0.5);
       --text: #f8fafc;
-      --text-secondary: #cbd5e1;
-      --muted: #8b9bb4;
+      --text-2: #cbd5e1;
+      --muted: #8b9cb8;
       --accent: #38bdf8;
       --accent-2: #818cf8;
       --accent-3: #34d399;
-      --accent-warm: #f59e0b;
-      --grid-dot: rgba(148, 163, 184, 0.11);
-      --shadow-sm: 0 8px 24px rgba(2, 6, 23, 0.35);
-      --shadow-lg: 0 24px 60px rgba(2, 6, 23, 0.65);
-      --radius-xl: 26px;
-      --radius-lg: 20px;
-      --radius-md: 14px;
+      --pink: #f472b6;
+      --amber: #fbbf24;
+      --shadow-sm: 0 8px 26px rgba(2, 6, 23, 0.34);
+      --shadow-lg: 0 28px 70px rgba(2, 6, 23, 0.68);
+      --radius-2xl: 28px;
+      --radius-xl: 22px;
+      --radius-lg: 18px;
+      --radius-md: 13px;
       --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
       --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
     }
 
     html[data-theme="light"] {
-      --bg: #f6f8fc;
-      --bg-elevated: #ffffff;
-      --surface: rgba(255, 255, 255, 0.86);
+      --bg: #f5f7fc;
+      --bg-2: #ffffff;
+      --surface: rgba(255, 255, 255, 0.88);
       --surface-solid: #ffffff;
       --surface-hover: #ffffff;
-      --surface-glass: rgba(255, 255, 255, 0.82);
-      --border: rgba(15, 23, 42, 0.09);
+      --glass: rgba(255, 255, 255, 0.82);
+      --glass-strong: rgba(255, 255, 255, 0.96);
+      --border: rgba(15, 23, 42, 0.085);
       --border-strong: rgba(15, 23, 42, 0.16);
-      --border-glow: rgba(14, 165, 233, 0.45);
+      --border-specular: rgba(255, 255, 255, 0.9);
+      --border-glow: rgba(2, 132, 199, 0.48);
       --text: #0f172a;
-      --text-secondary: #334155;
+      --text-2: #334155;
       --muted: #64748b;
       --accent: #0284c7;
       --accent-2: #4f46e5;
       --accent-3: #059669;
-      --grid-dot: rgba(15, 23, 42, 0.07);
+      --pink: #db2777;
+      --amber: #d97706;
       --shadow-sm: 0 8px 24px rgba(15, 23, 42, 0.06);
-      --shadow-lg: 0 24px 54px rgba(15, 23, 42, 0.11);
+      --shadow-lg: 0 24px 60px rgba(15, 23, 42, 0.12);
     }
 
     *, *::before, *::after { box-sizing: border-box; }
@@ -83,43 +85,74 @@
     body {
       margin: 0;
       font-family: var(--font-sans);
-      background-color: var(--bg);
+      background: var(--bg);
       color: var(--text);
-      line-height: 1.6;
+      line-height: 1.58;
       min-height: 100vh;
       overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
       transition: background-color 0.25s ease, color 0.25s ease;
     }
 
-    /* Ambient Mesh + Dot Grid Backdrop */
-    .ambient-bg {
+    /* Animated Spatial Aurora Backdrop */
+    .bg-stage {
       position: fixed;
       inset: 0;
       z-index: -1;
       pointer-events: none;
-      background-image:
-        radial-gradient(920px 520px at 14% -8%, rgba(56, 189, 248, 0.16), transparent 62%),
-        radial-gradient(840px 500px at 88% 0%, rgba(129, 140, 248, 0.16), transparent 60%),
-        radial-gradient(640px 440px at 50% 42%, rgba(52, 211, 153, 0.06), transparent 65%),
-        radial-gradient(var(--grid-dot) 1px, transparent 1px);
-      background-size: 100% 100%, 100% 100%, 100% 100%, 28px 28px;
+      overflow: hidden;
     }
 
-    html[data-theme="light"] .ambient-bg {
-      background-image:
-        radial-gradient(920px 520px at 14% -8%, rgba(14, 165, 233, 0.12), transparent 62%),
-        radial-gradient(840px 500px at 88% 0%, rgba(99, 102, 241, 0.11), transparent 60%),
-        radial-gradient(var(--grid-dot) 1px, transparent 1px);
-      background-size: 100% 100%, 100% 100%, 28px 28px;
+    .bg-grid {
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(148, 163, 184, 0.12) 1px, transparent 1px);
+      background-size: 30px 30px;
+      mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 35%, transparent 100%);
+      -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 35%, transparent 100%);
+    }
+
+    .orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(90px);
+      opacity: 0.42;
+      animation: floatOrb 18s ease-in-out infinite alternate;
+    }
+
+    .orb-1 {
+      width: 680px; height: 420px;
+      top: -160px; left: -120px;
+      background: radial-gradient(circle, rgba(56, 189, 248, 0.46), transparent 70%);
+    }
+
+    .orb-2 {
+      width: 640px; height: 420px;
+      top: -120px; right: -140px;
+      background: radial-gradient(circle, rgba(129, 140, 248, 0.45), transparent 70%);
+      animation-delay: -6s;
+    }
+
+    .orb-3 {
+      width: 520px; height: 340px;
+      top: 38%; left: 32%;
+      background: radial-gradient(circle, rgba(52, 211, 153, 0.2), transparent 70%);
+      animation-delay: -11s;
+    }
+
+    html[data-theme="light"] .orb { opacity: 0.26; }
+
+    @keyframes floatOrb {
+      0% { transform: translate3d(0, 0, 0) scale(1); }
+      100% { transform: translate3d(28px, 22px, 0) scale(1.06); }
     }
 
     a { color: inherit; text-decoration: none; }
-    button { font-family: inherit; }
+    button, input, select { font-family: inherit; }
 
     .container {
       width: 100%;
-      max-width: 1220px;
+      max-width: 1240px;
       margin: 0 auto;
       padding: 0 24px;
     }
@@ -127,57 +160,56 @@
     /* Floating Glass Header */
     .header-wrap {
       position: sticky;
-      top: 14px;
-      z-index: 60;
-      padding: 0 20px;
-      margin-top: 14px;
+      top: 12px;
+      z-index: 70;
+      padding: 0 18px;
+      margin-top: 12px;
     }
 
-    header.nav-pill {
-      max-width: 1220px;
+    header.nav-bar {
+      max-width: 1240px;
       margin: 0 auto;
-      height: 66px;
-      padding: 0 18px 0 20px;
+      height: 64px;
+      padding: 0 14px 0 18px;
       border-radius: 999px;
-      background: var(--surface-glass);
+      background: var(--glass);
       border: 1px solid var(--border);
-      backdrop-filter: blur(20px) saturate(160%);
-      -webkit-backdrop-filter: blur(20px) saturate(160%);
-      box-shadow: var(--shadow-sm);
+      box-shadow: inset 0 1px 0 var(--border-specular), var(--shadow-sm);
+      backdrop-filter: blur(22px) saturate(170%);
+      -webkit-backdrop-filter: blur(22px) saturate(170%);
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      gap: 14px;
     }
 
     .brand {
       display: inline-flex;
       align-items: center;
-      gap: 11px;
+      gap: 10px;
       font-weight: 800;
-      font-size: 1.08rem;
+      font-size: 1.06rem;
       letter-spacing: -0.03em;
       white-space: nowrap;
     }
 
     .brand img {
-      height: 30px;
+      height: 29px;
       width: auto;
       display: block;
-      transition: background 0.2s ease, padding 0.2s ease;
     }
 
     html[data-theme="light"] .brand img {
       background: #0b1328;
       padding: 5px 9px;
-      height: 34px;
+      height: 33px;
       border-radius: 10px;
       box-shadow: 0 4px 12px rgba(15, 23, 42, 0.16);
     }
 
-    .brand-pill {
-      font-size: 0.7rem;
-      font-weight: 700;
+    .brand-count {
+      font-size: 0.69rem;
+      font-weight: 800;
       letter-spacing: 0.04em;
       padding: 3px 9px;
       border-radius: 999px;
@@ -189,57 +221,57 @@
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 6px;
-      font-size: 0.9rem;
+      gap: 4px;
+      font-size: 0.89rem;
       font-weight: 600;
-      color: var(--text-secondary);
+      color: var(--text-2);
     }
 
     .nav-links a {
-      padding: 8px 14px;
+      padding: 8px 13px;
       border-radius: 999px;
       transition: background 0.16s ease, color 0.16s ease;
     }
 
     .nav-links a:hover {
-      background: rgba(148, 163, 184, 0.11);
+      background: rgba(148, 163, 184, 0.12);
       color: var(--text);
     }
 
     .nav-actions {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 7px;
     }
 
-    .icon-btn {
+    .pill-btn {
       height: 38px;
       min-width: 38px;
       padding: 0 12px;
       border-radius: 999px;
       border: 1px solid var(--border);
       background: rgba(148, 163, 184, 0.08);
-      color: var(--text-secondary);
+      color: var(--text-2);
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 7px;
       cursor: pointer;
-      font-size: 0.84rem;
-      font-weight: 600;
-      transition: border-color 0.18s ease, background 0.18s ease, color 0.18s ease;
+      font-size: 0.82rem;
+      font-weight: 700;
+      transition: all 0.16s ease;
     }
 
-    .icon-btn:hover {
+    .pill-btn:hover {
       border-color: var(--border-glow);
       color: var(--text);
-      background: rgba(56, 189, 248, 0.1);
+      background: rgba(56, 189, 248, 0.11);
     }
 
     .kbd {
       font-family: var(--font-mono);
-      font-size: 0.7rem;
-      padding: 1px 6px;
+      font-size: 0.69rem;
+      padding: 2px 6px;
       border-radius: 6px;
       border: 1px solid var(--border-strong);
       color: var(--muted);
@@ -247,12 +279,12 @@
 
     .nav-cta {
       height: 38px;
-      padding: 0 18px;
+      padding: 0 17px;
       border-radius: 999px;
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      font-size: 0.86rem;
+      font-size: 0.84rem;
       font-weight: 700;
       color: #fff;
       background: linear-gradient(135deg, #0ea5e9, #6366f1);
@@ -263,44 +295,40 @@
 
     .nav-cta:hover {
       transform: translateY(-1px);
-      box-shadow: 0 12px 28px rgba(14, 165, 233, 0.42);
+      box-shadow: 0 12px 26px rgba(14, 165, 233, 0.42);
     }
 
-    .mobile-menu-btn {
-      display: none;
-    }
+    .mobile-menu-btn { display: none; }
 
     .mobile-drawer {
       display: none;
-      max-width: 1220px;
+      max-width: 1240px;
       margin: 10px auto 0;
-      padding: 14px;
+      padding: 12px;
       border-radius: 22px;
-      background: var(--surface-solid);
-      border: 1px solid var(--border);
+      background: var(--glass-strong);
+      border: 1px solid var(--border-strong);
+      backdrop-filter: blur(20px);
       box-shadow: var(--shadow-lg);
       flex-direction: column;
-      gap: 6px;
+      gap: 4px;
     }
 
     .mobile-drawer.open { display: flex; }
 
     .mobile-drawer a {
-      padding: 11px 14px;
-      border-radius: 12px;
+      padding: 12px 14px;
+      border-radius: 13px;
       font-weight: 600;
       font-size: 0.94rem;
-      color: var(--text-secondary);
+      color: var(--text-2);
     }
 
-    .mobile-drawer a:hover {
-      background: rgba(56, 189, 248, 0.1);
-      color: var(--accent);
-    }
+    .mobile-drawer a:hover { background: rgba(56, 189, 248, 0.12); color: var(--accent); }
 
     /* Hero Section */
     .hero {
-      padding: 46px 0 32px;
+      padding: 46px 0 28px;
       text-align: center;
     }
 
@@ -310,12 +338,12 @@
       gap: 9px;
       padding: 6px 15px 6px 11px;
       border-radius: 999px;
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       font-weight: 600;
-      color: var(--text-secondary);
+      color: var(--text-2);
       background: var(--surface);
       border: 1px solid var(--border-strong);
-      box-shadow: var(--shadow-sm);
+      box-shadow: inset 0 1px 0 var(--border-specular), var(--shadow-sm);
       margin-bottom: 18px;
     }
 
@@ -324,7 +352,7 @@
       height: 9px;
       border-radius: 50%;
       background: #10b981;
-      box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.2), 0 0 14px #10b981;
+      box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.22), 0 0 12px #10b981;
       animation: pulse 2.2s infinite;
     }
 
@@ -334,10 +362,10 @@
     }
 
     .hero h1 {
-      margin: 0 auto 16px;
-      max-width: 960px;
-      font-size: clamp(2.15rem, 4.7vw, 3.65rem);
-      line-height: 1.09;
+      margin: 0 auto 14px;
+      max-width: 920px;
+      font-size: clamp(2.15rem, 4.7vw, 3.7rem);
+      line-height: 1.08;
       font-weight: 800;
       letter-spacing: -0.04em;
     }
@@ -351,86 +379,162 @@
 
     .hero-lead {
       margin: 0 auto 24px;
-      max-width: 680px;
-      font-size: clamp(0.96rem, 1.5vw, 1.08rem);
+      max-width: 660px;
+      font-size: clamp(0.95rem, 1.5vw, 1.07rem);
       color: var(--muted);
     }
 
-    .hero-actions {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-bottom: 30px;
+    /* Hero Instant Search Box (Zero-Friction UX!) */
+    .hero-search-wrap {
+      position: relative;
+      max-width: 640px;
+      margin: 0 auto 14px;
+      z-index: 30;
     }
 
-    .btn-primary {
-      display: inline-flex;
+    .hero-search-bar {
+      display: flex;
       align-items: center;
-      gap: 9px;
-      padding: 14px 28px;
-      border-radius: 15px;
-      font-weight: 700;
-      font-size: 0.96rem;
+      gap: 10px;
+      padding: 7px 8px 7px 18px;
+      border-radius: 20px;
+      background: var(--glass-strong);
+      border: 1px solid var(--border-strong);
+      box-shadow: inset 0 1px 0 var(--border-specular), 0 16px 40px rgba(2, 6, 23, 0.35);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .hero-search-bar:focus-within {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.16), 0 18px 44px rgba(14, 165, 233, 0.22);
+    }
+
+    .hero-search-input {
+      flex: 1;
+      border: 0;
+      background: transparent;
+      color: var(--text);
+      font-size: 0.97rem;
+      outline: none;
+      min-width: 0;
+    }
+
+    .hero-search-input::placeholder { color: var(--muted); }
+
+    .hero-search-go {
+      height: 42px;
+      padding: 0 20px;
+      border-radius: 14px;
+      border: 0;
       background: linear-gradient(135deg, #0ea5e9, #6366f1);
       color: #fff;
-      border: 0;
+      font-weight: 700;
+      font-size: 0.88rem;
       cursor: pointer;
-      box-shadow: 0 14px 34px rgba(14, 165, 233, 0.34);
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      white-space: nowrap;
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
     }
 
-    .btn-primary:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 18px 40px rgba(14, 165, 233, 0.46);
+    .hero-search-go:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px rgba(14, 165, 233, 0.38);
     }
 
-    .btn-secondary {
-      display: inline-flex;
-      align-items: center;
-      gap: 9px;
-      padding: 14px 24px;
-      border-radius: 15px;
-      font-weight: 600;
-      font-size: 0.96rem;
-      background: var(--surface);
+    /* Instant Dropdown Results */
+    .hero-dropdown {
+      position: absolute;
+      top: calc(100% + 8px);
+      left: 0;
+      right: 0;
+      background: var(--surface-solid);
       border: 1px solid var(--border-strong);
-      color: var(--text);
+      border-radius: 20px;
+      box-shadow: var(--shadow-lg);
+      padding: 8px;
+      display: none;
+      text-align: left;
+      max-height: 360px;
+      overflow-y: auto;
+    }
+
+    .hero-dropdown.open { display: block; }
+
+    .drop-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 12px;
+      border-radius: 13px;
       cursor: pointer;
-      transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease;
+      transition: background 0.14s ease;
     }
 
-    .btn-secondary:hover {
-      transform: translateY(-2px);
-      border-color: var(--border-glow);
-      background: var(--surface-hover);
+    .drop-item:hover, .drop-item.active {
+      background: rgba(56, 189, 248, 0.12);
     }
 
-    /* Icon Showcase Marquee */
+    .drop-item img {
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    .drop-item-title { font-size: 0.9rem; font-weight: 700; color: var(--text); }
+    .drop-item-sub { font-size: 0.76rem; color: var(--muted); }
+
+    /* Quick Suggestion Chips */
+    .quick-chips {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 28px;
+    }
+
+    .q-chip {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-2);
+      padding: 5px 13px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .q-chip:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    /* Interactive Dual-Row App Icon Ribbon */
     .marquee-shell {
       position: relative;
       overflow: hidden;
-      margin: 0 auto 30px;
-      padding: 8px 0;
-      mask-image: linear-gradient(90deg, transparent 0%, #000 10%, #000 90%, transparent 100%);
-      -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 10%, #000 90%, transparent 100%);
+      margin: 0 auto 28px;
+      padding: 6px 0;
+      mask-image: linear-gradient(90deg, transparent 0%, #000 9%, #000 91%, transparent 100%);
+      -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 9%, #000 91%, transparent 100%);
     }
 
     .marquee-track {
       display: flex;
-      gap: 16px;
+      gap: 14px;
       width: max-content;
-      animation: scrollLeft 48s linear infinite;
+      animation: scrollLeft 50s linear infinite;
     }
 
     .marquee-track.reverse {
-      margin-top: 14px;
-      animation: scrollRight 54s linear infinite;
+      margin-top: 12px;
+      animation: scrollRight 56s linear infinite;
     }
 
-    .marquee-shell:hover .marquee-track {
-      animation-play-state: paused;
-    }
+    .marquee-shell:hover .marquee-track { animation-play-state: paused; }
 
     @keyframes scrollLeft {
       from { transform: translateX(0); }
@@ -446,10 +550,11 @@
       display: inline-flex;
       align-items: center;
       gap: 11px;
-      padding: 8px 16px 8px 8px;
-      border-radius: 18px;
+      padding: 7px 15px 7px 7px;
+      border-radius: 17px;
       background: var(--surface);
       border: 1px solid var(--border);
+      box-shadow: inset 0 1px 0 var(--border-specular);
       cursor: pointer;
       transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
     }
@@ -461,102 +566,87 @@
     }
 
     .marquee-chip img {
-      width: 44px;
-      height: 44px;
-      border-radius: 12px;
+      width: 46px;
+      height: 46px;
+      border-radius: 13px;
       object-fit: cover;
-      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.35);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.32);
     }
 
-    .marquee-chip-info {
-      text-align: left;
-      line-height: 1.25;
-    }
+    .marquee-chip-info { text-align: left; line-height: 1.24; }
+    .marquee-chip-name { font-size: 0.84rem; font-weight: 750; color: var(--text); white-space: nowrap; }
+    .marquee-chip-tag { font-size: 0.72rem; color: var(--muted); white-space: nowrap; }
 
-    .marquee-chip-name {
-      font-size: 0.85rem;
-      font-weight: 700;
-      color: var(--text);
-      white-space: nowrap;
-    }
-
-    .marquee-chip-tag {
-      font-size: 0.72rem;
-      color: var(--muted);
-      white-space: nowrap;
-    }
-
-    /* Bento Metrics Strip */
-    .metrics-grid {
+    /* Category Quick-Jump Bento Cards */
+    .cat-bento {
       display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 16px;
-      max-width: 1040px;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 12px;
+      max-width: 1160px;
       margin: 0 auto;
     }
 
-    .metric-card {
+    .cat-tile {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 15px 16px;
+      border-radius: var(--radius-lg);
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 20px 18px;
+      box-shadow: inset 0 1px 0 var(--border-specular), var(--shadow-sm);
       text-align: left;
-      position: relative;
-      overflow: hidden;
-      transition: border-color 0.2s ease, transform 0.2s ease;
+      cursor: pointer;
+      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
     }
 
-    .metric-card:hover {
+    .cat-tile:hover {
+      transform: translateY(-3px);
       border-color: var(--border-glow);
-      transform: translateY(-2px);
+      background: var(--surface-hover);
     }
 
-    .metric-val {
-      font-size: 1.75rem;
-      font-weight: 800;
-      letter-spacing: -0.03em;
-      line-height: 1.15;
-      color: var(--text);
+    .cat-tile-ico {
+      width: 42px;
+      height: 42px;
+      border-radius: 13px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      flex-shrink: 0;
     }
 
-    .metric-lbl {
-      font-size: 0.83rem;
-      font-weight: 600;
-      color: var(--text-secondary);
-      margin-top: 4px;
-    }
-
-    .metric-sub {
-      font-size: 0.75rem;
-      color: var(--muted);
-      margin-top: 2px;
-    }
+    .cat-tile-title { font-size: 0.88rem; font-weight: 750; color: var(--text); line-height: 1.2; }
+    .cat-tile-cnt { font-size: 0.76rem; color: var(--muted); font-weight: 600; margin-top: 2px; }
 
     /* Sections */
-    section { padding: 58px 0; }
+    section { padding: 54px 0; }
 
     .section-head {
       display: flex;
       align-items: flex-end;
       justify-content: space-between;
       flex-wrap: wrap;
-      gap: 18px;
-      margin-bottom: 28px;
+      gap: 16px;
+      margin-bottom: 24px;
     }
 
     .section-kicker {
       display: inline-block;
-      font-size: 0.76rem;
-      font-weight: 700;
+      font-size: 0.74rem;
+      font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 0.09em;
+      letter-spacing: 0.1em;
       color: var(--accent);
-      margin-bottom: 6px;
+      margin-bottom: 5px;
     }
 
     .section-title {
       margin: 0 0 6px;
-      font-size: clamp(1.65rem, 3.1vw, 2.3rem);
+      font-size: clamp(1.55rem, 3vw, 2.25rem);
       font-weight: 800;
       letter-spacing: -0.03em;
       line-height: 1.15;
@@ -565,81 +655,210 @@
     .section-sub {
       margin: 0;
       color: var(--muted);
-      font-size: 0.96rem;
-      max-width: 600px;
+      font-size: 0.94rem;
+      max-width: 580px;
     }
 
-    /* Spotlight Grid */
-    .spotlight-grid {
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 14px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      background: linear-gradient(135deg, #0ea5e9, #6366f1);
+      color: #fff;
+      border: 0;
+      cursor: pointer;
+      box-shadow: 0 10px 28px rgba(14, 165, 233, 0.32);
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 34px rgba(14, 165, 233, 0.44);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 14px;
+      font-weight: 600;
+      font-size: 0.89rem;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      color: var(--text);
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .btn-secondary:hover {
+      transform: translateY(-1px);
+      border-color: var(--border-glow);
+      background: var(--surface-hover);
+    }
+
+    /* Asymmetric Editorial Bento Spotlight */
+    .bento-spot {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .bento-hero-card {
+      grid-column: span 7;
+      position: relative;
+      border-radius: var(--radius-2xl);
+      padding: 28px;
+      background:
+        radial-gradient(500px 260px at 0% 0%, rgba(56, 189, 248, 0.22), transparent 65%),
+        radial-gradient(420px 240px at 100% 100%, rgba(129, 140, 248, 0.2), transparent 65%),
+        var(--surface);
+      border: 1px solid var(--border-glow);
+      box-shadow: inset 0 1px 0 var(--border-specular), var(--shadow-lg);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+      cursor: pointer;
+      overflow: hidden;
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .bento-hero-card:hover { transform: translateY(-4px); }
+
+    .bento-hero-top {
+      display: flex;
+      align-items: center;
       gap: 20px;
     }
 
-    .spot-card {
-      position: relative;
-      border-radius: var(--radius-xl);
-      padding: 24px;
+    .bento-hero-icon {
+      width: 92px;
+      height: 92px;
+      border-radius: 24px;
+      object-fit: cover;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      box-shadow: 0 16px 36px rgba(14, 165, 233, 0.34);
+      flex-shrink: 0;
+    }
+
+    .bento-hero-card h3 {
+      margin: 6px 0 8px;
+      font-size: 1.5rem;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+    }
+
+    .bento-hero-card p {
+      margin: 0;
+      font-size: 0.95rem;
+      color: var(--text-2);
+    }
+
+    .bento-drop-card {
+      grid-column: span 5;
+      border-radius: var(--radius-2xl);
+      padding: 26px;
       background:
-        linear-gradient(155deg, rgba(56, 189, 248, 0.08), rgba(129, 140, 248, 0.06) 45%, transparent 75%),
+        radial-gradient(420px 240px at 100% 0%, rgba(52, 211, 153, 0.2), transparent 65%),
         var(--surface);
-      border: 1px solid var(--border);
-      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--border-strong);
+      box-shadow: inset 0 1px 0 var(--border-specular), var(--shadow-sm);
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      justify-content: space-between;
+      gap: 18px;
       cursor: pointer;
-      overflow: hidden;
-      transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+      transition: transform 0.22s ease, border-color 0.22s ease;
     }
 
-    .spot-card::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: radial-gradient(360px circle at var(--mx, 50%) var(--my, 0%), rgba(56, 189, 248, 0.14), transparent 60%);
-      opacity: 0;
-      transition: opacity 0.25s ease;
-      pointer-events: none;
-    }
-
-    .spot-card:hover {
+    .bento-drop-card:hover {
       transform: translateY(-4px);
-      border-color: var(--border-glow);
-      box-shadow: var(--shadow-lg);
+      border-color: var(--accent-3);
     }
 
-    .spot-card:hover::before { opacity: 1; }
-
-    /* Catalog Toolbar */
-    .catalog-toolbar {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-xl);
-      padding: 18px;
-      margin-bottom: 24px;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .toolbar-top {
+    .icon-cluster {
       display: flex;
       align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .icon-cluster img {
+      width: 54px;
+      height: 54px;
+      border-radius: 15px;
+      object-fit: cover;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.3);
+      transition: transform 0.2s ease;
+    }
+
+    .bento-drop-card:hover .icon-cluster img:hover { transform: scale(1.1); }
+
+    .bento-mini-card {
+      grid-column: span 3;
+      position: relative;
+      border-radius: var(--radius-xl);
+      padding: 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: inset 0 1px 0 var(--border-specular), var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
       gap: 12px;
+      cursor: pointer;
+      overflow: hidden;
+      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .bento-mini-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-glow);
+      background: var(--surface-hover);
+    }
+
+    /* Sticky Catalog Controls */
+    .catalog-dock {
+      position: sticky;
+      top: 86px;
+      z-index: 40;
+      background: var(--glass-strong);
+      border: 1px solid var(--border-strong);
+      box-shadow: inset 0 1px 0 var(--border-specular), var(--shadow-sm);
+      backdrop-filter: blur(22px) saturate(160%);
+      -webkit-backdrop-filter: blur(22px) saturate(160%);
+      border-radius: var(--radius-xl);
+      padding: 14px 16px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .dock-top {
+      display: flex;
+      align-items: center;
+      gap: 10px;
       flex-wrap: wrap;
     }
 
     .search-box {
       position: relative;
       flex: 1;
-      min-width: 240px;
+      min-width: 220px;
     }
 
     .search-icon {
       position: absolute;
-      left: 15px;
+      left: 14px;
       top: 50%;
       transform: translateY(-50%);
       color: var(--muted);
@@ -648,19 +867,16 @@
 
     .search-input {
       width: 100%;
-      height: 46px;
-      padding: 0 42px 0 44px;
-      border-radius: 14px;
+      height: 44px;
+      padding: 0 38px 0 42px;
+      border-radius: 13px;
       border: 1px solid var(--border-strong);
-      background: var(--bg-elevated);
+      background: var(--bg-2);
       color: var(--text);
-      font-family: inherit;
-      font-size: 0.94rem;
+      font-size: 0.92rem;
       outline: none;
       transition: border-color 0.18s ease, box-shadow 0.18s ease;
     }
-
-    .search-input::placeholder { color: var(--muted); }
 
     .search-input:focus {
       border-color: var(--accent);
@@ -669,75 +885,102 @@
 
     .search-clear {
       position: absolute;
-      right: 10px;
+      right: 8px;
       top: 50%;
       transform: translateY(-50%);
-      width: 28px;
-      height: 28px;
+      width: 26px;
+      height: 26px;
       border-radius: 50%;
       border: 0;
-      background: rgba(148, 163, 184, 0.16);
+      background: rgba(148, 163, 184, 0.18);
       color: var(--text);
       cursor: pointer;
       display: none;
       align-items: center;
       justify-content: center;
-      font-size: 0.9rem;
     }
 
     .search-clear.visible { display: inline-flex; }
 
     .sort-select {
-      height: 46px;
-      padding: 0 16px;
-      border-radius: 14px;
+      height: 44px;
+      padding: 0 14px;
+      border-radius: 13px;
       border: 1px solid var(--border-strong);
-      background: var(--bg-elevated);
+      background: var(--bg-2);
       color: var(--text);
-      font-family: inherit;
-      font-size: 0.88rem;
+      font-size: 0.85rem;
       font-weight: 600;
       cursor: pointer;
       outline: none;
     }
 
+    .view-toggle {
+      display: inline-flex;
+      padding: 3px;
+      border-radius: 13px;
+      background: var(--bg-2);
+      border: 1px solid var(--border-strong);
+      height: 44px;
+    }
+
+    .view-btn {
+      width: 38px;
+      border: 0;
+      border-radius: 10px;
+      background: transparent;
+      color: var(--muted);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.15s ease;
+    }
+
+    .view-btn.active {
+      background: rgba(56, 189, 248, 0.18);
+      color: var(--accent);
+    }
+
     .filters-row {
       display: flex;
       align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
+      gap: 7px;
+      overflow-x: auto;
+      padding-bottom: 2px;
+      scrollbar-width: none;
     }
+
+    .filters-row::-webkit-scrollbar { display: none; }
 
     .filter-pill {
       appearance: none;
       border: 1px solid var(--border);
       background: rgba(148, 163, 184, 0.07);
-      color: var(--text-secondary);
-      padding: 8px 14px;
+      color: var(--text-2);
+      padding: 7px 13px;
       border-radius: 999px;
-      font-size: 0.84rem;
-      font-weight: 600;
+      font-size: 0.82rem;
+      font-weight: 650;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
-      gap: 7px;
+      gap: 6px;
+      white-space: nowrap;
+      flex-shrink: 0;
       transition: all 0.16s ease;
     }
 
-    .filter-pill:hover {
-      border-color: var(--border-glow);
-      color: var(--text);
-    }
+    .filter-pill:hover { border-color: var(--border-glow); color: var(--text); }
 
     .filter-pill.active {
-      background: linear-gradient(135deg, rgba(14, 165, 233, 0.22), rgba(99, 102, 241, 0.26));
+      background: linear-gradient(135deg, rgba(14, 165, 233, 0.24), rgba(99, 102, 241, 0.28));
       border-color: var(--accent);
       color: var(--text);
-      box-shadow: 0 4px 14px rgba(14, 165, 233, 0.18);
     }
 
     .pill-count {
-      font-size: 0.74rem;
+      font-size: 0.72rem;
       font-weight: 700;
       padding: 1px 7px;
       border-radius: 999px;
@@ -746,38 +989,43 @@
     }
 
     .filter-pill.active .pill-count {
-      background: rgba(56, 189, 248, 0.25);
+      background: rgba(56, 189, 248, 0.26);
       color: var(--accent);
     }
 
-    /* App Grid & Cards */
+    /* Catalog Grid & Compact List Views */
     .catalog-meta-bar {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      margin-bottom: 16px;
-      font-size: 0.86rem;
+      margin-bottom: 14px;
+      font-size: 0.84rem;
       color: var(--muted);
-      gap: 12px;
+      gap: 10px;
       flex-wrap: wrap;
     }
 
     .grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 18px;
+      gap: 16px;
+    }
+
+    .grid.list-mode {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
     }
 
     .app-card {
       position: relative;
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 20px;
+      box-shadow: inset 0 1px 0 var(--border-specular), var(--shadow-sm);
+      border-radius: var(--radius-xl);
+      padding: 18px;
       display: flex;
       flex-direction: column;
-      gap: 13px;
-      box-shadow: var(--shadow-sm);
+      gap: 12px;
       cursor: pointer;
       transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
     }
@@ -789,11 +1037,29 @@
       box-shadow: var(--shadow-lg);
     }
 
+    .grid.list-mode .app-card {
+      flex-direction: row;
+      align-items: center;
+      padding: 14px 16px;
+      gap: 14px;
+    }
+
+    .grid.list-mode .app-top { padding-right: 0; flex: 1; min-width: 0; }
+    .grid.list-mode .app-desc, .grid.list-mode .app-footer { display: none; }
+    .grid.list-mode .list-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .list-right { display: none; }
+
     .card-badge {
       position: absolute;
-      top: 14px;
-      right: 14px;
-      font-size: 0.66rem;
+      top: 13px;
+      right: 13px;
+      font-size: 0.65rem;
       font-weight: 800;
       letter-spacing: 0.06em;
       text-transform: uppercase;
@@ -801,46 +1067,41 @@
       border-radius: 999px;
     }
 
-    .badge-new {
-      color: #052e16;
-      background: linear-gradient(135deg, #34d399, #38bdf8);
-    }
+    .grid.list-mode .app-card > .card-badge { display: none; }
+    .grid.list-mode .list-right .card-badge { position: static; }
 
-    .badge-flagship {
-      color: #e0e7ff;
-      background: linear-gradient(135deg, #4f46e5, #0ea5e9);
-    }
+    .badge-new { color: #052e16; background: linear-gradient(135deg, #34d399, #38bdf8); }
+    .badge-top { color: #e0e7ff; background: linear-gradient(135deg, #4f46e5, #0ea5e9); }
 
     .app-top {
       display: flex;
       align-items: center;
-      gap: 14px;
-      padding-right: 48px;
+      gap: 13px;
+      padding-right: 46px;
     }
 
     .app-icon {
-      width: 64px;
-      height: 64px;
+      width: 62px;
+      height: 62px;
       border-radius: 17px;
       object-fit: cover;
       flex-shrink: 0;
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      box-shadow: 0 10px 22px rgba(0, 0, 0, 0.32);
-      transition: transform 0.22s ease;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: 0 10px 22px rgba(0, 0, 0, 0.3);
+      transition: transform 0.2s ease;
     }
 
-    .app-card:hover .app-icon,
-    .spot-card:hover .app-icon {
-      transform: scale(1.05);
-    }
+    .grid.list-mode .app-icon { width: 50px; height: 50px; border-radius: 14px; }
+
+    .app-card:hover .app-icon, .bento-mini-card:hover .app-icon { transform: scale(1.06); }
 
     .app-meta { min-width: 0; }
 
     .app-name {
       margin: 0 0 5px;
-      font-size: 1rem;
+      font-size: 0.98rem;
       font-weight: 750;
-      line-height: 1.26;
+      line-height: 1.25;
       color: var(--text);
       display: -webkit-box;
       -webkit-line-clamp: 2;
@@ -848,18 +1109,15 @@
       overflow: hidden;
     }
 
-    .tag-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
+    .grid.list-mode .app-name { -webkit-line-clamp: 1; font-size: 0.94rem; }
+
+    .tag-row { display: flex; flex-wrap: wrap; gap: 5px; }
 
     .tag {
-      font-size: 0.7rem;
+      font-size: 0.69rem;
       font-weight: 700;
-      padding: 2px 9px;
+      padding: 2px 8px;
       border-radius: 999px;
-      letter-spacing: 0.01em;
     }
 
     .tag-launcher { color: #f472b6; background: rgba(244, 114, 182, 0.14); border: 1px solid rgba(244, 114, 182, 0.3); }
@@ -877,8 +1135,8 @@
 
     .app-desc {
       margin: 0;
-      font-size: 0.875rem;
-      color: var(--text-secondary);
+      font-size: 0.86rem;
+      color: var(--text-2);
       flex: 1;
       display: -webkit-box;
       -webkit-line-clamp: 3;
@@ -891,9 +1149,9 @@
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      padding-top: 12px;
+      padding-top: 11px;
       border-top: 1px solid var(--border);
-      font-size: 0.76rem;
+      font-size: 0.75rem;
     }
 
     .pkg {
@@ -902,25 +1160,16 @@
       overflow: hidden;
       text-overflow: ellipsis;
       white-space: nowrap;
-      max-width: 65%;
+      max-width: 62%;
     }
 
-    .card-actions-inline {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      white-space: nowrap;
-    }
-
-    .policy-link {
-      color: var(--accent);
-      font-weight: 700;
-    }
-
+    .card-foot-links { display: inline-flex; align-items: center; gap: 10px; white-space: nowrap; }
+    .policy-link { color: var(--accent); font-weight: 700; }
     .policy-link:hover { text-decoration: underline; }
+    .inspect-hint { color: var(--muted); font-weight: 600; }
 
     .load-more-wrap {
-      margin-top: 30px;
+      margin-top: 28px;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -928,16 +1177,7 @@
       flex-wrap: wrap;
     }
 
-    .empty-state {
-      text-align: center;
-      padding: 54px 20px;
-      background: var(--surface);
-      border: 1px dashed var(--border-strong);
-      border-radius: var(--radius-xl);
-      color: var(--muted);
-    }
-
-    /* Ecosystem Strip */
+    /* Ecosystem & Standards */
     .stores-grid {
       display: grid;
       grid-template-columns: repeat(5, minmax(0, 1fr));
@@ -947,7 +1187,8 @@
     .store-card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
+      box-shadow: inset 0 1px 0 var(--border-specular);
+      border-radius: var(--radius-xl);
       padding: 20px 18px;
       display: flex;
       flex-direction: column;
@@ -955,161 +1196,106 @@
       transition: transform 0.2s ease, border-color 0.2s ease;
     }
 
-    .store-card:hover {
-      transform: translateY(-3px);
-      border-color: var(--border-glow);
-    }
+    .store-card:hover { transform: translateY(-3px); border-color: var(--border-glow); }
 
     .store-icon {
-      width: 40px;
-      height: 40px;
+      width: 40px; height: 40px;
       border-radius: 12px;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       font-weight: 800;
-      font-size: 1rem;
       color: #fff;
-      margin-bottom: 4px;
     }
 
-    .store-card h3 {
-      margin: 0;
-      font-size: 0.96rem;
-      font-weight: 750;
-    }
+    .store-card h3 { margin: 2px 0 0; font-size: 0.95rem; font-weight: 750; }
+    .store-card p { margin: 0; font-size: 0.8rem; color: var(--muted); line-height: 1.48; }
 
-    .store-card p {
-      margin: 0;
-      font-size: 0.8rem;
-      color: var(--muted);
-      line-height: 1.45;
-    }
-
-    /* Pillars */
     .pillars {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 18px;
+      gap: 16px;
     }
 
     .pillar {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 24px;
-      transition: border-color 0.2s ease, transform 0.2s ease;
+      box-shadow: inset 0 1px 0 var(--border-specular);
+      border-radius: var(--radius-xl);
+      padding: 22px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
     }
 
-    .pillar:hover {
-      border-color: var(--border-glow);
-      transform: translateY(-2px);
-    }
-
+    .pillar:hover { transform: translateY(-2px); border-color: var(--border-glow); }
     .pillar-icon {
-      width: 44px;
-      height: 44px;
+      width: 42px; height: 42px;
       border-radius: 13px;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      font-size: 1.25rem;
-      margin-bottom: 14px;
+      font-size: 1.2rem;
+      margin-bottom: 12px;
       background: rgba(56, 189, 248, 0.12);
       border: 1px solid rgba(56, 189, 248, 0.26);
     }
+    .pillar h3 { margin: 0 0 6px; font-size: 1rem; font-weight: 750; }
+    .pillar p { margin: 0; font-size: 0.86rem; color: var(--muted); }
 
-    .pillar h3 {
-      margin: 0 0 8px;
-      font-size: 1.03rem;
-      font-weight: 750;
-    }
-
-    .pillar p {
-      margin: 0;
-      font-size: 0.88rem;
-      color: var(--muted);
-    }
-
-    /* Contact Box */
+    /* Contact */
     .contact-box {
       background:
-        radial-gradient(600px 300px at 0% 0%, rgba(56, 189, 248, 0.15), transparent 65%),
-        radial-gradient(500px 280px at 100% 100%, rgba(129, 140, 248, 0.14), transparent 65%),
+        radial-gradient(560px 260px at 0% 0%, rgba(56, 189, 248, 0.16), transparent 65%),
+        radial-gradient(480px 240px at 100% 100%, rgba(129, 140, 248, 0.15), transparent 65%),
         var(--surface);
       border: 1px solid var(--border-glow);
-      border-radius: var(--radius-xl);
-      padding: 38px;
+      border-radius: var(--radius-2xl);
+      padding: 34px;
       display: grid;
-      grid-template-columns: 1.1fr 1fr;
-      gap: 32px;
+      grid-template-columns: 1.05fr 1fr;
+      gap: 28px;
       align-items: center;
       box-shadow: var(--shadow-lg);
     }
 
-    .contact-list {
-      display: flex;
-      flex-direction: column;
-      gap: 11px;
-    }
+    .contact-list { display: flex; flex-direction: column; gap: 10px; }
 
     .contact-item {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 12px;
-      padding: 13px 16px;
+      padding: 12px 15px;
       border-radius: 14px;
-      background: var(--bg-elevated);
+      background: var(--bg-2);
       border: 1px solid var(--border);
-      font-size: 0.88rem;
     }
 
-    .contact-item-left {
-      display: flex;
-      flex-direction: column;
-      min-width: 0;
-    }
-
-    .contact-item-left span {
-      color: var(--muted);
-      font-size: 0.76rem;
-      font-weight: 600;
-    }
-
-    .contact-item-left a {
-      color: var(--accent);
-      font-weight: 700;
-      word-break: break-all;
-    }
-
-    .contact-item-left a:hover { text-decoration: underline; }
+    .contact-item-left { display: flex; flex-direction: column; min-width: 0; }
+    .contact-item-left span { color: var(--muted); font-size: 0.75rem; font-weight: 600; }
+    .contact-item-left a { color: var(--accent); font-size: 0.89rem; font-weight: 700; word-break: break-all; }
 
     .copy-mini {
       border: 1px solid var(--border-strong);
       background: transparent;
-      color: var(--text-secondary);
+      color: var(--text-2);
       border-radius: 9px;
-      padding: 5px 10px;
+      padding: 5px 11px;
       font-size: 0.74rem;
       font-weight: 700;
       cursor: pointer;
       flex-shrink: 0;
-      transition: all 0.16s ease;
+      transition: all 0.15s ease;
     }
 
-    .copy-mini:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-    }
+    .copy-mini:hover { border-color: var(--accent); color: var(--accent); }
 
     /* Footer */
     footer {
       border-top: 1px solid var(--border);
-      padding: 32px 0 46px;
-      margin-top: 24px;
+      padding: 28px 0 42px;
+      margin-top: 18px;
       color: var(--muted);
-      font-size: 0.86rem;
+      font-size: 0.85rem;
     }
 
     .footer-inner {
@@ -1117,55 +1303,95 @@
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      gap: 14px;
     }
 
-    .footer-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 20px;
-      font-weight: 600;
-    }
-
+    .footer-links { display: flex; flex-wrap: wrap; gap: 18px; font-weight: 600; }
     .footer-links a:hover { color: var(--accent); }
 
-    /* Modal */
-    .modal-backdrop {
+    /* Command Palette (Ctrl+K) & App Detail Modal */
+    .overlay-backdrop {
       position: fixed;
       inset: 0;
-      z-index: 120;
-      background: rgba(2, 6, 23, 0.72);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
+      z-index: 140;
+      background: rgba(2, 6, 23, 0.74);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
       display: none;
       align-items: center;
       justify-content: center;
-      padding: 20px;
+      padding: 18px;
     }
 
-    .modal-backdrop.open { display: flex; }
+    .overlay-backdrop.open { display: flex; }
+
+    .cmd-dialog {
+      width: 100%;
+      max-width: 620px;
+      background: var(--surface-solid);
+      border: 1px solid var(--border-strong);
+      border-radius: 24px;
+      box-shadow: 0 32px 90px rgba(0, 0, 0, 0.65);
+      overflow: hidden;
+      animation: popIn 0.18s ease-out;
+    }
+
+    .cmd-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 16px 18px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .cmd-input {
+      flex: 1;
+      border: 0;
+      background: transparent;
+      color: var(--text);
+      font-size: 1rem;
+      outline: none;
+    }
+
+    .cmd-list {
+      max-height: 390px;
+      overflow-y: auto;
+      padding: 8px;
+    }
+
+    .cmd-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
 
     .modal-card {
       width: 100%;
-      max-width: 560px;
+      max-width: 600px;
+      max-height: 90vh;
+      overflow-y: auto;
       border-radius: 26px;
       background: var(--surface-solid);
       border: 1px solid var(--border-strong);
-      box-shadow: 0 32px 80px rgba(0, 0, 0, 0.6);
-      padding: 28px;
+      box-shadow: 0 32px 90px rgba(0, 0, 0, 0.65);
+      padding: 26px;
       position: relative;
-      animation: modalIn 0.2s cubic-bezier(0.2, 0.9, 0.2, 1);
+      animation: popIn 0.2s cubic-bezier(0.2, 0.9, 0.2, 1);
     }
 
-    @keyframes modalIn {
-      from { opacity: 0; transform: translateY(14px) scale(0.97); }
+    @keyframes popIn {
+      from { opacity: 0; transform: translateY(12px) scale(0.97); }
       to { opacity: 1; transform: translateY(0) scale(1); }
     }
 
     .modal-close {
       position: absolute;
-      top: 18px;
-      right: 18px;
+      top: 16px;
+      right: 16px;
       width: 36px;
       height: 36px;
       border-radius: 50%;
@@ -1184,75 +1410,91 @@
     .modal-head {
       display: flex;
       align-items: center;
-      gap: 18px;
-      margin-bottom: 18px;
+      gap: 16px;
+      margin-bottom: 16px;
       padding-right: 36px;
     }
 
     .modal-icon {
-      width: 82px;
-      height: 82px;
+      width: 80px;
+      height: 80px;
       border-radius: 22px;
       object-fit: cover;
       border: 1px solid rgba(255, 255, 255, 0.16);
-      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.38);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.36);
       flex-shrink: 0;
     }
 
-    .modal-title {
-      margin: 0 0 8px;
-      font-size: 1.32rem;
-      font-weight: 800;
-      line-height: 1.22;
-    }
-
-    .modal-desc {
-      margin: 0 0 20px;
-      color: var(--text-secondary);
-      font-size: 0.95rem;
-      line-height: 1.65;
-    }
+    .modal-title { margin: 0 0 7px; font-size: 1.3rem; font-weight: 800; line-height: 1.22; }
+    .modal-desc { margin: 0 0 18px; color: var(--text-2); font-size: 0.93rem; line-height: 1.62; }
 
     .modal-info-box {
-      padding: 14px 16px;
+      padding: 13px 15px;
       border-radius: 16px;
       background: var(--bg);
       border: 1px solid var(--border);
-      margin-bottom: 20px;
+      margin-bottom: 18px;
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 9px;
     }
 
     .modal-info-row {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
-      font-size: 0.84rem;
+      gap: 10px;
+      font-size: 0.82rem;
     }
 
     .modal-info-row span.lbl { color: var(--muted); font-weight: 600; }
-    .modal-info-row code {
-      font-family: var(--font-mono);
-      font-size: 0.82rem;
-      color: var(--text);
-      word-break: break-all;
-    }
+    .modal-info-row code { font-family: var(--font-mono); font-size: 0.8rem; color: var(--text); word-break: break-all; }
 
     .modal-actions {
-      display: flex;
+      display: grid;
+      grid-template-columns: 1fr 1fr auto;
+      gap: 9px;
+      margin-bottom: 18px;
+    }
+
+    .similar-section {
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    .similar-head {
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .similar-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 10px;
-      flex-wrap: wrap;
     }
 
-    .modal-actions a {
-      flex: 1;
-      justify-content: center;
-      min-width: 170px;
+    .sim-item {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      padding: 9px;
+      border-radius: 14px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      cursor: pointer;
+      transition: border-color 0.16s ease, transform 0.16s ease;
     }
 
-    /* Toast */
+    .sim-item:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .sim-item img { width: 38px; height: 38px; border-radius: 10px; object-fit: cover; flex-shrink: 0; }
+    .sim-item-name { font-size: 0.78rem; font-weight: 700; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .sim-item-tag { font-size: 0.68rem; color: var(--muted); }
+
+    /* Toast & Back to Top */
     .toast {
       position: fixed;
       bottom: 24px;
@@ -1271,17 +1513,13 @@
       box-shadow: var(--shadow-lg);
     }
 
-    .toast.show {
-      opacity: 1;
-      transform: translateX(-50%) translateY(0);
-    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
-    /* Back to Top */
     .top-btn {
       position: fixed;
-      right: 22px;
-      bottom: 22px;
-      z-index: 50;
+      right: 20px;
+      bottom: 20px;
+      z-index: 60;
       width: 44px;
       height: 44px;
       border-radius: 50%;
@@ -1295,84 +1533,101 @@
       justify-content: center;
       opacity: 0;
       pointer-events: none;
-      transition: opacity 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
+      transition: all 0.2s ease;
     }
 
     .top-btn.visible { opacity: 1; pointer-events: auto; }
     .top-btn:hover { transform: translateY(-2px); border-color: var(--accent); color: var(--accent); }
 
-    @media (max-width: 1080px) {
-      .grid, .spotlight-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    @media (max-width: 1100px) {
+      .cat-bento { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .bento-hero-card { grid-column: span 12; }
+      .bento-drop-card { grid-column: span 12; }
+      .bento-mini-card { grid-column: span 6; }
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .stores-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
       .pillars { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .metrics-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
 
     @media (max-width: 820px) {
       .nav-links, .nav-cta, .kbd { display: none; }
       .mobile-menu-btn { display: inline-flex; }
-      .contact-box { grid-template-columns: 1fr; padding: 26px; }
+      .contact-box { grid-template-columns: 1fr; padding: 24px; }
+      .grid.list-mode { grid-template-columns: 1fr; }
     }
 
     @media (max-width: 640px) {
-      .header-wrap { padding: 0 12px; top: 10px; }
-      header.nav-pill { height: 58px; padding: 0 10px 0 14px; gap: 8px; }
-      .brand { font-size: 0.98rem; gap: 8px; }
-      .brand img { height: 26px; }
-      .brand-pill { display: none; }
-      .nav-actions { gap: 6px; }
-      .icon-btn { height: 36px; width: 36px; min-width: 36px; padding: 0; }
-      .container { padding: 0 16px; }
-      .grid, .spotlight-grid, .pillars { grid-template-columns: 1fr; }
+      .header-wrap { padding: 0 10px; top: 8px; }
+      header.nav-bar { height: 56px; padding: 0 9px 0 13px; gap: 6px; }
+      .brand { font-size: 0.96rem; gap: 7px; }
+      .brand img { height: 25px; }
+      .brand-count { display: none; }
+      .pill-btn { height: 35px; min-width: 35px; padding: 0 9px; font-size: 0.76rem; }
+      .container { padding: 0 15px; }
+      .hero { padding: 30px 0 22px; }
+      .hero h1 { font-size: 1.92rem; }
+      .hero-search-bar { padding: 5px 6px 5px 13px; border-radius: 16px; }
+      .hero-search-go { height: 38px; padding: 0 14px; font-size: 0.82rem; }
+      .cat-bento { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+      .cat-tile { padding: 12px; gap: 9px; }
+      .cat-tile-ico { width: 36px; height: 36px; font-size: 1rem; }
+      .bento-hero-top { flex-direction: column; align-items: flex-start; gap: 14px; }
+      .bento-mini-card { grid-column: span 12; }
+      .grid, .pillars { grid-template-columns: 1fr; }
       .stores-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .hero { padding: 34px 0 24px; }
-      .hero h1 { font-size: 1.98rem; }
-      .eyebrow { font-size: 0.75rem; padding: 5px 12px; }
-      .modal-card { padding: 22px; }
+      .catalog-dock { top: 72px; padding: 11px 12px; }
+      .modal-actions { grid-template-columns: 1fr; }
+      .similar-grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
 <body>
-  <div class="ambient-bg" aria-hidden="true"></div>
+  <div class="bg-stage" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="bg-grid"></div>
+  </div>
 
   <div class="header-wrap">
-    <header class="nav-pill">
+    <header class="nav-bar">
       <a class="brand" href="#top">
         <img src="/logo.svg" alt="N2T Studio Logo">
         <span>N2T Studio</span>
-        <span class="brand-pill" id="navAppCount">150+ APPS</span>
+        <span class="brand-count" id="navAppCount">157 APPS</span>
       </a>
 
       <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#spotlight">Spotlight</a>
-        <a href="#catalog">Catalog</a>
-        <a href="#ecosystem">Ecosystem</a>
-        <a href="#standards">Standards</a>
+        <a href="#spotlight" data-i18n="nav_spotlight">Spotlight</a>
+        <a href="#catalog" data-i18n="nav_catalog">Catalog</a>
+        <a href="#ecosystem" data-i18n="nav_ecosystem">Stores</a>
+        <a href="#standards" data-i18n="nav_standards">Standards</a>
         <a href="/app-ads.txt">app-ads.txt</a>
       </nav>
 
       <div class="nav-actions">
-        <button class="icon-btn" id="quickSearchBtn" type="button" title="Search apps (Ctrl+K)">
+        <button class="pill-btn" id="openCmdBtn" type="button" title="Quick Search (Ctrl+K)">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
           <span class="kbd">Ctrl K</span>
         </button>
-        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle color theme" title="Switch Light / Dark theme">
-          <svg id="iconSun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-          <svg id="iconMoon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <button class="pill-btn" id="langToggle" type="button" title="Switch English / Tiếng Việt">EN</button>
+        <button class="pill-btn" id="themeToggle" type="button" aria-label="Toggle theme" title="Light / Dark">
+          <svg id="iconSun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg id="iconMoon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
         </button>
-        <a class="nav-cta" href="#contact">Support</a>
-        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Open menu">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <a class="nav-cta" href="#contact" data-i18n="nav_support">Support</a>
+        <button class="pill-btn mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Open menu">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         </button>
       </div>
     </header>
 
     <nav class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation">
-      <a href="#spotlight">Spotlight Releases</a>
-      <a href="#catalog">Full App Catalog</a>
-      <a href="#ecosystem">Global App Stores</a>
-      <a href="#standards">Engineering Standards</a>
-      <a href="#contact">Developer Support</a>
+      <a href="#spotlight" data-i18n="nav_spotlight">Spotlight</a>
+      <a href="#catalog" data-i18n="nav_catalog">Catalog</a>
+      <a href="#ecosystem" data-i18n="nav_ecosystem">Stores</a>
+      <a href="#standards" data-i18n="nav_standards">Standards</a>
+      <a href="#contact" data-i18n="nav_support">Support</a>
       <a href="/app-ads.txt">app-ads.txt</a>
     </nav>
   </div>
@@ -1382,24 +1637,34 @@
       <div class="container">
         <div class="eyebrow">
           <span class="live-dot"></span>
-          <span>Independent Android Studio • Vietnam • Updated Dec 2026</span>
+          <span data-i18n="hero_eyebrow">Independent Android Studio • Vietnam • 157+ Official Releases</span>
         </div>
 
-        <h1>
+        <h1 data-i18n-html="hero_title">
           Crafting <span class="gradient-text">Next-Gen Android</span><br>Apps, Launchers &amp; 3D Games
         </h1>
 
-        <p class="hero-lead">
-          N2T Studio designs ultra-fast native Android software, liquid-glass customization suites, audio &amp; network utilities, and tactile 3D arcade games built for modern phones and foldables.
+        <p class="hero-lead" data-i18n="hero_lead">
+          Fast native Android software, liquid-glass launchers, 4D AMOLED widgets, audio utilities, and 3D games — find any release instantly below.
         </p>
 
-        <div class="hero-actions">
-          <a class="btn-primary" href="#catalog">
-            <span>Explore Full Catalog</span>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
-          </a>
-          <a class="btn-secondary" href="#spotlight">Latest Dec 2026 Drops</a>
-          <a class="btn-secondary" href="#contact">Developer Support</a>
+        <!-- Zero-Friction Instant Search Bar right in Hero -->
+        <div class="hero-search-wrap">
+          <div class="hero-search-bar">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--muted);flex-shrink:0"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input class="hero-search-input" id="heroSearchInput" type="search" autocomplete="off" placeholder="Search 157 apps instantly (e.g. LiquidOS, NeonEdge, 4D Wallpaper, EQ)...">
+            <button class="hero-search-go" id="heroSearchGo" type="button" data-i18n="hero_explore">Explore All</button>
+          </div>
+          <div class="hero-dropdown" id="heroDropdown" role="listbox"></div>
+        </div>
+
+        <div class="quick-chips" id="quickChips">
+          <button class="q-chip" data-quick="new" type="button">✨ New Dec 2026</button>
+          <button class="q-chip" data-quick="launcher" type="button">🚀 Launchers</button>
+          <button class="q-chip" data-quick="LiquidOS" type="button">LiquidOS 27</button>
+          <button class="q-chip" data-quick="NeonEdge" type="button">NeonEdge</button>
+          <button class="q-chip" data-quick="Wallpaper" type="button">4D Wallpapers</button>
+          <button class="q-chip" data-quick="game" type="button">🎮 3D Games</button>
         </div>
       </div>
 
@@ -1409,95 +1674,84 @@
         <div class="marquee-track reverse" id="marqueeRow2"></div>
       </div>
 
+      <!-- 1-Tap Category Quick-Jump Bento -->
       <div class="container">
-        <div class="metrics-grid">
-          <div class="metric-card">
-            <div class="metric-val" id="statTotalApps">157+</div>
-            <div class="metric-lbl">Original Android Titles</div>
-            <div class="metric-sub">Launchers, Widgets, Tools &amp; Games</div>
-          </div>
-          <div class="metric-card">
-            <div class="metric-val">5 Stores</div>
-            <div class="metric-lbl">Global Distribution</div>
-            <div class="metric-sub">Samsung, Xiaomi, Huawei, RuStore &amp; more</div>
-          </div>
-          <div class="metric-card">
-            <div class="metric-val">API 35+</div>
-            <div class="metric-lbl">Android 15 &amp; 16 Ready</div>
-            <div class="metric-sub">Edge-to-Edge &amp; 16KB Page Aligned</div>
-          </div>
-          <div class="metric-card">
-            <div class="metric-val">100%</div>
-            <div class="metric-lbl">Signed &amp; Privacy-First</div>
-            <div class="metric-sub">Public Policy &amp; Verified app-ads.txt</div>
-          </div>
-        </div>
+        <div class="cat-bento" id="catBento"></div>
       </div>
     </section>
 
-    <!-- Spotlight Releases -->
+    <!-- Editorial Bento Spotlight -->
     <section id="spotlight">
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="section-kicker">Featured Highlights</span>
-            <h2 class="section-title">New Drops &amp; Flagship Releases</h2>
-            <p class="section-sub">Our newest liquid-glass launchers, 4D gyro wallpapers, AI camera helpers, and top-downloaded utilities.</p>
+            <span class="section-kicker" data-i18n="spot_kicker">Editor's Spotlight</span>
+            <h2 class="section-title" data-i18n="spot_title">Flagship &amp; Newest Releases</h2>
+            <p class="section-sub" data-i18n="spot_sub">Click any card to inspect features, copy package ID, or view its public Privacy Policy.</p>
           </div>
-          <a class="btn-secondary" href="#catalog" id="viewNewFilterBtn">View All New Releases →</a>
+          <button class="btn-secondary" id="spotSeeNewBtn" type="button" data-i18n="spot_cta">Browse 69 New Drops →</button>
         </div>
 
-        <div class="spotlight-grid" id="spotlightGrid"></div>
+        <div class="bento-spot" id="bentoSpotlight"></div>
       </div>
     </section>
 
-    <!-- Full Interactive Catalog -->
+    <!-- Full Interactive Catalog with Sticky Dock -->
     <section id="catalog">
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="section-kicker">Complete Portfolio</span>
-            <h2 class="section-title">Official App &amp; Game Catalog</h2>
-            <p class="section-sub">Search, filter by category, or inspect any release to view its package ID and public Privacy Policy.</p>
+            <span class="section-kicker" data-i18n="cat_kicker">Complete Portfolio</span>
+            <h2 class="section-title" data-i18n="cat_title">All Apps &amp; Games</h2>
+            <p class="section-sub" data-i18n="cat_sub">Filter by category, switch Grid or Compact List view, or search by name &amp; package ID.</p>
           </div>
         </div>
 
-        <div class="catalog-toolbar">
-          <div class="toolbar-top">
+        <div class="catalog-dock">
+          <div class="dock-top">
             <div class="search-box">
-              <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-              <input class="search-input" id="searchInput" type="search" placeholder="Search 157 apps by name, feature, or package ID (e.g. LiquidOS, NeonEdge, EQ)..." autocomplete="off">
+              <svg class="search-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <input class="search-input" id="searchInput" type="search" placeholder="Filter catalog by name, feature, or com.n2tstudio..." autocomplete="off">
               <button class="search-clear" id="searchClear" type="button" aria-label="Clear search">×</button>
             </div>
+
             <select class="sort-select" id="sortSelect" aria-label="Sort releases">
-              <option value="featured">Sort: Featured &amp; Newest</option>
-              <option value="newest">Sort: New Releases First</option>
-              <option value="az">Sort: Name (A → Z)</option>
+              <option value="featured">Featured &amp; Newest</option>
+              <option value="newest">New Releases First</option>
+              <option value="az">Name (A → Z)</option>
             </select>
+
+            <div class="view-toggle" role="group" aria-label="Layout view">
+              <button class="view-btn active" id="viewGridBtn" type="button" title="Grid view">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>
+              </button>
+              <button class="view-btn" id="viewListBtn" type="button" title="Compact list view">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
+              </button>
+            </div>
           </div>
 
-          <div class="filters-row" id="filterRow" role="tablist" aria-label="Filter apps by category"></div>
+          <div class="filters-row" id="filterRow" role="tablist" aria-label="Category filters"></div>
         </div>
 
         <div class="catalog-meta-bar">
-          <div id="catalogCountText">Showing releases...</div>
-          <div>Click any card for quick details &amp; support shortcuts</div>
+          <div id="catalogCountText">Loading catalog...</div>
+          <div data-i18n="cat_hint">Tip: Press Ctrl+K anywhere to jump to any app</div>
         </div>
 
         <div class="grid" id="appGrid"></div>
-
         <div class="load-more-wrap" id="loadMoreWrap"></div>
       </div>
     </section>
 
-    <!-- Multi-Store Distribution Ecosystem -->
+    <!-- Ecosystem -->
     <section id="ecosystem">
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="section-kicker">Multi-Store Footprint</span>
-            <h2 class="section-title">Global Distribution Ecosystem</h2>
-            <p class="section-sub">Every N2T Studio release is tailored, localized, and independently signed for major Android storefronts worldwide.</p>
+            <span class="section-kicker" data-i18n="eco_kicker">Global Footprint</span>
+            <h2 class="section-title" data-i18n="eco_title">5-Store Distribution Ecosystem</h2>
+            <p class="section-sub" data-i18n="eco_sub">Independently signed, localized, and verified across major global Android app stores.</p>
           </div>
         </div>
 
@@ -1505,27 +1759,27 @@
           <div class="store-card">
             <div class="store-icon" style="background:linear-gradient(135deg,#2563eb,#38bdf8)">G</div>
             <h3>Samsung Galaxy Store</h3>
-            <p>Optimized for One UI, Galaxy Z Fold/Flip cover screens, Edge Panels &amp; AMOLED displays.</p>
+            <p>Tailored for One UI, Galaxy Z Fold/Flip cover screens, Edge Panels &amp; AMOLED displays.</p>
           </div>
           <div class="store-card">
             <div class="store-icon" style="background:linear-gradient(135deg,#f97316,#fb923c)">M</div>
             <h3>Xiaomi GetApps</h3>
-            <p>Localized across 30+ global languages with lightweight APKs engineered for HyperOS.</p>
+            <p>Localized in 30+ global languages with compact APKs optimized for HyperOS.</p>
           </div>
           <div class="store-card">
             <div class="store-icon" style="background:linear-gradient(135deg,#e11d48,#f43f5e)">H</div>
             <h3>Huawei AppGallery</h3>
-            <p>Clean HMS-compatible builds distributed globally across 78+ regional storefronts.</p>
+            <p>Clean HMS-compatible releases distributed across 78+ regional storefronts.</p>
           </div>
           <div class="store-card">
             <div class="store-icon" style="background:linear-gradient(135deg,#0ea5e9,#6366f1)">R</div>
             <h3>RuStore</h3>
-            <p>Dedicated localized Russian releases featuring 3D puzzles, tools &amp; Yandex integration.</p>
+            <p>Localized Russian builds featuring 3D puzzle games, utilities &amp; Yandex integration.</p>
           </div>
           <div class="store-card">
             <div class="store-icon" style="background:linear-gradient(135deg,#10b981,#06b6d4)">A</div>
-            <h3>Direct &amp; Open Android</h3>
-            <p>Verified <code>app-ads.txt</code>, transparent public policies, and ARM64 native compliance.</p>
+            <h3>Open Android Hub</h3>
+            <p>Verified <code>app-ads.txt</code>, transparent public policies, and ARM64 16KB compliance.</p>
           </div>
         </div>
       </div>
@@ -1536,9 +1790,9 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="section-kicker">Craftsmanship</span>
-            <h2 class="section-title">Engineering &amp; Quality Standards</h2>
-            <p class="section-sub">Every app passes strict device verification, performance checks, and privacy audits before launch.</p>
+            <span class="section-kicker" data-i18n="std_kicker">Engineering Craft</span>
+            <h2 class="section-title" data-i18n="std_title">Built for Speed, Privacy &amp; Longevity</h2>
+            <p class="section-sub" data-i18n="std_sub">Every release is audited on real devices before going live.</p>
           </div>
         </div>
 
@@ -1546,36 +1800,36 @@
           <div class="pillar">
             <div class="pillar-icon">⚡</div>
             <h3>Native 60fps Fluidity</h3>
-            <p>Built cleanly in Kotlin &amp; modern Android SDKs with compact APK sizes, Edge-to-Edge UI, and smooth AMOLED animation pacing.</p>
+            <p>Compact Kotlin &amp; Android SDK builds with Edge-to-Edge UI and zero bloated dependencies.</p>
           </div>
           <div class="pillar">
             <div class="pillar-icon">🛡️</div>
-            <h3>Transparent Privacy</h3>
-            <p>Every single release ships with a dedicated public Privacy Policy on n2tvn.com documenting permissions and local-first storage.</p>
+            <h3>100% Public Privacy</h3>
+            <p>Every app ships with a clear public Privacy Policy on n2tvn.com and local-first data design.</p>
           </div>
           <div class="pillar">
             <div class="pillar-icon">📱</div>
-            <h3>Modern Hardware Ready</h3>
-            <p>Targeting Android 15 (API 35+), 16KB memory page alignment, adaptive full-bleed icons, and responsive tablet &amp; foldable layouts.</p>
+            <h3>Android 15 / 16 Ready</h3>
+            <p>Targeting API 35+, 16KB memory page alignment, adaptive full-bleed icons &amp; foldable layouts.</p>
           </div>
           <div class="pillar">
             <div class="pillar-icon">🌍</div>
             <h3>Verified Compliance</h3>
-            <p>Production-signed APKs, authorized <code>app-ads.txt</code> seller records, GDPR/UMP consent flows, and continuous user-driven updates.</p>
+            <p>Production-signed APKs, authorized <code>app-ads.txt</code> records, GDPR/UMP consent &amp; fast support.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Contact & Support -->
+    <!-- Contact -->
     <section id="contact">
       <div class="container">
         <div class="contact-box">
           <div>
-            <span class="section-kicker">Direct Channels</span>
-            <h2 class="section-title">Contact &amp; Developer Support</h2>
-            <p class="section-sub" style="margin-top: 10px;">
-              Have feedback, a bug report, feature request, or publishing inquiry? Reach our engineering team directly via the official channels below.
+            <span class="section-kicker" data-i18n="con_kicker">Direct Channels</span>
+            <h2 class="section-title" data-i18n="con_title">Contact &amp; Developer Support</h2>
+            <p class="section-sub" style="margin-top:8px;" data-i18n="con_sub">
+              Need help with an app, want to report a bug, or discuss a partnership? Reach our team directly below.
             </p>
           </div>
           <div class="contact-list">
@@ -1627,10 +1881,26 @@
     </div>
   </footer>
 
-  <!-- App Quick-View Modal -->
-  <div class="modal-backdrop" id="appModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <!-- Command Palette (Ctrl+K) -->
+  <div class="overlay-backdrop" id="cmdModal" role="dialog" aria-modal="true" aria-label="Quick app search">
+    <div class="cmd-dialog">
+      <div class="cmd-head">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--accent)"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input class="cmd-input" id="cmdInput" type="search" autocomplete="off" placeholder="Type any app name, launcher, widget, or package ID...">
+        <button class="copy-mini" id="cmdCloseBtn" type="button">ESC</button>
+      </div>
+      <div class="cmd-list" id="cmdList"></div>
+      <div class="cmd-foot">
+        <span>↑↓ Navigate • Enter to open</span>
+        <span id="cmdCountLabel">157 releases indexed</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- App Detail Quick-View Modal -->
+  <div class="overlay-backdrop" id="appModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <div class="modal-card">
-      <button class="modal-close" id="modalClose" type="button" aria-label="Close modal">×</button>
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close">×</button>
       <div class="modal-head">
         <img class="modal-icon" id="modalIcon" src="" alt="">
         <div>
@@ -1639,6 +1909,7 @@
         </div>
       </div>
       <p class="modal-desc" id="modalDesc"></p>
+
       <div class="modal-info-box">
         <div class="modal-info-row">
           <span class="lbl">Package ID</span>
@@ -1652,18 +1923,25 @@
           <span>Android (API 35+ Edge-to-Edge)</span>
         </div>
         <div class="modal-info-row">
-          <span class="lbl">Publisher</span>
-          <span>N2T Studio • Signed Production APK</span>
+          <span class="lbl">Distribution</span>
+          <span>Galaxy Store • GetApps • AppGallery • RuStore</span>
         </div>
       </div>
+
       <div class="modal-actions">
-        <a class="btn-primary" id="modalPrivacyBtn" href="#" target="_blank" rel="noopener noreferrer">View Privacy Policy</a>
+        <a class="btn-primary" id="modalPrivacyBtn" href="#" target="_blank" rel="noopener noreferrer">Privacy Policy ↗</a>
         <a class="btn-secondary" id="modalSupportBtn" href="#">Contact Support</a>
+        <button class="btn-secondary" id="modalShareBtn" type="button" title="Copy direct link to this app">Share</button>
+      </div>
+
+      <div class="similar-section">
+        <div class="similar-head" data-i18n="modal_similar">More in this category</div>
+        <div class="similar-grid" id="modalSimilarGrid"></div>
       </div>
     </div>
   </div>
 
-  <button class="top-btn" id="backToTop" type="button" aria-label="Back to top" title="Back to top">
+  <button class="top-btn" id="backToTop" type="button" aria-label="Back to top">
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>
   </button>
 
@@ -1679,17 +1957,72 @@
         filter: 'all',
         search: '',
         sort: 'featured',
-        visibleCount: PAGE_SIZE
+        view: localStorage.getItem('n2t-view') || 'grid',
+        lang: localStorage.getItem('n2t-lang') || 'en',
+        visibleCount: PAGE_SIZE,
+        cmdActiveIdx: 0,
+        cmdResults: []
+      };
+
+      const I18N = {
+        en: {
+          nav_spotlight: 'Spotlight', nav_catalog: 'Catalog', nav_ecosystem: 'Stores', nav_standards: 'Standards', nav_support: 'Support',
+          hero_eyebrow: `Independent Android Studio • Vietnam • ${CATALOG.length}+ Official Releases`,
+          hero_title: 'Crafting <span class="gradient-text">Next-Gen Android</span><br>Apps, Launchers &amp; 3D Games',
+          hero_lead: 'Fast native Android software, liquid-glass launchers, 4D AMOLED widgets, audio utilities, and 3D games — find any release instantly below.',
+          hero_explore: 'Explore All',
+          spot_kicker: "Editor's Spotlight", spot_title: 'Flagship & Newest Releases',
+          spot_sub: 'Click any card to inspect features, copy package ID, or view its public Privacy Policy.',
+          spot_cta: 'Browse New Drops →',
+          cat_kicker: 'Complete Portfolio', cat_title: 'All Apps & Games',
+          cat_sub: 'Filter by category, switch Grid or Compact List view, or search by name & package ID.',
+          cat_hint: 'Tip: Press Ctrl+K anywhere to jump to any app',
+          eco_kicker: 'Global Footprint', eco_title: '5-Store Distribution Ecosystem',
+          eco_sub: 'Independently signed, localized, and verified across major global Android app stores.',
+          std_kicker: 'Engineering Craft', std_title: 'Built for Speed, Privacy & Longevity',
+          std_sub: 'Every release is audited on real devices before going live.',
+          con_kicker: 'Direct Channels', con_title: 'Contact & Developer Support',
+          con_sub: 'Need help with an app, want to report a bug, or discuss a partnership? Reach our team directly below.',
+          modal_similar: 'More in this category'
+        },
+        vi: {
+          nav_spotlight: 'Nổi bật', nav_catalog: 'Kho ứng dụng', nav_ecosystem: 'Hệ sinh thái', nav_standards: 'Tiêu chuẩn', nav_support: 'Hỗ trợ',
+          hero_eyebrow: `Studio Ứng Dụng Android Độc Lập • Việt Nam • ${CATALOG.length}+ Sản Phẩm`,
+          hero_title: 'Sáng Tạo <span class="gradient-text">Ứng Dụng Android</span><br>Launcher, Widget &amp; Game 3D',
+          hero_lead: 'Ứng dụng Android thuần tốc độ cao, Launcher kính lỏng, Widget 4D AMOLED, công cụ âm thanh và game 3D — tìm nhanh bất kỳ sản phẩm nào ngay bên dưới.',
+          hero_explore: 'Xem tất cả',
+          spot_kicker: 'Tiêu Điểm Mới Nhất', spot_title: 'Siêu Phẩm & Bản Ra Mắt Mới',
+          spot_sub: 'Bấm vào bất kỳ thẻ nào để xem chi tiết, sao chép Package ID hoặc mở Chính sách bảo mật.',
+          spot_cta: 'Xem toàn bộ app mới →',
+          cat_kicker: 'Danh Mục Đầy Đủ', cat_title: 'Tất Cả Ứng Dụng & Trò Chơi',
+          cat_sub: 'Lọc theo danh mục, đổi chế độ Lưới / Danh sách gọn hoặc tìm theo tên và Package ID.',
+          cat_hint: 'Mẹo: Nhấn Ctrl+K ở mọi vị trí để mở tìm kiếm nhanh',
+          eco_kicker: 'Phát Hành Toàn Cầu', eco_title: 'Hệ Sinh Thái 5 Kho Ứng Dụng',
+          eco_sub: 'Ký số độc lập, bản địa hóa đa ngôn ngữ và kiểm định chặt trên các kho Android lớn.',
+          std_kicker: 'Tiêu Chuẩn Kỹ Thuật', std_title: 'Tối Ưu Tốc Độ, Bảo Mật & Bền Bỉ',
+          std_sub: 'Mỗi phiên bản đều được kiểm định thực tế trên thiết bị trước khi phát hành.',
+          con_kicker: 'Kênh Chính Thức', con_title: 'Liên Hệ & Hỗ Trợ Người Dùng',
+          con_sub: 'Cần hỗ trợ ứng dụng, báo lỗi, góp ý tính năng hoặc hợp tác? Liên hệ trực tiếp với đội ngũ N2T Studio.',
+          modal_similar: 'Ứng dụng tương tự cùng nhóm'
+        }
       };
 
       const CATEGORY_META = [
-        { key: 'all', label: 'All Releases' },
-        { key: 'new', label: 'New Drops' },
-        { key: 'launcher', label: 'Launchers' },
-        { key: 'personalization', label: 'Widgets & Visuals' },
-        { key: 'utility', label: 'Utilities & Tools' },
-        { key: 'audio', label: 'Audio & Media' },
-        { key: 'game', label: '3D Games' }
+        { key: 'all', label: 'All', labelVi: 'Tất cả' },
+        { key: 'new', label: 'New Drops', labelVi: 'Mới ra mắt' },
+        { key: 'launcher', label: 'Launchers', labelVi: 'Launcher' },
+        { key: 'personalization', label: 'Widgets & Visuals', labelVi: 'Widget & Giao diện' },
+        { key: 'utility', label: 'Utilities', labelVi: 'Tiện ích' },
+        { key: 'audio', label: 'Audio & Media', labelVi: 'Âm thanh' },
+        { key: 'game', label: '3D Games', labelVi: 'Game 3D' }
+      ];
+
+      const CAT_TILES = [
+        { key: 'launcher', icon: '🚀', bg: 'rgba(244,114,182,0.16)', title: 'Launchers', titleVi: 'Launcher' },
+        { key: 'personalization', icon: '✨', bg: 'rgba(139,92,246,0.18)', title: 'Widgets & 4D', titleVi: 'Widget & 4D' },
+        { key: 'utility', icon: '🛠️', bg: 'rgba(56,189,248,0.16)', title: 'Smart Tools', titleVi: 'Tiện ích' },
+        { key: 'audio', icon: '🎧', bg: 'rgba(245,158,11,0.16)', title: 'Audio & EQ', titleVi: 'Âm thanh' },
+        { key: 'game', icon: '🎮', bg: 'rgba(52,211,153,0.16)', title: '3D Games', titleVi: 'Game 3D' }
       ];
 
       const TAG_CLASS = {
@@ -1701,11 +2034,8 @@
       };
 
       const el = (id) => document.getElementById(id);
-      const escapeHtml = (str) => String(str || '').replace(/[&<>"']/g, (m) => ({
-        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
-      }[m]));
+      const esc = (s) => String(s || '').replace(/[&<>"']/g, (m) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
 
-      // Toast helper
       let toastTimer = null;
       function showToast(msg) {
         const t = el('toast');
@@ -1715,9 +2045,9 @@
         toastTimer = setTimeout(() => t.classList.remove('show'), 2100);
       }
 
-      function copyText(text, label) {
+      function copyText(text, msg) {
         if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(text).then(() => showToast(label || 'Copied to clipboard'));
+          navigator.clipboard.writeText(text).then(() => showToast(msg || 'Copied!'));
         } else {
           const ta = document.createElement('textarea');
           ta.value = text;
@@ -1725,16 +2055,14 @@
           ta.select();
           document.execCommand('copy');
           document.body.removeChild(ta);
-          showToast(label || 'Copied to clipboard');
+          showToast(msg || 'Copied!');
         }
       }
 
-      // Theme persistence
+      // Theme
       const htmlEl = document.documentElement;
       const savedTheme = localStorage.getItem('n2t-theme');
-      if (savedTheme === 'light' || savedTheme === 'dark') {
-        htmlEl.setAttribute('data-theme', savedTheme);
-      }
+      if (savedTheme === 'light' || savedTheme === 'dark') htmlEl.setAttribute('data-theme', savedTheme);
       function syncThemeIcons() {
         const isDark = htmlEl.getAttribute('data-theme') !== 'light';
         el('iconSun').style.display = isDark ? 'block' : 'none';
@@ -1748,88 +2076,167 @@
         syncThemeIcons();
       });
 
+      // Language EN/VI
+      function applyLang() {
+        const dict = I18N[state.lang] || I18N.en;
+        el('langToggle').textContent = state.lang.toUpperCase();
+        document.querySelectorAll('[data-i18n]').forEach((node) => {
+          const k = node.getAttribute('data-i18n');
+          if (dict[k]) node.textContent = dict[k];
+        });
+        document.querySelectorAll('[data-i18n-html]').forEach((node) => {
+          const k = node.getAttribute('data-i18n-html');
+          if (dict[k]) node.innerHTML = dict[k];
+        });
+        buildCatTiles();
+        buildFilters();
+        renderCatalog();
+      }
+
+      el('langToggle').addEventListener('click', () => {
+        state.lang = state.lang === 'en' ? 'vi' : 'en';
+        localStorage.setItem('n2t-lang', state.lang);
+        applyLang();
+        showToast(state.lang === 'vi' ? 'Đã chuyển sang Tiếng Việt' : 'Switched to English');
+      });
+
       // Mobile drawer
       const drawer = el('mobileDrawer');
       el('mobileMenuBtn').addEventListener('click', () => drawer.classList.toggle('open'));
       drawer.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => drawer.classList.remove('open')));
 
-      // Dynamic counts
       el('navAppCount').textContent = CATALOG.length + ' APPS';
-      el('statTotalApps').textContent = CATALOG.length + '+';
+      el('cmdCountLabel').textContent = `${CATALOG.length} official apps indexed`;
 
-      // Build Hero Dual-Row Icon Marquee
+      // Marquee
       function buildMarquee() {
         const pool = CATALOG.slice(0, 32);
-        const row1 = pool.filter((_, i) => i % 2 === 0);
-        const row2 = pool.filter((_, i) => i % 2 === 1);
-
-        const renderRow = (items) => items.concat(items).map((app) => `
-          <div class="marquee-chip" data-app-id="${escapeHtml(app.id)}" role="button" tabindex="0">
-            <img src="${escapeHtml(app.icon)}" alt="${escapeHtml(app.name)}" loading="eager" width="44" height="44">
+        const r1 = pool.filter((_, i) => i % 2 === 0);
+        const r2 = pool.filter((_, i) => i % 2 === 1);
+        const mk = (items) => items.concat(items).map((a) => `
+          <div class="marquee-chip" data-app-id="${esc(a.id)}" role="button" tabindex="0">
+            <img src="${esc(a.icon)}" alt="${esc(a.name)}" width="46" height="46">
             <div class="marquee-chip-info">
-              <div class="marquee-chip-name">${escapeHtml(app.name.split(':')[0])}</div>
-              <div class="marquee-chip-tag">${escapeHtml(app.tag)}</div>
+              <div class="marquee-chip-name">${esc(a.name.split(':')[0])}</div>
+              <div class="marquee-chip-tag">${esc(a.tag)}</div>
             </div>
           </div>
         `).join('');
-
-        el('marqueeRow1').innerHTML = renderRow(row1);
-        el('marqueeRow2').innerHTML = renderRow(row2);
+        el('marqueeRow1').innerHTML = mk(r1);
+        el('marqueeRow2').innerHTML = mk(r2);
       }
 
-      // Build Spotlight 6 Cards
-      function buildSpotlight() {
-        const picks = CATALOG.filter((a) => a.featured).slice(0, 6);
-        el('spotlightGrid').innerHTML = picks.map((app) => {
-          const badge = app.isNew
-            ? '<span class="card-badge badge-new">NEW</span>'
-            : '<span class="card-badge badge-flagship">FLAGSHIP</span>';
-          const tagCls = TAG_CLASS[app.category] || 'tag-utility';
+      // 1-Tap Category Quick-Jump Bento
+      function buildCatTiles() {
+        const isVi = state.lang === 'vi';
+        el('catBento').innerHTML = CAT_TILES.map((t) => {
+          const cnt = CATALOG.filter((a) => a.category === t.key).length;
           return `
-            <article class="spot-card" data-app-id="${escapeHtml(app.id)}" tabindex="0">
+            <button class="cat-tile" data-jump-cat="${t.key}" type="button">
+              <div class="cat-tile-ico" style="background:${t.bg}">${t.icon}</div>
+              <div>
+                <div class="cat-tile-title">${esc(isVi ? t.titleVi : t.title)}</div>
+                <div class="cat-tile-cnt">${cnt} ${isVi ? 'ứng dụng' : 'apps'} →</div>
+              </div>
+            </button>
+          `;
+        }).join('');
+
+        el('catBento').querySelectorAll('[data-jump-cat]').forEach((btn) => {
+          btn.addEventListener('click', () => jumpToFilter(btn.getAttribute('data-jump-cat')));
+        });
+      }
+
+      function jumpToFilter(filterKey, searchTerm) {
+        state.filter = filterKey || 'all';
+        state.search = searchTerm || '';
+        state.visibleCount = PAGE_SIZE;
+        el('searchInput').value = state.search;
+        el('searchClear').classList.toggle('visible', state.search.length > 0);
+        buildFilters();
+        renderCatalog();
+        el('catalog').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+
+      // Editorial Asymmetric Bento Spotlight
+      function buildBentoSpotlight() {
+        const heroApp = CATALOG.find((a) => a.id === 'liquidos27_launcher') || CATALOG[0];
+        const newApps = CATALOG.filter((a) => a.isNew);
+        const clusterApps = newApps.slice(0, 6);
+        const miniPicks = CATALOG.filter((a) => a.featured && a.id !== heroApp.id).slice(0, 4);
+
+        const heroHtml = `
+          <article class="bento-hero-card" data-app-id="${esc(heroApp.id)}" tabindex="0">
+            <div class="bento-hero-top">
+              <img class="bento-hero-icon" src="${esc(heroApp.icon)}" alt="${esc(heroApp.name)}">
+              <div>
+                <div class="tag-row" style="margin-bottom:6px;">
+                  <span class="tag" style="color:#052e16;background:linear-gradient(135deg,#34d399,#38bdf8)">FEATURED RELEASE</span>
+                  <span class="tag ${TAG_CLASS[heroApp.category] || 'tag-utility'}">${esc(heroApp.tag)}</span>
+                  <span class="tag tag-offline">Android 15+</span>
+                </div>
+                <h3>${esc(heroApp.name)}</h3>
+                <p>${esc(heroApp.desc)}</p>
+              </div>
+            </div>
+            <div class="app-footer" style="border-top-color:rgba(148,163,184,0.18)">
+              <span class="pkg">${esc(heroApp.pkg)}</span>
+              <div class="card-foot-links">
+                <a class="policy-link" href="${esc(heroApp.privacy)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Privacy Policy ↗</a>
+                <span class="inspect-hint">Quick View →</span>
+              </div>
+            </div>
+          </article>
+        `;
+
+        const dropHtml = `
+          <div class="bento-drop-card" id="dropClusterCard" role="button" tabindex="0">
+            <div>
+              <span class="section-kicker" style="color:var(--accent-3)">December 2026 Wave</span>
+              <h3 style="margin:4px 0 6px;font-size:1.35rem;font-weight:800;">${newApps.length} Brand-New Releases</h3>
+              <p style="margin:0;font-size:0.88rem;color:var(--muted);">Freshly built launchers, 4D gyro wallpapers, liquid-glass widgets, and smart utilities.</p>
+            </div>
+            <div class="icon-cluster">
+              ${clusterApps.map((a) => `<img src="${esc(a.icon)}" alt="${esc(a.name)}" title="${esc(a.name)}">`).join('')}
+            </div>
+            <div style="font-size:0.84rem;font-weight:750;color:var(--accent-3)">Filter all ${newApps.length} new releases →</div>
+          </div>
+        `;
+
+        const minisHtml = miniPicks.map((app) => {
+          const tagCls = TAG_CLASS[app.category] || 'tag-utility';
+          const badge = app.isNew ? '<span class="card-badge badge-new">NEW</span>' : '<span class="card-badge badge-top">TOP</span>';
+          return `
+            <article class="bento-mini-card" data-app-id="${esc(app.id)}" tabindex="0">
               ${badge}
-              <div class="app-top">
-                <img class="app-icon" src="${escapeHtml(app.icon)}" alt="${escapeHtml(app.name)} icon" loading="lazy" width="64" height="64">
+              <div class="app-top" style="padding-right:38px;">
+                <img class="app-icon" style="width:54px;height:54px;border-radius:15px;" src="${esc(app.icon)}" alt="${esc(app.name)}">
                 <div class="app-meta">
-                  <h3 class="app-name">${escapeHtml(app.name)}</h3>
-                  <div class="tag-row">
-                    <span class="tag ${tagCls}">${escapeHtml(app.tag)}</span>
-                    ${app.offline ? '<span class="tag tag-offline">Offline</span>' : ''}
-                  </div>
+                  <h3 class="app-name" style="font-size:0.94rem;">${esc(app.name)}</h3>
+                  <span class="tag ${tagCls}">${esc(app.tag)}</span>
                 </div>
               </div>
-              <p class="app-desc">${escapeHtml(app.desc)}</p>
-              <div class="app-footer">
-                <span class="pkg">${escapeHtml(app.pkg)}</span>
-                <div class="card-actions-inline">
-                  <a class="policy-link" href="${escapeHtml(app.privacy)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Privacy ↗</a>
-                </div>
-              </div>
+              <p class="app-desc" style="-webkit-line-clamp:2;font-size:0.83rem;">${esc(app.desc)}</p>
             </article>
           `;
         }).join('');
 
-        // Cursor glow tracking on spotlight cards
-        document.querySelectorAll('.spot-card').forEach((card) => {
-          card.addEventListener('pointermove', (e) => {
-            const rect = card.getBoundingClientRect();
-            card.style.setProperty('--mx', (e.clientX - rect.left) + 'px');
-            card.style.setProperty('--my', (e.clientY - rect.top) + 'px');
-          });
-        });
+        el('bentoSpotlight').innerHTML = heroHtml + dropHtml + minisHtml;
+        el('dropClusterCard').addEventListener('click', () => jumpToFilter('new'));
       }
 
-      // Build Category Filter Pills
+      // Filters
       function buildFilters() {
-        const countFor = (key) => {
-          if (key === 'all') return CATALOG.length;
-          if (key === 'new') return CATALOG.filter((a) => a.isNew).length;
-          return CATALOG.filter((a) => a.category === key).length;
+        const isVi = state.lang === 'vi';
+        const countFor = (k) => {
+          if (k === 'all') return CATALOG.length;
+          if (k === 'new') return CATALOG.filter((a) => a.isNew).length;
+          return CATALOG.filter((a) => a.category === k).length;
         };
 
         el('filterRow').innerHTML = CATEGORY_META.map((c) => `
           <button class="filter-pill ${c.key === state.filter ? 'active' : ''}" data-filter="${c.key}" type="button">
-            <span>${escapeHtml(c.label)}</span>
+            <span>${esc(isVi ? c.labelVi : c.label)}</span>
             <span class="pill-count">${countFor(c.key)}</span>
           </button>
         `).join('');
@@ -1838,125 +2245,250 @@
           btn.addEventListener('click', () => {
             state.filter = btn.getAttribute('data-filter');
             state.visibleCount = PAGE_SIZE;
-            el('filterRow').querySelectorAll('.filter-pill').forEach((b) => b.classList.remove('active'));
-            btn.classList.add('active');
+            buildFilters();
             renderCatalog();
           });
         });
       }
 
-      function getFilteredApps() {
-        const q = state.search.trim().toLowerCase();
-        let list = CATALOG.filter((app) => {
-          if (state.filter === 'new' && !app.isNew) return false;
-          if (state.filter !== 'all' && state.filter !== 'new' && app.category !== state.filter) return false;
+      function searchApps(query, filterKey) {
+        const q = (query || '').trim().toLowerCase();
+        return CATALOG.filter((a) => {
+          if (filterKey === 'new' && !a.isNew) return false;
+          if (filterKey && filterKey !== 'all' && filterKey !== 'new' && a.category !== filterKey) return false;
           if (q) {
-            const hay = (app.name + ' ' + app.desc + ' ' + app.pkg + ' ' + app.tag + ' ' + app.category).toLowerCase();
+            const hay = (a.name + ' ' + a.desc + ' ' + a.pkg + ' ' + a.tag + ' ' + a.category).toLowerCase();
             if (!hay.includes(q)) return false;
           }
           return true;
         });
-
-        if (state.sort === 'az') {
-          list = list.slice().sort((a, b) => a.name.localeCompare(b.name));
-        } else if (state.sort === 'newest') {
-          list = list.slice().sort((a, b) => (b.isNew - a.isNew) || (b.featured - a.featured));
-        }
-        return list;
       }
 
+      function syncViewMode() {
+        const grid = el('appGrid');
+        grid.classList.toggle('list-mode', state.view === 'list');
+        el('viewGridBtn').classList.toggle('active', state.view === 'grid');
+        el('viewListBtn').classList.toggle('active', state.view === 'list');
+      }
+
+      el('viewGridBtn').addEventListener('click', () => {
+        state.view = 'grid';
+        localStorage.setItem('n2t-view', 'grid');
+        syncViewMode();
+      });
+      el('viewListBtn').addEventListener('click', () => {
+        state.view = 'list';
+        localStorage.setItem('n2t-view', 'list');
+        syncViewMode();
+      });
+
       function renderCatalog() {
-        const list = getFilteredApps();
+        syncViewMode();
+        let list = searchApps(state.search, state.filter);
+        if (state.sort === 'az') list = list.slice().sort((a, b) => a.name.localeCompare(b.name));
+        else if (state.sort === 'newest') list = list.slice().sort((a, b) => (b.isNew - a.isNew) || (b.featured - a.featured));
+
         const total = list.length;
         const shown = list.slice(0, state.visibleCount);
         const grid = el('appGrid');
         const loadWrap = el('loadMoreWrap');
+        const isVi = state.lang === 'vi';
 
         if (total === 0) {
-          el('catalogCountText').textContent = '0 matching releases';
+          el('catalogCountText').textContent = isVi ? 'Không tìm thấy ứng dụng phù hợp' : '0 matching releases';
           grid.innerHTML = '';
           loadWrap.innerHTML = `
-            <div class="empty-state" style="width:100%">
-              <p style="margin:0 0 12px;font-weight:700;color:var(--text);">No matching apps found for "${escapeHtml(state.search)}"</p>
-              <button class="btn-secondary" id="resetFilterBtn" type="button">Reset Search &amp; Filters</button>
+            <div style="text-align:center;padding:42px 20px;width:100%;background:var(--surface);border:1px dashed var(--border-strong);border-radius:22px;">
+              <p style="margin:0 0 14px;font-weight:700;">${isVi ? 'Không có kết quả cho' : 'No apps matched'} "${esc(state.search)}"</p>
+              <button class="btn-secondary" id="resetBtn" type="button">${isVi ? 'Đặt lại bộ lọc' : 'Reset Search & Filters'}</button>
             </div>
           `;
-          el('resetFilterBtn').addEventListener('click', () => {
-            state.search = '';
-            state.filter = 'all';
-            state.visibleCount = PAGE_SIZE;
-            el('searchInput').value = '';
-            el('searchClear').classList.remove('visible');
-            buildFilters();
-            renderCatalog();
-          });
+          el('resetBtn').addEventListener('click', () => jumpToFilter('all', ''));
           return;
         }
 
-        el('catalogCountText').textContent = `Showing ${shown.length} of ${total} official N2T Studio releases`;
+        el('catalogCountText').textContent = isVi
+          ? `Đang hiển thị ${shown.length} / ${total} ứng dụng N2T Studio`
+          : `Showing ${shown.length} of ${total} official N2T Studio releases`;
 
         grid.innerHTML = shown.map((app) => {
           const tagCls = TAG_CLASS[app.category] || 'tag-utility';
           const badge = app.isNew
             ? '<span class="card-badge badge-new">NEW</span>'
-            : (app.featured ? '<span class="card-badge badge-flagship">TOP</span>' : '');
+            : (app.featured ? '<span class="card-badge badge-top">TOP</span>' : '');
           return `
-            <article class="app-card" data-app-id="${escapeHtml(app.id)}" tabindex="0">
-              ${badge}
+            <article class="app-card" data-app-id="${esc(app.id)}" tabindex="0">
+              ${state.view === 'grid' ? badge : ''}
               <div class="app-top">
-                <img class="app-icon" src="${escapeHtml(app.icon)}" alt="${escapeHtml(app.name)} icon" loading="lazy" width="64" height="64">
+                <img class="app-icon" src="${esc(app.icon)}" alt="${esc(app.name)} icon" loading="lazy" width="62" height="62">
                 <div class="app-meta">
-                  <h3 class="app-name">${escapeHtml(app.name)}</h3>
+                  <h3 class="app-name">${esc(app.name)}</h3>
                   <div class="tag-row">
-                    <span class="tag ${tagCls}">${escapeHtml(app.tag)}</span>
+                    <span class="tag ${tagCls}">${esc(app.tag)}</span>
                     ${app.offline ? '<span class="tag tag-offline">Offline</span>' : ''}
                   </div>
                 </div>
               </div>
-              <p class="app-desc">${escapeHtml(app.desc)}</p>
+              <p class="app-desc">${esc(app.desc)}</p>
               <div class="app-footer">
-                <span class="pkg" title="${escapeHtml(app.pkg)}">${escapeHtml(app.pkg)}</span>
-                <div class="card-actions-inline">
-                  <a class="policy-link" href="${escapeHtml(app.privacy)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Privacy ↗</a>
+                <span class="pkg" title="${esc(app.pkg)}">${esc(app.pkg)}</span>
+                <div class="card-foot-links">
+                  <a class="policy-link" href="${esc(app.privacy)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Privacy ↗</a>
                 </div>
+              </div>
+              <div class="list-right">
+                ${badge}
+                <a class="copy-mini" href="${esc(app.privacy)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Policy</a>
               </div>
             </article>
           `;
         }).join('');
 
         if (shown.length < total) {
-          const rem = total - shown.length;
-          const nextBatch = Math.min(24, rem);
+          const nextN = Math.min(24, total - shown.length);
           loadWrap.innerHTML = `
-            <button class="btn-primary" id="loadMoreBtn" type="button">Load ${nextBatch} More Apps</button>
-            <button class="btn-secondary" id="showAllBtn" type="button">Show All (${total})</button>
+            <button class="btn-primary" id="loadMoreBtn" type="button">${isVi ? `Xem thêm ${nextN} ứng dụng` : `Load ${nextN} More Apps`}</button>
+            <button class="btn-secondary" id="showAllBtn" type="button">${isVi ? `Hiện tất cả (${total})` : `Show All (${total})`}</button>
           `;
-          el('loadMoreBtn').addEventListener('click', () => {
-            state.visibleCount += 24;
-            renderCatalog();
-          });
-          el('showAllBtn').addEventListener('click', () => {
-            state.visibleCount = total;
-            renderCatalog();
-          });
+          el('loadMoreBtn').addEventListener('click', () => { state.visibleCount += 24; renderCatalog(); });
+          el('showAllBtn').addEventListener('click', () => { state.visibleCount = total; renderCatalog(); });
         } else {
           loadWrap.innerHTML = '';
         }
       }
 
-      // Modal logic
-      const modal = el('appModal');
-      let currentModalPkg = '';
-      function openModal(appId) {
+      // Hero Instant Search Dropdown
+      const heroInput = el('heroSearchInput');
+      const heroDrop = el('heroDropdown');
+
+      function renderHeroDropdown() {
+        const q = heroInput.value.trim();
+        if (!q) { heroDrop.classList.remove('open'); return; }
+        const matches = searchApps(q, 'all').slice(0, 7);
+        if (matches.length === 0) {
+          heroDrop.innerHTML = `<div style="padding:14px;text-align:center;color:var(--muted);font-size:0.86rem;">No apps found for "${esc(q)}"</div>`;
+        } else {
+          heroDrop.innerHTML = matches.map((a) => `
+            <div class="drop-item" data-app-id="${esc(a.id)}">
+              <img src="${esc(a.icon)}" alt="${esc(a.name)}">
+              <div style="min-width:0;flex:1;">
+                <div class="drop-item-title">${esc(a.name)}</div>
+                <div class="drop-item-sub">${esc(a.tag)} • ${esc(a.pkg)}</div>
+              </div>
+              <span style="font-size:0.74rem;color:var(--accent);font-weight:700;">Open →</span>
+            </div>
+          `).join('');
+        }
+        heroDrop.classList.add('open');
+      }
+
+      heroInput.addEventListener('input', renderHeroDropdown);
+      heroInput.addEventListener('focus', renderHeroDropdown);
+      heroInput.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          heroDrop.classList.remove('open');
+          jumpToFilter('all', heroInput.value.trim());
+        }
+      });
+      el('heroSearchGo').addEventListener('click', () => {
+        heroDrop.classList.remove('open');
+        jumpToFilter('all', heroInput.value.trim());
+      });
+      document.addEventListener('click', (e) => {
+        if (!e.target.closest('.hero-search-wrap')) heroDrop.classList.remove('open');
+      });
+
+      // Quick suggestion chips
+      el('quickChips').querySelectorAll('[data-quick]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const val = btn.getAttribute('data-quick');
+          if (['new', 'launcher', 'game', 'audio', 'utility', 'personalization'].includes(val)) {
+            jumpToFilter(val, '');
+          } else {
+            jumpToFilter('all', val);
+          }
+        });
+      });
+
+      el('spotSeeNewBtn').addEventListener('click', () => jumpToFilter('new', ''));
+
+      // Command Palette (Ctrl+K)
+      const cmdModal = el('cmdModal');
+      const cmdInput = el('cmdInput');
+      const cmdList = el('cmdList');
+
+      function renderCmdList() {
+        const q = cmdInput.value.trim();
+        state.cmdResults = (q ? searchApps(q, 'all') : CATALOG.filter((a) => a.featured || a.isNew)).slice(0, 12);
+        state.cmdActiveIdx = 0;
+        if (state.cmdResults.length === 0) {
+          cmdList.innerHTML = `<div style="padding:22px;text-align:center;color:var(--muted);">No matching releases</div>`;
+          return;
+        }
+        cmdList.innerHTML = state.cmdResults.map((a, i) => `
+          <div class="drop-item ${i === 0 ? 'active' : ''}" data-cmd-idx="${i}" data-app-id="${esc(a.id)}">
+            <img src="${esc(a.icon)}" alt="${esc(a.name)}">
+            <div style="min-width:0;flex:1;">
+              <div class="drop-item-title">${esc(a.name)}</div>
+              <div class="drop-item-sub">${esc(a.tag)} • ${esc(a.pkg)}</div>
+            </div>
+            ${a.isNew ? '<span class="tag" style="color:#052e16;background:#34d399">NEW</span>' : ''}
+          </div>
+        `).join('');
+      }
+
+      function openCmd() {
+        cmdModal.classList.add('open');
+        cmdInput.value = '';
+        renderCmdList();
+        setTimeout(() => cmdInput.focus(), 40);
+      }
+      function closeCmd() { cmdModal.classList.remove('open'); }
+
+      el('openCmdBtn').addEventListener('click', openCmd);
+      el('cmdCloseBtn').addEventListener('click', closeCmd);
+      cmdModal.addEventListener('click', (e) => { if (e.target === cmdModal) closeCmd(); });
+      cmdInput.addEventListener('input', renderCmdList);
+      cmdInput.addEventListener('keydown', (e) => {
+        if (!state.cmdResults.length) return;
+        if (e.key === 'ArrowDown') {
+          e.preventDefault();
+          state.cmdActiveIdx = (state.cmdActiveIdx + 1) % state.cmdResults.length;
+        } else if (e.key === 'ArrowUp') {
+          e.preventDefault();
+          state.cmdActiveIdx = (state.cmdActiveIdx - 1 + state.cmdResults.length) % state.cmdResults.length;
+        } else if (e.key === 'Enter') {
+          e.preventDefault();
+          const chosen = state.cmdResults[state.cmdActiveIdx];
+          if (chosen) { closeCmd(); openAppModal(chosen.id); }
+          return;
+        } else {
+          return;
+        }
+        cmdList.querySelectorAll('.drop-item').forEach((node, idx) => {
+          node.classList.toggle('active', idx === state.cmdActiveIdx);
+          if (idx === state.cmdActiveIdx) node.scrollIntoView({ block: 'nearest' });
+        });
+      });
+
+      // App Detail Modal + Similar Apps + Deep Link (#app=<id>)
+      const appModal = el('appModal');
+      let activeApp = null;
+
+      function openAppModal(appId) {
         const app = CATALOG.find((a) => a.id === appId);
         if (!app) return;
-        currentModalPkg = app.pkg;
+        activeApp = app;
+        heroDrop.classList.remove('open');
+        closeCmd();
+
         el('modalIcon').src = app.icon;
         el('modalIcon').alt = app.name;
         el('modalTitle').textContent = app.name;
         const tagCls = TAG_CLASS[app.category] || 'tag-utility';
         el('modalTags').innerHTML = `
-          <span class="tag ${tagCls}">${escapeHtml(app.tag)}</span>
+          <span class="tag ${tagCls}">${esc(app.tag)}</span>
           ${app.isNew ? '<span class="tag" style="color:#34d399;background:rgba(16,185,129,0.16);border:1px solid rgba(52,211,153,0.34)">New Release</span>' : ''}
           ${app.offline ? '<span class="tag tag-offline">Offline Ready</span>' : ''}
         `;
@@ -1965,37 +2497,59 @@
         el('modalPrivacyBtn').href = app.privacy;
         const subj = encodeURIComponent(`[N2T Support] ${app.name} (${app.pkg})`);
         el('modalSupportBtn').href = `mailto:tuannguyen.n2t@gmail.com?subject=${subj}`;
-        modal.classList.add('open');
+
+        // Similar 3 apps in same category
+        const sims = CATALOG.filter((a) => a.category === app.category && a.id !== app.id).slice(0, 3);
+        el('modalSimilarGrid').innerHTML = sims.map((s) => `
+          <div class="sim-item" data-app-id="${esc(s.id)}">
+            <img src="${esc(s.icon)}" alt="${esc(s.name)}">
+            <div style="min-width:0;">
+              <div class="sim-item-name">${esc(s.name.split(':')[0])}</div>
+              <div class="sim-item-tag">${esc(s.tag)}</div>
+            </div>
+          </div>
+        `).join('');
+
+        appModal.classList.add('open');
         document.body.style.overflow = 'hidden';
+        try { history.replaceState(null, '', '#app=' + encodeURIComponent(app.id)); } catch (_) {}
       }
 
-      function closeModal() {
-        modal.classList.remove('open');
+      function closeAppModal() {
+        appModal.classList.remove('open');
         document.body.style.overflow = '';
+        if (location.hash.startsWith('#app=')) {
+          try { history.replaceState(null, '', location.pathname); } catch (_) {}
+        }
       }
 
-      el('modalClose').addEventListener('click', closeModal);
-      modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
-      el('modalCopyPkg').addEventListener('click', () => copyText(currentModalPkg, 'Package ID copied'));
-
-      // Delegate click/enter on cards & marquee chips
-      document.addEventListener('click', (e) => {
-        const card = e.target.closest('[data-app-id]');
-        if (card) openModal(card.getAttribute('data-app-id'));
+      el('modalClose').addEventListener('click', closeAppModal);
+      appModal.addEventListener('click', (e) => { if (e.target === appModal) closeAppModal(); });
+      el('modalCopyPkg').addEventListener('click', () => activeApp && copyText(activeApp.pkg, 'Package ID copied'));
+      el('modalShareBtn').addEventListener('click', () => {
+        if (!activeApp) return;
+        const url = `${location.origin}/#app=${encodeURIComponent(activeApp.id)}`;
+        copyText(url, 'Direct app link copied!');
       });
+
+      // Global click & keyboard handlers
+      document.addEventListener('click', (e) => {
+        const target = e.target.closest('[data-app-id]');
+        if (target) openAppModal(target.getAttribute('data-app-id'));
+      });
+
       document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+        if (e.key === 'Escape') {
+          if (cmdModal.classList.contains('open')) closeCmd();
+          else if (appModal.classList.contains('open')) closeAppModal();
+        }
         if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
           e.preventDefault();
-          el('catalog').scrollIntoView({ behavior: 'smooth' });
-          setTimeout(() => el('searchInput').focus(), 250);
-        }
-        if (e.key === 'Enter' && document.activeElement && document.activeElement.hasAttribute('data-app-id')) {
-          openModal(document.activeElement.getAttribute('data-app-id'));
+          openCmd();
         }
       });
 
-      // Search & Sort events
+      // Catalog Search & Sort
       const searchInput = el('searchInput');
       const searchClear = el('searchClear');
       searchInput.addEventListener('input', () => {
@@ -2011,40 +2565,28 @@
         renderCatalog();
         searchInput.focus();
       });
-      el('sortSelect').addEventListener('change', (e) => {
-        state.sort = e.target.value;
-        renderCatalog();
-      });
+      el('sortSelect').addEventListener('change', (e) => { state.sort = e.target.value; renderCatalog(); });
 
-      el('quickSearchBtn').addEventListener('click', () => {
-        el('catalog').scrollIntoView({ behavior: 'smooth' });
-        setTimeout(() => searchInput.focus(), 280);
-      });
-
-      el('viewNewFilterBtn').addEventListener('click', () => {
-        state.filter = 'new';
-        state.visibleCount = PAGE_SIZE;
-        buildFilters();
-        renderCatalog();
-      });
-
-      // Contact copy buttons
+      // Contact copy
       document.querySelectorAll('[data-copy]').forEach((btn) => {
-        btn.addEventListener('click', () => copyText(btn.getAttribute('data-copy'), 'Email copied to clipboard'));
+        btn.addEventListener('click', () => copyText(btn.getAttribute('data-copy'), 'Copied to clipboard'));
       });
 
       // Back to top
       const topBtn = el('backToTop');
-      window.addEventListener('scroll', () => {
-        topBtn.classList.toggle('visible', window.scrollY > 520);
-      }, { passive: true });
+      window.addEventListener('scroll', () => topBtn.classList.toggle('visible', window.scrollY > 480), { passive: true });
       topBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 
       // Init
       buildMarquee();
-      buildSpotlight();
-      buildFilters();
-      renderCatalog();
+      buildBentoSpotlight();
+      applyLang();
+
+      // Deep-link open if URL has #app=<id>
+      if (location.hash.startsWith('#app=')) {
+        const id = decodeURIComponent(location.hash.slice(5));
+        if (id) openAppModal(id);
+      }
     })();
   </script>
 </body>
