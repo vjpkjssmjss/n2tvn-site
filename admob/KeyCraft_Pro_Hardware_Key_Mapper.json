@@ -1,0 +1,22 @@
+[
+  {
+    "ads_enabled": false,
+    "admob_network": "0",
+    "ad_test_mode": false,
+    "antiblock": false,
+    "admobAppId": "ca-app-pub-2410838578391190~3109339367",
+    "admobAppOpenAdId": "ca-app-pub-2410838578391190/6753070900",
+    "admobBannerAdId": "ca-app-pub-2410838578391190/5439989235",
+    "admobInterAdId": "ca-app-pub-2410838578391190/8481085544",
+    "admobRewardAdId": "ca-app-pub-2410838578391190/7900154126",
+    "interstitialFreq": 3,
+    "versionCode": 1,
+    "NavigationLink": "0",
+    "vip_v2": {
+      "remove_ads_sku": "keycraft_remove_ads",
+      "monthly_sku": "keycraft_vip_monthly",
+      "lifetime_sku": "keycraft_vip_lifetime",
+      "reward_ladder": [3, 5, 7]
+    }
+  }
+]
