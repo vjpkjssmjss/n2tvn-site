@@ -1,0 +1,17 @@
+[
+  {
+    "app_name": "UnitSpark: Pro Unit & Calc",
+    "package_name": "com.n2tstudio.unitspark.convhw",
+    "versionCode": 1,
+    "NavigationLink": "0",
+    "yandex_network": "0",
+    "yandexAppOpenAdId": "0",
+    "yandexBannerAdId": "0",
+    "yandexInterAdId": "0",
+    "yandexNativeAdId": "0",
+    "yandexRewardAdId": "0",
+    "interstitialFreq": 5,
+    "vip_lock_enabled": false,
+    "feedback_url": ""
+  }
+]
