@@ -1,0 +1,29 @@
+[
+  {
+    "ads_enabled": false,
+    "admob_network": "0",
+    "ad_test_mode": false,
+    "antiblock": false,
+    "admobAppId": "ca-app-pub-2410838578391190~4814971575",
+    "admobAppOpenAdId": "ca-app-pub-2410838578391190/2188808239",
+    "admobBannerAdId": "ca-app-pub-2410838578391190/9875726563",
+    "admobInterAdId": "ca-app-pub-2410838578391190/6040423333",
+    "admobInterstitialAdId": "ca-app-pub-2410838578391190/6040423333",
+    "admobRewardAdId": "ca-app-pub-2410838578391190/4727341660",
+    "admobRewardedAdId": "ca-app-pub-2410838578391190/4727341660",
+    "interstitialFreq": 3,
+    "versionCode": 1,
+    "NavigationLink": "0",
+    "vip_v2": {
+      "remove_ads_sku": "callglass_remove_ads",
+      "monthly_sku": "callglass_vip_monthly",
+      "lifetime_sku": "callglass_vip_lifetime",
+      "reward_ladder": [3, 5, 7]
+    },
+    "cross_promo": [
+      "com.n2tstudio.blueswitch.bluetooth",
+      "com.n2tstudio.dayglass.widgets",
+      "com.n2tstudio.tilecraft.tiles"
+    ]
+  }
+]
