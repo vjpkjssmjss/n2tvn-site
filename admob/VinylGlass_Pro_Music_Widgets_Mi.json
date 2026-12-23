@@ -1,0 +1,31 @@
+[
+  {
+    "ads_enabled": false,
+    "admob_network": "0",
+    "ad_test_mode": false,
+    "antiblock": false,
+    "admobAppId": "",
+    "admobAppOpenAdId": "",
+    "admobBannerAdId": "",
+    "admobInterAdId": "",
+    "admobRewardAdId": "",
+    "interstitialFreq": 3,
+    "versionCode": 1,
+    "NavigationLink": "0",
+    "vip_v2": {
+      "remove_ads_sku": "vinylglass_remove_ads",
+      "monthly_sku": "vinylglass_vip_monthly",
+      "lifetime_sku": "vinylglass_vip_lifetime",
+      "reward_ladder": [
+        3,
+        5,
+        7
+      ]
+    },
+    "cross_promo": [
+      "com.n2tstudio.maxvol.equalizer",
+      "com.n2tstudio.folderglass.widgets",
+      "com.n2tstudio.neonedge.sidebar"
+    ]
+  }
+]
