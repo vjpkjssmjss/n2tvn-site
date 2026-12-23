@@ -1,0 +1,27 @@
+[
+  {
+    "ads_enabled": false,
+    "admob_network": "0",
+    "ad_test_mode": false,
+    "antiblock": false,
+    "admobAppId": "ca-app-pub-2410838578391190~8263725019",
+    "admobAppOpenAdId": "ca-app-pub-2410838578391190/4134430828",
+    "admobBannerAdId": "ca-app-pub-2410838578391190/4125169457",
+    "admobInterAdId": "ca-app-pub-2410838578391190/8484739379",
+    "admobRewardAdId": "ca-app-pub-2410838578391190/5637561673",
+    "interstitialFreq": 3,
+    "versionCode": 1,
+    "NavigationLink": "0",
+    "vip_v2": {
+      "remove_ads_sku": "tempoglass_remove_ads",
+      "monthly_sku": "tempoglass_vip_monthly",
+      "lifetime_sku": "tempoglass_vip_lifetime",
+      "prices_usd": {
+        "remove_ads": 2.99,
+        "monthly": 2.99,
+        "lifetime": 6.99
+      },
+      "reward_ladder": [3, 5, 7]
+    }
+  }
+]
