@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Thống Kê Truy Cập — n2tvn.com | N2T Studio Analytics</title>
+  <link rel="icon" href="/favicon.ico" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <style>
+    :root {
+      --bg: #070B14;
+      --surface: rgba(15, 23, 42, 0.78);
+      --surface-solid: #0F172A;
+      --border: rgba(148, 163, 184, 0.16);
+      --border-hi: rgba(56, 189, 248, 0.42);
+      --text: #F1F5F9;
+      --muted: #94A3B8;
+      --blue: #38BDF8;
+      --cobalt: #3B82F6;
+      --green: #22C55E;
+      --violet: #A855F7;
+      --amber: #F59E0B;
+      --rose: #F43F5E;
+      --pink: #EC4899;
+      --cyan: #06B6D4;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background:
+        radial-gradient(900px 420px at 12% -6%, rgba(59, 130, 246, 0.22), transparent 60%),
+        radial-gradient(760px 420px at 88% 0%, rgba(168, 85, 247, 0.16), transparent 60%),
+        var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.5;
+      padding: 20px 16px 56px;
+    }
+    .wrap { max-width: 1240px; margin: 0 auto; }
+
+    /* Top Header */
+    .topbar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 14px; padding: 18px 22px; margin-bottom: 20px;
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 20px; backdrop-filter: blur(16px);
+    }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .brand img { width: 44px; height: 44px; border-radius: 12px; border: 1px solid var(--border-hi); }
+    .brand h1 { font-size: 20px; font-weight: 800; letter-spacing: -0.02em; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .live-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 12px; font-weight: 700; color: #86EFAC;
+      background: rgba(34, 197, 94, 0.14); border: 1px solid rgba(34, 197, 94, 0.35);
+      padding: 3px 10px; border-radius: 999px;
+    }
+    .live-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); box-shadow: 0 0 10px var(--green); animation: pulse 1.8s infinite; }
+    @keyframes pulse { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: .45; transform: scale(0.85); } }
+    .brand-sub { font-size: 13px; color: var(--muted); margin-top: 2px; }
+
+    .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 9px 14px; border-radius: 12px; font-size: 13px; font-weight: 600;
+      border: 1px solid var(--border); background: rgba(30, 41, 59, 0.85);
+      color: var(--text); text-decoration: none; cursor: pointer; transition: .18s ease;
+    }
+    .btn:hover { border-color: var(--border-hi); background: rgba(30, 58, 138, 0.45); transform: translateY(-1px); }
+    .btn-primary { background: linear-gradient(135deg, #2563EB, #38BDF8); border-color: transparent; color: #fff; }
+    .btn-primary:hover { filter: brightness(1.08); }
+    .btn-toggle.active { background: rgba(245, 158, 11, 0.16); border-color: rgba(245, 158, 11, 0.5); color: #FDE68A; }
+
+    /* KPI Grid */
+    .kpi-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-bottom: 20px; }
+    .kpi {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 18px;
+      padding: 18px 20px; position: relative; overflow: hidden; backdrop-filter: blur(12px);
+    }
+    .kpi::before {
+      content: ""; position: absolute; inset: 0 0 auto 0; height: 3px;
+      background: var(--accent, var(--blue));
+    }
+    .kpi-label { font-size: 12.5px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
+    .kpi-val { font-size: 34px; font-weight: 800; margin: 8px 0 4px; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+    .kpi-sub { font-size: 12.5px; color: var(--muted); }
+    .kpi-sub strong { color: var(--text); }
+
+    /* Main Grid */
+    .grid-2 { display: grid; grid-template-columns: 1.55fr 1fr; gap: 16px; margin-bottom: 18px; }
+    .grid-equal { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 18px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 20px;
+      padding: 20px 22px; backdrop-filter: blur(12px);
+    }
+    .card-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 16px; flex-wrap: wrap; }
+    .card-title { font-size: 16px; font-weight: 700; display: flex; align-items: center; gap: 8px; }
+    .card-note { font-size: 12px; color: var(--muted); }
+
+    /* 14-day Bar Chart */
+    .chart-wrap {
+      display: grid; grid-template-columns: repeat(14, minmax(0, 1fr));
+      gap: 8px; align-items: end; height: 220px; padding: 18px 6px 6px;
+      background: rgba(2, 6, 23, 0.45); border: 1px solid rgba(148, 163, 184, 0.1); border-radius: 14px;
+    }
+    .bar-col { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; gap: 6px; }
+    .bar-num { font-size: 11px; font-weight: 700; color: #BAE6FD; font-variant-numeric: tabular-nums; min-height: 15px; }
+    .bar-track { width: 100%; max-width: 30px; flex: 1; display: flex; align-items: flex-end; background: rgba(148, 163, 184, 0.08); border-radius: 8px; overflow: hidden; }
+    .bar-fill {
+      width: 100%; border-radius: 8px 8px 4px 4px;
+      background: linear-gradient(180deg, #38BDF8 0%, #2563EB 100%);
+      transition: height .45s cubic-bezier(.22,1,.36,1);
+    }
+    .bar-col.today .bar-fill { background: linear-gradient(180deg, #4ADE80 0%, #16A34A 100%); box-shadow: 0 0 14px rgba(34, 197, 94, 0.45); }
+    .bar-col.today .bar-lbl { color: #86EFAC; font-weight: 700; }
+    .bar-lbl { font-size: 10.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+    /* Breakdown Bars */
+    .list-bars { display: flex; flex-direction: column; gap: 12px; }
+    .row-bar { display: flex; flex-direction: column; gap: 6px; }
+    .row-bar-top { display: flex; align-items: center; justify-content: space-between; font-size: 13.5px; }
+    .row-bar-name { display: flex; align-items: center; gap: 8px; font-weight: 600; }
+    .dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+    .row-bar-val { font-weight: 700; font-variant-numeric: tabular-nums; color: #E2E8F0; }
+    .row-bar-val span { font-weight: 500; color: var(--muted); font-size: 12px; margin-left: 6px; }
+    .prog { width: 100%; height: 9px; background: rgba(148, 163, 184, 0.12); border-radius: 999px; overflow: hidden; }
+    .prog > div { height: 100%; border-radius: 999px; transition: width .45s ease; }
+
+    /* Top Apps Table */
+    .apps-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .app-row {
+      display: flex; align-items: center; gap: 12px; padding: 12px 14px;
+      background: rgba(2, 6, 23, 0.48); border: 1px solid rgba(148, 163, 184, 0.12);
+      border-radius: 14px; transition: .16s ease;
+    }
+    .app-row:hover { border-color: var(--border-hi); }
+    .app-rank { font-size: 12px; font-weight: 800; color: var(--muted); width: 20px; text-align: center; }
+    .app-row img { width: 42px; height: 42px; border-radius: 11px; flex-shrink: 0; object-fit: cover; background: #1E293B; }
+    .app-info { flex: 1; min-width: 0; }
+    .app-name { font-size: 13.5px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .app-slug { font-size: 11.5px; color: var(--muted); }
+    .app-hits { text-align: right; flex-shrink: 0; }
+    .app-hits b { display: block; font-size: 17px; color: #7DD3FC; font-variant-numeric: tabular-nums; }
+    .app-hits small { font-size: 11px; color: var(--muted); }
+
+    /* UTM Builder */
+    .utm-box {
+      display: grid; grid-template-columns: 1.2fr 1fr 1.6fr auto; gap: 10px; align-items: center;
+      background: rgba(2, 6, 23, 0.52); padding: 14px; border-radius: 14px; border: 1px solid rgba(148, 163, 184, 0.14);
+    }
+    select, input[type="text"] {
+      width: 100%; padding: 10px 12px; border-radius: 10px; font-size: 13px;
+      background: #0F172A; color: var(--text); border: 1px solid var(--border); outline: none;
+    }
+    select:focus, input[type="text"]:focus { border-color: var(--blue); }
+
+    .footer-note {
+      margin-top: 22px; text-align: center; font-size: 12.5px; color: var(--muted);
+    }
+    .toast {
+      position: fixed; right: 20px; bottom: 20px; z-index: 999;
+      background: #0F172A; border: 1px solid var(--green); color: #DCFCE7;
+      padding: 11px 16px; border-radius: 12px; font-size: 13px; font-weight: 600;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45); opacity: 0; transform: translateY(10px);
+      pointer-events: none; transition: .22s ease;
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    @media (max-width: 1040px) {
+      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .grid-2, .grid-equal { grid-template-columns: 1fr; }
+      .apps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .utm-box { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px) {
+      .kpi-grid, .apps-grid { grid-template-columns: 1fr; }
+      .chart-wrap { gap: 4px; }
+      .bar-lbl { font-size: 9px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="brand">
+        <img src="/apple-touch-icon.png" alt="N2T Studio" />
+        <div>
+          <h1>
+            Thống Kê Truy Cập n2tvn.com
+            <span class="live-pill"><span class="live-dot"></span> REAL-TIME</span>
+          </h1>
+          <div class="brand-sub" id="lastSyncText">Đang tải dữ liệu trực tiếp từ máy chủ đếm toàn cầu...</div>
+        </div>
+      </div>
+      <div class="actions">
+        <button class="btn btn-toggle" id="ignoreSelfBtn" title="Bật để các lượt mở n2tvn.com từ trình duyệt này không bị cộng vào số liệu khách">🛡️ Bỏ qua máy của tôi: TẮT</button>
+        <button class="btn btn-primary" id="refreshBtn">🔄 Làm mới ngay</button>
+        <a class="btn" href="/apps/" target="_blank">📱 Mở /apps/</a>
+        <a class="btn" href="/" target="_blank">🌐 Trang chủ</a>
+      </div>
+    </header>
+
+    <!-- KPI Cards -->
+    <section class="kpi-grid">
+      <div class="kpi" style="--accent: #38BDF8;">
+        <div class="kpi-label">Tổng lượt truy cập</div>
+        <div class="kpi-val" id="kpiTotal">—</div>
+        <div class="kpi-sub">Toàn trang <strong>n2tvn.com</strong> + <strong>/apps/</strong></div>
+      </div>
+      <div class="kpi" style="--accent: #22C55E;">
+        <div class="kpi-label">Lượt truy cập hôm nay</div>
+        <div class="kpi-val" id="kpiToday">—</div>
+        <div class="kpi-sub">Ngày VN: <strong id="kpiTodayDate">—</strong> • 7 ngày: <strong id="kpi7d">—</strong></div>
+      </div>
+      <div class="kpi" style="--accent: #A855F7;">
+        <div class="kpi-label">Lượt bấm tải về Store</div>
+        <div class="kpi-val" id="kpiClicks">—</div>
+        <div class="kpi-sub">Galaxy Store: <strong id="kpiGalaxy">—</strong> • GetApps: <strong id="kpiGetapps">—</strong></div>
+      </div>
+      <div class="kpi" style="--accent: #F59E0B;">
+        <div class="kpi-label">Chuyển đổi & Khách Samsung</div>
+        <div class="kpi-val" id="kpiCtr">—</div>
+        <div class="kpi-sub">Tỷ lệ khách dùng <strong>Samsung Galaxy: <span id="kpiSamsungPct">—</span></strong></div>
+      </div>
+    </section>
+
+    <!-- 14-Day Chart + Traffic Sources -->
+    <section class="grid-2">
+      <div class="card">
+        <div class="card-head">
+          <div class="card-title">📊 Biểu đồ lượt truy cập 14 ngày gần nhất (Giờ VN)</div>
+          <div class="card-note" id="sum14d">Tổng 14 ngày: —</div>
+        </div>
+        <div class="chart-wrap" id="chart14d"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div class="card-title">🚀 Phễu nguồn Traffic (3 kênh Media & Tìm kiếm)</div>
+          <div class="card-note">Tự nhận diện Referrer & ?src=</div>
+        </div>
+        <div class="list-bars" id="sourcesBars"></div>
+      </div>
+    </section>
+
+    <!-- Devices + Landing Pages -->
+    <section class="grid-equal">
+      <div class="card">
+        <div class="card-head">
+          <div class="card-title">📱 Phân bổ thiết bị truy cập</div>
+          <div class="card-note">Ưu tiên tệp Samsung Galaxy / Android</div>
+        </div>
+        <div class="list-bars" id="devicesBars"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div class="card-title">🎯 Trang đích & Kho ứng dụng được bấm</div>
+          <div class="card-note">So sánh Trang chủ vs Bio Hub /apps/</div>
+        </div>
+        <div class="list-bars" id="pagesBars"></div>
+      </div>
+    </section>
+
+    <!-- Top 12 Flagship Apps -->
+    <section class="card" style="margin-bottom: 18px;">
+      <div class="card-head">
+        <div class="card-title">🏆 Top 12 Ứng Dụng Flagship Được Mở / Bấm Tải Nhiều Nhất</div>
+        <div class="card-note">Ghi nhận tự động khi khách mở link ?app=&lt;slug&gt; hoặc bấm tải trên web</div>
+      </div>
+      <div class="apps-grid" id="topAppsGrid"></div>
+    </section>
+
+    <!-- Quick UTM Link Generator for YouTube / Facebook / TikTok -->
+    <section class="card">
+      <div class="card-head">
+        <div class="card-title">🔗 Tạo nhanh Link đo nguồn cho YouTube / Facebook / TikTok</div>
+        <div class="card-note">Dán vào mô tả hoặc bình luận ghim để thống kê biết chính xác kênh nào kéo khách mạnh nhất</div>
+      </div>
+      <div class="utm-box">
+        <select id="utmAppSelect"></select>
+        <select id="utmSrcSelect">
+          <option value="youtube">YouTube Shorts (@n2tstudioapps)</option>
+          <option value="facebook">Facebook Reels (N2T Studio Apps)</option>
+          <option value="tiktok">TikTok (@n2tstudioapps)</option>
+          <option value="instagram">Instagram (@n2tstudio)</option>
+        </select>
+        <input type="text" id="utmOutput" readonly />
+        <button class="btn btn-primary" id="utmCopyBtn">📋 Sao chép link</button>
+      </div>
+    </section>
+
+    <div class="footer-note">
+      N2T Studio Real-Time Analytics (<code>n2tvn_com_v1</code>) • Tự động cập nhật mỗi 30 giây • Chống đếm bot &amp; chống spam F5 trong phiên • Không index công khai trên Google.
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="/apps/apps-data.js"></script>
+  <script src="/assets/n2t-analytics.js"></script>
+  <script>
+    (function () {
+      const NS = (window.N2TAnalytics && window.N2TAnalytics.namespace) || "n2tvn_com_v1";
+      const API = (window.N2TAnalytics && window.N2TAnalytics.apiBase) || "https://abacus.jasoncameron.dev";
+
+      const FLAGSHIPS = [
+        { slug: "volstyle", name: "VolStyle: Custom Volume Panel", icon: "/apps/icons/volstyle.webp" },
+        { slug: "coverglow", name: "CoverGlow Flip: Z Flip Cover", icon: "/apps/icons/coverglow.webp" },
+        { slug: "auraaod", name: "AuraAOD: Always-On AMOLED", icon: "/apps/icons/auraaod.webp" },
+        { slug: "neonedge", name: "NeonEdge: Edge Panel & Sidebar", icon: "/apps/icons/neonedge.webp" },
+        { slug: "fontaura", name: "FontAura: Stylish Fonts & Bio", icon: "/apps/icons/fontaura.webp" },
+        { slug: "fingerglow", name: "FingerGlow: Fingerprint Live", icon: "/apps/icons/fingerglow.webp" },
+        { slug: "maxvol", name: "MaxVol Pro: Volume Booster", icon: "/apps/icons/maxvol.webp" },
+        { slug: "chargeglow", name: "ChargeGlow: Battery Animation", icon: "/apps/icons/chargeglow.webp" },
+        { slug: "notchglow", name: "NotchGlow: Dynamic Island Pill", icon: "/apps/icons/notchglow.webp" },
+        { slug: "thumbarc", name: "ThumbArc: One-Hand Launcher", icon: "/apps/icons/thumbarc.webp" },
+        { slug: "gameturbo", name: "Game Turbo: Crosshair & FPS", icon: "/apps/icons/gameturbo.webp" },
+        { slug: "waveclean", name: "WaveClean: Speaker Cleaner", icon: "/apps/icons/waveclean.webp" },
+      ];
+
+      // Enrich flagship names/icons from live apps-data.js if available
+      const allApps = (window.N2T_STORE_DATA && Array.isArray(window.N2T_STORE_DATA.apps)) ? window.N2T_STORE_DATA.apps : [];
+      for (const f of FLAGSHIPS) {
+        const hit = allApps.find(a => (a.slug || "").toLowerCase() === f.slug || (a.id || "").toLowerCase().includes(f.slug));
+        if (hit) {
+          f.name = hit.name;
+          if (hit.icon) f.icon = hit.icon;
+        }
+      }
+
+      function showToast(msg) {
+        const el = document.getElementById("toast");
+        el.textContent = msg;
+        el.classList.add("show");
+        setTimeout(() => el.classList.remove("show"), 2400);
+      }
+
+      function vnDateList(days) {
+        const out = [];
+        const now = new Date();
+        const utcMs = now.getTime() + now.getTimezoneOffset() * 60000;
+        const vnNow = new Date(utcMs + 7 * 3600000);
+        for (let i = days - 1; i >= 0; i--) {
+          const d = new Date(vnNow.getTime() - i * 86400000);
+          const y = d.getFullYear();
+          const m = String(d.getMonth() + 1).padStart(2, "0");
+          const dd = String(d.getDate()).padStart(2, "0");
+          out.push({ key: `day_${y}${m}${dd}`, label: `${dd}/${m}`, full: `${dd}/${m}/${y}`, isToday: i === 0 });
+        }
+        return out;
+      }
+
+      async function getVal(key) {
+        try {
+          const r = await fetch(`${API}/get/${NS}/${key}`, { cache: "no-store" });
+          if (!r.ok) return 0;
+          const j = await r.json();
+          return Number(j.value || 0);
+        } catch (_) {
+          return 0;
+        }
+      }
+
+      async function fetchMany(keys) {
+        const pairs = await Promise.all(keys.map(async k => [k, await getVal(k)]));
+        return Object.fromEntries(pairs);
+      }
+
+      function fmt(n) { return Number(n || 0).toLocaleString("vi-VN"); }
+      function pct(a, b) { return b > 0 ? ((a / b) * 100).toFixed(1) + "%" : "0.0%"; }
+
+      function renderBars(containerId, items, totalOverride) {
+        const box = document.getElementById(containerId);
+        const total = totalOverride !== undefined ? totalOverride : items.reduce((s, x) => s + x.val, 0);
+        box.innerHTML = items.map(it => {
+          const w = total > 0 ? Math.max(it.val > 0 ? 3 : 0, (it.val / total) * 100) : 0;
+          return `
+            <div class="row-bar">
+              <div class="row-bar-top">
+                <div class="row-bar-name"><span class="dot" style="background:${it.color}"></span>${it.label}</div>
+                <div class="row-bar-val">${fmt(it.val)} <span>(${pct(it.val, total)})</span></div>
+              </div>
+              <div class="prog"><div style="width:${w}%; background:${it.color};"></div></div>
+            </div>
+          `;
+        }).join("");
+      }
+
+      async function loadAll() {
+        const refreshBtn = document.getElementById("refreshBtn");
+        refreshBtn.disabled = true;
+        refreshBtn.textContent = "⏳ Đang tải...";
+
+        const days14 = vnDateList(14);
+        const keys = [
+          "total_views", "page_home", "page_apps",
+          "src_youtube", "src_facebook", "src_tiktok", "src_instagram", "src_google", "src_direct",
+          "dev_samsung", "dev_android", "dev_ios", "dev_desktop",
+          "click_galaxy_store", "click_getapps", "click_store_total",
+          ...days14.map(d => d.key),
+          ...FLAGSHIPS.map(f => "app_" + f.slug),
+        ];
+
+        const data = await fetchMany(keys);
+
+        // KPIs
+        const total = data.total_views || 0;
+        const todayObj = days14[days14.length - 1];
+        const todayVal = data[todayObj.key] || 0;
+        const sum7 = days14.slice(-7).reduce((s, d) => s + (data[d.key] || 0), 0);
+        const sum14 = days14.reduce((s, d) => s + (data[d.key] || 0), 0);
+        const clicks = Math.max(data.click_store_total || 0, (data.click_galaxy_store || 0) + (data.click_getapps || 0));
+        const devSum = (data.dev_samsung || 0) + (data.dev_android || 0) + (data.dev_ios || 0) + (data.dev_desktop || 0);
+
+        document.getElementById("kpiTotal").textContent = fmt(total);
+        document.getElementById("kpiToday").textContent = fmt(todayVal);
+        document.getElementById("kpiTodayDate").textContent = todayObj.full;
+        document.getElementById("kpi7d").textContent = fmt(sum7);
+        document.getElementById("kpiClicks").textContent = fmt(clicks);
+        document.getElementById("kpiGalaxy").textContent = fmt(data.click_galaxy_store || 0);
+        document.getElementById("kpiGetapps").textContent = fmt(data.click_getapps || 0);
+        document.getElementById("kpiCtr").textContent = pct(clicks, total);
+        document.getElementById("kpiSamsungPct").textContent = pct(data.dev_samsung || 0, devSum);
+        document.getElementById("sum14d").textContent = `Tổng 14 ngày: ${fmt(sum14)} lượt`;
+
+        // 14-day chart
+        const maxDay = Math.max(1, ...days14.map(d => data[d.key] || 0));
+        document.getElementById("chart14d").innerHTML = days14.map(d => {
+          const v = data[d.key] || 0;
+          const h = v > 0 ? Math.max(8, Math.round((v / maxDay) * 100)) : 2;
+          return `
+            <div class="bar-col ${d.isToday ? "today" : ""}" title="${d.full}: ${fmt(v)} lượt truy cập">
+              <div class="bar-num">${v > 0 ? fmt(v) : ""}</div>
+              <div class="bar-track"><div class="bar-fill" style="height:${h}%"></div></div>
+              <div class="bar-lbl">${d.label}</div>
+            </div>
+          `;
+        }).join("");
+
+        // Sources
+        renderBars("sourcesBars", [
+          { label: "YouTube Shorts (@n2tstudioapps)", val: data.src_youtube || 0, color: "#EF4444" },
+          { label: "Facebook Reels (N2T Studio Apps)", val: data.src_facebook || 0, color: "#3B82F6" },
+          { label: "TikTok (@n2tstudioapps)", val: data.src_tiktok || 0, color: "#06B6D4" },
+          { label: "Instagram (@n2tstudio)", val: data.src_instagram || 0, color: "#EC4899" },
+          { label: "Tìm kiếm Google / Search", val: data.src_google || 0, color: "#22C55E" },
+          { label: "Truy cập trực tiếp / Khác", val: data.src_direct || 0, color: "#94A3B8" },
+        ]);
+
+        // Devices
+        renderBars("devicesBars", [
+          { label: "Samsung Galaxy (Mục tiêu chính)", val: data.dev_samsung || 0, color: "#38BDF8" },
+          { label: "Android hãng khác (Xiaomi/OPPO/vivo...)", val: data.dev_android || 0, color: "#22C55E" },
+          { label: "iPhone / iPad (iOS)", val: data.dev_ios || 0, color: "#A855F7" },
+          { label: "Máy tính (PC / Mac)", val: data.dev_desktop || 0, color: "#F59E0B" },
+        ]);
+
+        // Pages & Store clicks
+        renderBars("pagesBars", [
+          { label: "Bio Hub /apps/ (Phễu video 3 kênh)", val: data.page_apps || 0, color: "#38BDF8" },
+          { label: "Trang chủ n2tvn.com/ (169+ Apps)", val: data.page_home || 0, color: "#818CF8" },
+          { label: "Bấm tải Samsung Galaxy Store", val: data.click_galaxy_store || 0, color: "#22C55E" },
+          { label: "Bấm tải Xiaomi GetApps", val: data.click_getapps || 0, color: "#F59E0B" },
+        ], Math.max(1, (data.page_apps || 0) + (data.page_home || 0)));
+
+        // Top 12 Flagships sorted desc
+        const ranked = FLAGSHIPS.map(f => ({ ...f, hits: data["app_" + f.slug] || 0 }))
+          .sort((a, b) => b.hits - a.hits);
+
+        document.getElementById("topAppsGrid").innerHTML = ranked.map((a, i) => `
+          <div class="app-row">
+            <div class="app-rank">#${i + 1}</div>
+            <img src="${a.icon}" alt="${a.name}" onerror="this.src='/apple-touch-icon.png'" />
+            <div class="app-info">
+              <div class="app-name" title="${a.name}">${a.name}</div>
+              <div class="app-slug">?app=${a.slug}</div>
+            </div>
+            <div class="app-hits">
+              <b>${fmt(a.hits)}</b>
+              <small>lượt mở</small>
+            </div>
+          </div>
+        `).join("");
+
+        const nowStr = new Date().toLocaleTimeString("vi-VN", { hour12: false });
+        document.getElementById("lastSyncText").textContent = `Cập nhật lúc ${nowStr} • Dữ liệu sống 100% từ n2tvn.com (${allApps.length || 169} apps)`;
+        refreshBtn.disabled = false;
+        refreshBtn.textContent = "🔄 Làm mới ngay";
+      }
+
+      // Owner ignore-self toggle
+      function syncIgnoreBtn() {
+        const btn = document.getElementById("ignoreSelfBtn");
+        const on = window.N2TAnalytics && window.N2TAnalytics.isIgnoredSelf();
+        btn.classList.toggle("active", !!on);
+        btn.textContent = on ? "🛡️ Bỏ qua máy của tôi: ĐANG BẬT" : "🛡️ Bỏ qua máy của tôi: TẮT";
+      }
+      document.getElementById("ignoreSelfBtn").addEventListener("click", () => {
+        const cur = window.N2TAnalytics && window.N2TAnalytics.isIgnoredSelf();
+        if (window.N2TAnalytics) window.N2TAnalytics.setIgnoreSelf(!cur);
+        syncIgnoreBtn();
+        showToast(!cur ? "Đã BẬT: trình duyệt này sẽ không tự cộng lượt truy cập nữa!" : "Đã TẮT: trình duyệt này được tính như khách bình thường.");
+      });
+
+      // UTM Builder
+      const appSel = document.getElementById("utmAppSelect");
+      const srcSel = document.getElementById("utmSrcSelect");
+      const outInp = document.getElementById("utmOutput");
+      const utmOptions = [
+        { slug: "", label: "🌐 Toàn bộ trang Bio Hub (/apps/)" },
+        ...FLAGSHIPS.map(f => ({ slug: f.slug, label: `⭐ ${f.name}` })),
+        ...allApps.filter(a => !FLAGSHIPS.some(f => f.slug === a.slug)).slice(0, 80).map(a => ({ slug: a.slug || a.id, label: a.name }))
+      ];
+      appSel.innerHTML = utmOptions.map(o => `<option value="${o.slug}">${o.label}</option>`).join("");
+      function updateUtm() {
+        const slug = appSel.value;
+        const src = srcSel.value;
+        outInp.value = slug
+          ? `https://n2tvn.com/apps/?app=${encodeURIComponent(slug)}&src=${encodeURIComponent(src)}`
+          : `https://n2tvn.com/apps/?src=${encodeURIComponent(src)}`;
+      }
+      appSel.addEventListener("change", updateUtm);
+      srcSel.addEventListener("change", updateUtm);
+      document.getElementById("utmCopyBtn").addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(outInp.value);
+          showToast("Đã sao chép: " + outInp.value);
+        } catch (_) {
+          outInp.select();
+          document.execCommand("copy");
+          showToast("Đã sao chép link!");
+        }
+      });
+
+      document.getElementById("refreshBtn").addEventListener("click", loadAll);
+
+      syncIgnoreBtn();
+      updateUtm();
+      loadAll();
+      setInterval(loadAll, 30000);
+    })();
+  </script>
+</body>
+</html>
