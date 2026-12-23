@@ -1,0 +1,22 @@
+[
+  {
+    "ads_enabled": false,
+    "admob_network": "0",
+    "ad_test_mode": false,
+    "antiblock": false,
+    "admobAppId": "ca-app-pub-2410838578391190~6265985747",
+    "admobAppOpenAdId": "ca-app-pub-2410838578391190/4952904071",
+    "admobBannerAdId": "ca-app-pub-2410838578391190/8350746113",
+    "admobInterAdId": "ca-app-pub-2410838578391190/5305780374",
+    "admobRewardAdId": "ca-app-pub-2410838578391190/5724582770",
+    "interstitialFreq": 3,
+    "versionCode": 1,
+    "NavigationLink": "0",
+    "vip_v2": {
+      "remove_ads_sku": "flashbeat_remove_ads",
+      "monthly_sku": "flashbeat_vip_monthly",
+      "lifetime_sku": "flashbeat_vip_lifetime",
+      "reward_ladder": [3, 5, 7]
+    }
+  }
+]
