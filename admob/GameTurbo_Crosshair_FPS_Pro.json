@@ -8,6 +8,11 @@
     "admobRewardAdId": "ca-app-pub-2410838578391190/5686459291",
     "interstitialFreq": 3,
     "versionCode": 3,
-    "NavigationLink": "0"
+    "NavigationLink": "0",
+    "yandex_backfill_enabled": "0",
+    "yandexBannerAdId": "",
+    "yandexInterAdId": "",
+    "yandexRewardAdId": "",
+    "yandexAppOpenAdId": ""
   }
 ]
