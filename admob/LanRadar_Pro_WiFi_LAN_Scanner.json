@@ -1,0 +1,22 @@
+[
+  {
+    "ads_enabled": false,
+    "admob_network": "0",
+    "ad_test_mode": false,
+    "antiblock": false,
+    "admobAppId": "ca-app-pub-2410838578391190~9241301740",
+    "admobAppOpenAdId": "ca-app-pub-2410838578391190/6615138403",
+    "admobBannerAdId": "ca-app-pub-2410838578391190/3988975061",
+    "admobInterAdId": "ca-app-pub-2410838578391190/2675893393",
+    "admobRewardAdId": "ca-app-pub-2410838578391190/8945788274",
+    "interstitialFreq": 3,
+    "versionCode": 1,
+    "NavigationLink": "0",
+    "vip_v2": {
+      "remove_ads_sku": "lanradar_remove_ads",
+      "monthly_sku": "lanradar_vip_monthly",
+      "lifetime_sku": "lanradar_vip_lifetime",
+      "reward_ladder": [3, 5, 7]
+    }
+  }
+]
