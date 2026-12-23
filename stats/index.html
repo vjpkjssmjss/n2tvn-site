@@ -351,9 +351,13 @@
         return out;
       }
 
-      async function getVal(key) {
+      async function getVal(key, attempt = 0) {
         try {
           const r = await fetch(`${API}/get/${NS}/${key}`, { cache: "no-store" });
+          if (r.status === 429 && attempt < 2) {
+            await new Promise(res => setTimeout(res, 450 * (attempt + 1)));
+            return getVal(key, attempt + 1);
+          }
           if (!r.ok) return 0;
           const j = await r.json();
           return Number(j.value || 0);
@@ -363,8 +367,17 @@
       }
 
       async function fetchMany(keys) {
-        const pairs = await Promise.all(keys.map(async k => [k, await getVal(k)]));
-        return Object.fromEntries(pairs);
+        const out = {};
+        const batchSize = 5;
+        for (let i = 0; i < keys.length; i += batchSize) {
+          const slice = keys.slice(i, i + batchSize);
+          const pairs = await Promise.all(slice.map(async k => [k, await getVal(k)]));
+          for (const [k, v] of pairs) out[k] = v;
+          if (i + batchSize < keys.length) {
+            await new Promise(res => setTimeout(res, 160));
+          }
+        }
+        return out;
       }
 
       function fmt(n) { return Number(n || 0).toLocaleString("vi-VN"); }
@@ -538,7 +551,7 @@
       syncIgnoreBtn();
       updateUtm();
       loadAll();
-      setInterval(loadAll, 30000);
+      setInterval(loadAll, 60000);
     })();
   </script>
 </body>
