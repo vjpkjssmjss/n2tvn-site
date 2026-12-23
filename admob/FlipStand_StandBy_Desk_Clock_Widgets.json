@@ -4,9 +4,14 @@
   "admob_network": "admob",
   "interstitialFreq": 3,
   "admobAppId": "ca-app-pub-2410838578391190~9467948328",
-  "admobAppOpenAdId": "ca-app-pub-2410838578391190/8154866658",
+  "admobAppOpenAdId": "",
   "admobBannerAdId": "",
   "admobInterAdId": "ca-app-pub-2410838578391190/8325597907",
   "admobNativeAdId": "ca-app-pub-2410838578391190/8068457935",
-  "admobRewardAdId": "ca-app-pub-2410838578391190/4648087671"
+  "admobRewardAdId": "ca-app-pub-2410838578391190/4648087671",
+  "yandex_backfill_enabled": "0",
+  "yandexBannerAdId": "",
+  "yandexInterAdId": "",
+  "yandexRewardAdId": "",
+  "yandexAppOpenAdId": ""
 }
