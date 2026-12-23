@@ -1,0 +1,29 @@
+[
+  {
+    "ads_enabled": false,
+    "admob_network": "0",
+    "ad_test_mode": false,
+    "antiblock": false,
+    "admobAppId": "ca-app-pub-2410838578391190~5742883744",
+    "admobAppOpenAdId": "ca-app-pub-2410838578391190/9718301128",
+    "admobBannerAdId": "ca-app-pub-2410838578391190/6231995024",
+    "admobInterAdId": "ca-app-pub-2410838578391190/4918913353",
+    "admobInterstitialAdId": "ca-app-pub-2410838578391190/4918913353",
+    "admobRewardAdId": "ca-app-pub-2410838578391190/2425621115",
+    "admobRewardedAdId": "ca-app-pub-2410838578391190/2425621115",
+    "interstitialFreq": 3,
+    "versionCode": 1,
+    "NavigationLink": "0",
+    "vip_v2": {
+      "remove_ads_sku": "sonichz_remove_ads",
+      "monthly_sku": "sonichz_vip_monthly",
+      "lifetime_sku": "sonichz_vip_lifetime",
+      "reward_ladder": [3, 5, 7]
+    },
+    "cross_promo": [
+      "com.n2tstudio.blueswitch.bluetooth",
+      "com.n2tstudio.maxvol.equalizer",
+      "com.n2tstudio.podsglow.battery"
+    ]
+  }
+]
