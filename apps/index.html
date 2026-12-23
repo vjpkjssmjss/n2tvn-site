@@ -1,0 +1,1407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>OneUI Glow Lab — Viral Samsung Galaxy Apps by N2T Studio</title>
+  <meta name="description" content="Download viral Samsung Galaxy customization apps by N2T Studio — custom volume panels, Z Flip cover widgets, AMOLED Always-On clocks, edge lighting & more.">
+  <meta name="theme-color" content="#070B14">
+  <link rel="canonical" href="https://n2tvn.com/apps/">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="/apple-touch-icon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="OneUI Glow Lab · N2T Studio">
+  <meta property="og:title" content="OneUI Glow Lab — Viral Samsung Galaxy Customization Apps">
+  <meta property="og:description" content="Find the exact app from our video in 1 tap. Official Galaxy Store &amp; GetApps links by N2T Studio.">
+  <meta property="og:url" content="https://n2tvn.com/apps/">
+  <meta property="og:image" content="https://n2tvn.com/og-cover.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #070B14;
+      --bg-elevated: #0D1426;
+      --card-bg: rgba(15, 23, 42, 0.72);
+      --card-bg-hover: rgba(20, 31, 58, 0.86);
+      --card-border: rgba(148, 163, 184, 0.16);
+      --card-border-hover: rgba(56, 189, 248, 0.42);
+      --specular: rgba(255, 255, 255, 0.09);
+      --text: #F8FAFC;
+      --text-soft: #CBD5E1;
+      --muted: #8FA1BF;
+      --cyan: #38BDF8;
+      --blue: #3B82F6;
+      --violet: #8B5CF6;
+      --fuchsia: #D946EF;
+      --emerald: #34D399;
+      --amber: #FBBF24;
+      --xiaomi: #FF6A00;
+      --radius-card: 20px;
+      --radius-btn: 12px;
+      --font: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg);
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--font);
+      line-height: 1.45;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    /* Aurora Deep Obsidian Backdrop */
+    .aurora-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse 85% 50% at 50% -12%, rgba(56, 189, 248, 0.22), transparent 62%),
+        radial-gradient(ellipse 65% 45% at 92% 10%, rgba(139, 92, 246, 0.22), transparent 60%),
+        radial-gradient(ellipse 60% 42% at 6% 78%, rgba(59, 130, 246, 0.14), transparent 62%),
+        linear-gradient(180deg, #070B14 0%, #090F1E 55%, #070B14 100%);
+    }
+
+    .aurora-bg::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(148, 163, 184, 0.14) 1px, transparent 1px);
+      background-size: 28px 28px;
+      mask-image: radial-gradient(ellipse 90% 55% at 50% 0%, #000 25%, transparent 95%);
+      -webkit-mask-image: radial-gradient(ellipse 90% 55% at 50% 0%, #000 25%, transparent 95%);
+    }
+
+    .orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(80px);
+      opacity: 0.34;
+      will-change: transform;
+    }
+
+    .orb-1 {
+      width: 340px;
+      height: 340px;
+      top: -120px;
+      left: -80px;
+      background: radial-gradient(circle, #38BDF8 0%, transparent 70%);
+    }
+
+    .orb-2 {
+      width: 360px;
+      height: 360px;
+      top: -60px;
+      right: -110px;
+      background: radial-gradient(circle, #8B5CF6 0%, transparent 70%);
+    }
+
+    /* Container */
+    .shell {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 18px 14px 44px;
+    }
+
+    @media (min-width: 680px) {
+      .shell {
+        padding: 34px 28px 56px;
+      }
+    }
+
+    /* Compact High-Impact Hero */
+    .hero {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 18px;
+    }
+
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 12px 5px 10px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.78);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      box-shadow: 0 0 22px rgba(56, 189, 248, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #BAE6FD;
+      margin-bottom: 11px;
+    }
+
+    .pulse-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.7);
+      animation: pulseDot 2.1s infinite;
+      flex-shrink: 0;
+    }
+
+    @keyframes pulseDot {
+      0% { box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.65); }
+      70% { box-shadow: 0 0 0 8px rgba(52, 211, 153, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(52, 211, 153, 0); }
+    }
+
+    .hero-title {
+      margin: 0;
+      font-size: clamp(27px, 7.2vw, 44px);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.08;
+      background: linear-gradient(125deg, #FFFFFF 12%, #7DD3FC 55%, #C084FC 96%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-sub {
+      margin: 7px auto 0;
+      font-size: clamp(13.5px, 3.6vw, 16px);
+      font-weight: 500;
+      color: var(--text-soft);
+      max-width: 520px;
+      text-wrap: balance;
+    }
+
+    .hero-tip {
+      margin: 10px auto 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 10px;
+      background: rgba(56, 189, 248, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.16);
+      font-size: 12px;
+      color: #BAE6FD;
+      text-wrap: balance;
+    }
+
+    .hero-tip svg {
+      flex-shrink: 0;
+      color: var(--cyan);
+    }
+
+    /* Sticky Controls Bar */
+    .controls {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      margin: 0 -14px 16px;
+      padding: 10px 14px 11px;
+      background: rgba(7, 11, 20, 0.82);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.1);
+    }
+
+    @media (min-width: 680px) {
+      .controls {
+        position: static;
+        margin: 0 auto 24px;
+        padding: 0;
+        background: transparent;
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+        border-bottom: none;
+        max-width: 720px;
+      }
+    }
+
+    .search-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 15px;
+      color: var(--muted);
+      pointer-events: none;
+      display: flex;
+      align-items: center;
+    }
+
+    .search-input {
+      width: 100%;
+      height: 46px;
+      padding: 0 44px 0 43px;
+      border-radius: 15px;
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      background: rgba(15, 23, 42, 0.85);
+      color: var(--text);
+      font-family: var(--font);
+      font-size: 14.5px;
+      font-weight: 500;
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 8px 24px rgba(2, 6, 23, 0.35);
+    }
+
+    .search-input::placeholder {
+      color: #8295B5;
+    }
+
+    .search-input:focus {
+      border-color: rgba(56, 189, 248, 0.65);
+      background: rgba(17, 27, 50, 0.96);
+      box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.16), 0 10px 28px rgba(2, 6, 23, 0.45);
+    }
+
+    .search-clear {
+      position: absolute;
+      right: 10px;
+      width: 28px;
+      height: 28px;
+      border: none;
+      border-radius: 50%;
+      background: rgba(148, 163, 184, 0.18);
+      color: var(--text);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      padding: 0;
+    }
+
+    .search-clear.visible {
+      display: inline-flex;
+    }
+
+    /* Filter Pills */
+    .pills-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      padding-bottom: 2px;
+    }
+
+    .pills-row::-webkit-scrollbar {
+      display: none;
+    }
+
+    @media (min-width: 680px) {
+      .pills-row {
+        justify-content: center;
+        gap: 9px;
+        overflow-x: visible;
+      }
+    }
+
+    .pill-btn {
+      flex: 0 0 auto;
+      border: 1px solid rgba(148, 163, 184, 0.18);
+      background: rgba(15, 23, 42, 0.7);
+      color: var(--text-soft);
+      font-family: var(--font);
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 7px 11.5px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      white-space: nowrap;
+    }
+
+    @media (min-width: 680px) {
+      .pill-btn {
+        font-size: 13px;
+        padding: 7.5px 15px;
+      }
+    }
+
+    .pill-btn:hover {
+      border-color: rgba(56, 189, 248, 0.42);
+      color: var(--text);
+    }
+
+    .pill-btn.active {
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.24), rgba(139, 92, 246, 0.28));
+      border-color: rgba(56, 189, 248, 0.65);
+      color: #FFFFFF;
+      box-shadow: 0 0 18px rgba(56, 189, 248, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+    }
+
+    .pill-count {
+      font-size: 11px;
+      font-weight: 700;
+      opacity: 0.78;
+    }
+
+    /* Results status line */
+    .status-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin: 0 2px 12px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    .status-row strong {
+      color: var(--text-soft);
+      font-weight: 700;
+    }
+
+    .clear-feature-btn {
+      flex-shrink: 0;
+      white-space: nowrap;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      background: rgba(56, 189, 248, 0.1);
+      color: #7DD3FC;
+      font-family: var(--font);
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: none;
+    }
+
+    .clear-feature-btn.visible {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    /* App Cards Grid */
+    .apps-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 13px;
+    }
+
+    @media (min-width: 720px) {
+      .apps-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+      }
+    }
+
+    @media (min-width: 1080px) {
+      .apps-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 18px;
+      }
+    }
+
+    /* Glass App Card */
+    .app-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 13px;
+      padding: 15px;
+      border-radius: var(--radius-card);
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      box-shadow:
+        0 10px 30px rgba(2, 6, 23, 0.42),
+        inset 0 1px 0 var(--specular);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+    }
+
+    .app-card:hover {
+      transform: translateY(-2px);
+      background: var(--card-bg-hover);
+      border-color: var(--card-border-hover);
+      box-shadow:
+        0 16px 38px rgba(2, 6, 23, 0.56),
+        0 0 28px rgba(56, 189, 248, 0.1),
+        inset 0 1px 0 rgba(255, 255, 255, 0.14);
+    }
+
+    /* Featured from Video Deep-Link Highlight */
+    .app-card.featured {
+      background: linear-gradient(155deg, rgba(16, 30, 64, 0.94) 0%, rgba(28, 20, 62, 0.92) 100%);
+      border: 1.5px solid rgba(56, 189, 248, 0.85);
+      box-shadow:
+        0 0 0 1px rgba(139, 92, 246, 0.45),
+        0 0 34px rgba(56, 189, 248, 0.28),
+        0 18px 44px rgba(2, 6, 23, 0.65),
+        inset 0 1px 0 rgba(255, 255, 255, 0.22);
+      animation: glowPulse 3.2s ease-in-out infinite;
+    }
+
+    @media (min-width: 720px) {
+      .app-card.featured {
+        grid-column: 1 / -1;
+      }
+      .app-card.featured .card-layout {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+      }
+      .app-card.featured .card-actions {
+        flex-shrink: 0;
+        min-width: 340px;
+      }
+    }
+
+    @keyframes glowPulse {
+      0%, 100% {
+        box-shadow:
+          0 0 0 1px rgba(139, 92, 246, 0.45),
+          0 0 26px rgba(56, 189, 248, 0.24),
+          0 16px 40px rgba(2, 6, 23, 0.6),
+          inset 0 1px 0 rgba(255, 255, 255, 0.2);
+      }
+      50% {
+        box-shadow:
+          0 0 0 1.5px rgba(192, 132, 252, 0.65),
+          0 0 40px rgba(56, 189, 248, 0.42),
+          0 20px 48px rgba(2, 6, 23, 0.68),
+          inset 0 1px 0 rgba(255, 255, 255, 0.28);
+      }
+    }
+
+    .featured-ribbon {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      align-self: flex-start;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, rgba(56, 189, 248, 0.25), rgba(168, 85, 247, 0.3));
+      border: 1px solid rgba(125, 211, 252, 0.55);
+      color: #E0F2FE;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: -2px;
+    }
+
+    .card-layout {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+      height: 100%;
+      justify-content: space-between;
+    }
+
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      gap: 13px;
+      min-width: 0;
+    }
+
+    .app-icon-wrap {
+      position: relative;
+      width: 64px;
+      height: 64px;
+      flex-shrink: 0;
+      border-radius: 16px;
+      overflow: hidden;
+      background: #0F172A;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 8px 20px rgba(2, 6, 23, 0.55);
+    }
+
+    .app-icon-wrap img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+    }
+
+    .app-meta {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .badges-line {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 4px;
+    }
+
+    .tag-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      line-height: 1.35;
+    }
+
+    .tag-hot { background: rgba(244, 63, 94, 0.2); color: #FDA4AF; border: 1px solid rgba(244, 63, 94, 0.42); }
+    .tag-flip { background: rgba(217, 70, 239, 0.2); color: #F0ABFC; border: 1px solid rgba(217, 70, 239, 0.42); }
+    .tag-cyan { background: rgba(56, 189, 248, 0.18); color: #7DD3FC; border: 1px solid rgba(56, 189, 248, 0.38); }
+    .tag-violet { background: rgba(139, 92, 246, 0.2); color: #C4B5FD; border: 1px solid rgba(139, 92, 246, 0.42); }
+    .tag-green { background: rgba(16, 185, 129, 0.18); color: #6EE7B7; border: 1px solid rgba(16, 185, 129, 0.38); }
+    .tag-amber { background: rgba(245, 158, 11, 0.2); color: #FCD34D; border: 1px solid rgba(245, 158, 11, 0.4); }
+
+    .cat-chip {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .app-name {
+      margin: 0 0 3px;
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--text);
+      letter-spacing: -0.015em;
+      line-height: 1.25;
+      overflow-wrap: anywhere;
+    }
+
+    .app-desc {
+      margin: 0;
+      font-size: 13px;
+      color: var(--text-soft);
+      line-height: 1.4;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    /* Action Buttons Row */
+    .card-actions {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      width: 100%;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      min-height: 40px;
+      padding: 0 11px;
+      border-radius: var(--radius-btn);
+      font-family: var(--font);
+      font-size: 12.5px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: transform 0.14s ease, filter 0.18s ease, background-color 0.18s ease, border-color 0.18s ease;
+      user-select: none;
+    }
+
+    .btn:active {
+      transform: scale(0.97);
+    }
+
+    .btn svg {
+      flex-shrink: 0;
+    }
+
+    .btn-galaxy {
+      flex: 1 1 auto;
+      background: linear-gradient(135deg, #2563EB 0%, #4F46E5 52%, #7C3AED 100%);
+      color: #FFFFFF;
+      border: 1px solid rgba(147, 197, 253, 0.35);
+      box-shadow: 0 6px 18px rgba(59, 130, 246, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.24);
+    }
+
+    .btn-galaxy:hover {
+      filter: brightness(1.1);
+      box-shadow: 0 8px 24px rgba(79, 70, 229, 0.46), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+    }
+
+    .btn-copy {
+      flex: 0 0 auto;
+      background: rgba(30, 41, 59, 0.82);
+      color: #E2E8F0;
+      border: 1px solid rgba(148, 163, 184, 0.26);
+    }
+
+    .btn-copy:hover {
+      background: rgba(51, 65, 85, 0.9);
+      border-color: rgba(148, 163, 184, 0.45);
+      color: #FFFFFF;
+    }
+
+    .btn-copy.copied {
+      background: rgba(16, 185, 129, 0.22);
+      border-color: rgba(52, 211, 153, 0.62);
+      color: #6EE7B7;
+    }
+
+    .btn-xiaomi {
+      flex: 0 0 auto;
+      background: rgba(255, 106, 0, 0.12);
+      color: #FDBA74;
+      border: 1px solid rgba(255, 106, 0, 0.34);
+      padding: 0 10px;
+    }
+
+    .btn-xiaomi:hover {
+      background: rgba(255, 106, 0, 0.22);
+      border-color: rgba(255, 106, 0, 0.62);
+      color: #FFEDD5;
+    }
+
+    /* Ultra-narrow screens <= 355px */
+    @media (max-width: 355px) {
+      .card-actions {
+        flex-wrap: wrap;
+      }
+      .btn-galaxy {
+        flex: 1 1 100%;
+      }
+      .btn-copy, .btn-xiaomi {
+        flex: 1 1 calc(50% - 4px);
+      }
+    }
+
+    /* Empty State */
+    .empty-state {
+      display: none;
+      text-align: center;
+      padding: 44px 20px;
+      border-radius: var(--radius-card);
+      background: rgba(15, 23, 42, 0.6);
+      border: 1px dashed rgba(148, 163, 184, 0.25);
+    }
+
+    .empty-state.visible {
+      display: block;
+    }
+
+    .empty-state h3 {
+      margin: 0 0 6px;
+      font-size: 16px;
+      color: var(--text);
+    }
+
+    .empty-state p {
+      margin: 0 0 14px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .btn-reset {
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      background: rgba(56, 189, 248, 0.14);
+      color: #BAE6FD;
+      font-family: var(--font);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 9px 18px;
+      border-radius: 11px;
+      cursor: pointer;
+    }
+
+    /* Footer */
+    .site-footer {
+      margin-top: 34px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(148, 163, 184, 0.14);
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--muted);
+      line-height: 1.75;
+    }
+
+    .site-footer a {
+      color: var(--text-soft);
+      text-decoration: none;
+      border-bottom: 1px dotted rgba(148, 163, 184, 0.4);
+      transition: color 0.16s ease, border-color 0.16s ease;
+    }
+
+    .site-footer a:hover {
+      color: var(--cyan);
+      border-color: var(--cyan);
+    }
+
+    .sep {
+      margin: 0 6px;
+      opacity: 0.45;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: max(20px, env(safe-area-inset-bottom));
+      transform: translate(-50%, 16px);
+      max-width: calc(100vw - 28px);
+      padding: 11px 16px;
+      border-radius: 14px;
+      background: rgba(15, 23, 42, 0.96);
+      border: 1px solid rgba(52, 211, 153, 0.55);
+      color: #ECFDF5;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 16px 38px rgba(2, 6, 23, 0.72), 0 0 22px rgba(52, 211, 153, 0.2);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 90;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    /* Privacy Policies Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(3, 7, 18, 0.78);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      width: 100%;
+      max-width: 480px;
+      max-height: 82vh;
+      overflow-y: auto;
+      border-radius: 22px;
+      background: #0D1528;
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.7);
+      padding: 18px;
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .modal-head h2 {
+      margin: 0;
+      font-size: 16.5px;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .modal-close {
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      background: rgba(30, 41, 59, 0.7);
+      color: var(--text);
+      font-size: 18px;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    .policy-list {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .policy-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 9px 12px;
+      border-radius: 12px;
+      background: rgba(15, 23, 42, 0.8);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+      color: var(--text-soft);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      transition: border-color 0.16s ease, color 0.16s ease;
+    }
+
+    .policy-item:hover {
+      border-color: rgba(56, 189, 248, 0.5);
+      color: #FFFFFF;
+    }
+  </style>
+</head>
+<body>
+  <div class="aurora-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+  </div>
+
+  <main class="shell">
+    <header class="hero">
+      <div class="brand-pill">
+        <span class="pulse-dot"></span>
+        <span>Official Download Hub &middot; 12 Galaxy Apps</span>
+      </div>
+      <h1 class="hero-title">OneUI Glow Lab</h1>
+      <p class="hero-sub">Viral Samsung Galaxy Customization Apps by N2T Studio</p>
+      <div class="hero-tip">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+        <span>In-app browser blocked the store? Tap <strong>Copy Name</strong> &amp; paste in Galaxy Store</span>
+      </div>
+    </header>
+
+    <section class="controls" aria-label="Search and filter apps">
+      <div class="search-wrap">
+        <span class="search-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        </span>
+        <input
+          id="searchInput"
+          class="search-input"
+          type="search"
+          autocomplete="off"
+          spellcheck="false"
+          placeholder="Search app name from video..."
+          aria-label="Search app name from video"
+        >
+        <button id="searchClear" class="search-clear" type="button" aria-label="Clear search">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div id="pillsRow" class="pills-row" role="tablist" aria-label="App categories">
+        <button class="pill-btn active" type="button" role="tab" aria-selected="true" data-cat="All">All <span class="pill-count">(12)</span></button>
+        <button class="pill-btn" type="button" role="tab" aria-selected="false" data-cat="Personalization">Personalization</button>
+        <button class="pill-btn" type="button" role="tab" aria-selected="false" data-cat="Audio">Audio</button>
+        <button class="pill-btn" type="button" role="tab" aria-selected="false" data-cat="Gaming">Gaming</button>
+      </div>
+    </section>
+
+    <div class="status-row">
+      <span id="resultStatus">Showing <strong>12</strong> official apps</span>
+      <button id="clearFeatureBtn" class="clear-feature-btn" type="button">Reset order</button>
+    </div>
+
+    <section id="appsGrid" class="apps-grid" aria-label="Featured N2T Studio apps"></section>
+
+    <div id="emptyState" class="empty-state">
+      <h3>No matching app found</h3>
+      <p>Try searching a keyword like <strong>VolStyle</strong>, <strong>CoverGlow</strong>, <strong>Clock</strong>, or <strong>Crosshair</strong>.</p>
+      <button id="resetBtn" class="btn-reset" type="button">Show All 12 Apps</button>
+    </div>
+
+    <footer class="site-footer">
+      <span>&copy; 2026 N2T Studio</span>
+      <span class="sep">&bull;</span>
+      <span>Support: <a href="mailto:tuan@n2tvn.com">tuan@n2tvn.com</a></span>
+      <span class="sep">&bull;</span>
+      <a id="privacyTrigger" href="https://n2tvn.com/" target="_blank" rel="noopener noreferrer">Privacy Policies</a>
+    </footer>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <div id="privacyModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="privacyTitle">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h2 id="privacyTitle">App Privacy Policies</h2>
+        <button id="privacyClose" class="modal-close" type="button" aria-label="Close">&times;</button>
+      </div>
+      <div id="policyList" class="policy-list"></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const APPS = [
+        {
+          slug: "volstyle",
+          name: "VolStyle: Custom Volume Panel",
+          pkg: "com.n2tstudio.volstyle.panel",
+          miPkg: "com.n2tstudio.volstyle.slider",
+          icon: "./icons/volstyle.webp",
+          tag: "HOT #1",
+          tagClass: "tag-hot",
+          cat: "Personalization",
+          desc: "Neon, iOS & RGB custom volume sliders for Galaxy",
+          privacy: "/privacy/VolStyle_Custom_Volume_Panel_Privacy.html",
+          keywords: "volume slider sound panel ios rgb neon bar"
+        },
+        {
+          slug: "coverglow",
+          name: "CoverGlow Flip: Cover Widgets",
+          pkg: "com.n2tstudio.coverglow.flip",
+          miPkg: null,
+          icon: "./icons/coverglow.webp",
+          tag: "Z FLIP",
+          tagClass: "tag-flip",
+          cat: "Personalization",
+          desc: "Interactive cover screen widgets & clocks for Z Flip",
+          privacy: "/privacy/CoverGlow_Z_Flip_Cover_Widgets_Privacy.html",
+          keywords: "z flip5 flip6 flip7 cover screen widget clock flex window"
+        },
+        {
+          slug: "auraaod",
+          name: "AuraAOD: Always On AMOLED Clock",
+          pkg: "com.n2tstudio.auraaod.clock",
+          miPkg: "com.n2tstudio.auraaod.amoled",
+          icon: "./icons/auraaod.webp",
+          tag: "AMOLED",
+          tagClass: "tag-cyan",
+          cat: "Personalization",
+          desc: "Glowing AMOLED Always-On clocks & edge alerts",
+          privacy: "/privacy/AuraAOD_Always_On_AMOLED_Clock_Privacy.html",
+          keywords: "aod always on display lock screen clock oled edge notification"
+        },
+        {
+          slug: "neonedge",
+          name: "NeonEdge: Edge Panel & Sidebar",
+          pkg: "com.n2tstudio.neonedge.sidebar",
+          miPkg: "com.n2tstudio.neonedge.panel",
+          icon: "./icons/neonedge.webp",
+          tag: "TOP RATED",
+          tagClass: "tag-violet",
+          cat: "Personalization",
+          desc: "Glowing edge lighting & one-hand app sidebar",
+          privacy: "/privacy/NeonEdge_Custom_Edge_Panel_Privacy.html",
+          keywords: "edge panel sidebar lighting shortcut dock one hand"
+        },
+        {
+          slug: "fontaura",
+          name: "FontAura: Stylish Fonts & Bio",
+          pkg: "com.n2tstudio.fontaura.style",
+          miPkg: "com.n2tstudio.fontaura.fontmi",
+          icon: "./icons/fontaura.webp",
+          tag: "NEW",
+          tagClass: "tag-green",
+          cat: "Personalization",
+          desc: "Aesthetic stylish fonts, symbols & bio maker",
+          privacy: "/privacy/FontAura_Stylish_Fonts_Bio_Privacy.html",
+          keywords: "fonts stylish text fancy keyboard bio nickname symbols"
+        },
+        {
+          slug: "fingerglow",
+          name: "FingerGlow: Fingerprint Animation",
+          pkg: "com.n2tstudio.fingerglow.animation",
+          miPkg: "com.n2tstudio.fingerglow.livewall",
+          icon: "./icons/fingerglow.webp",
+          tag: "VIRAL",
+          tagClass: "tag-hot",
+          cat: "Personalization",
+          desc: "3D neon fingerprint unlock live animations",
+          privacy: "/privacy/FingerGlow_Fingerprint_Live_Animation_Privacy.html",
+          keywords: "fingerprint unlock animation 3d neon lockscreen live wallpaper"
+        },
+        {
+          slug: "maxvol",
+          name: "MaxVol Pro: Volume Booster & EQ",
+          pkg: "com.n2tstudio.maxvol.equalizer",
+          miPkg: "com.n2tstudio.maxvol.booster",
+          icon: "./icons/maxvol.webp",
+          tag: "AUDIO",
+          tagClass: "tag-amber",
+          cat: "Audio",
+          desc: "Extra volume booster & 10-band bass equalizer",
+          privacy: "/privacy/MaxVol_Volume_Booster_Bass_EQ_Privacy.html",
+          keywords: "volume booster bass equalizer loud speaker 200% eq music"
+        },
+        {
+          slug: "chargeglow",
+          name: "ChargeGlow: Battery Animation",
+          pkg: "com.n2tstudio.chargeglow.battery",
+          miPkg: "com.n2tstudio.chargeglow.live",
+          icon: "./icons/chargeglow.webp",
+          tag: "GLOW",
+          tagClass: "tag-green",
+          cat: "Personalization",
+          desc: "3D neon charging animations & battery alerts",
+          privacy: "/privacy/ChargeGlow_Battery_Animation_Privacy.html",
+          keywords: "charging animation battery fast charge neon effect alarm"
+        },
+        {
+          slug: "notchglow",
+          name: "NotchGlow: Dynamic Island Pill",
+          pkg: "com.n2tstudio.notchglow.island",
+          miPkg: "com.n2tstudio.notchglow.pill",
+          icon: "./icons/notchglow.webp",
+          tag: "POPULAR",
+          tagClass: "tag-violet",
+          cat: "Personalization",
+          desc: "Interactive camera cutout pill & music visualizer",
+          privacy: "/privacy/NotchGlow_Dynamic_Island_Pill_Privacy.html",
+          keywords: "dynamic island notch pill punch hole camera music popup"
+        },
+        {
+          slug: "thumbarc",
+          name: "Thumb Arc Launcher: One-Hand",
+          pkg: "com.thumbarc.launcher.onehand",
+          miPkg: null,
+          icon: "./icons/thumbarc.webp",
+          tag: "ONE-HAND",
+          tagClass: "tag-cyan",
+          cat: "Personalization",
+          desc: "Fast thumb-arc radial launcher for big phones",
+          privacy: "/privacy/Thumb_Arc_Launcher_Privacy.html",
+          keywords: "launcher one hand thumb arc radial home screen ultra"
+        },
+        {
+          slug: "gameturbo",
+          name: "Game Turbo: Crosshair & FPS Pro",
+          pkg: "com.n2tstudio.gameturbo.fps",
+          miPkg: null,
+          icon: "./icons/gameturbo.webp",
+          tag: "GAMING",
+          tagClass: "tag-amber",
+          cat: "Gaming",
+          desc: "Custom FPS crosshair overlay & real-time monitor",
+          privacy: "/privacy/GameTurbo_Crosshair_FPS_Pro_Privacy.html",
+          keywords: "game turbo crosshair aim scope fps monitor pubg codm"
+        },
+        {
+          slug: "waveclean",
+          name: "Speaker Cleaner & dB Meter",
+          pkg: "com.n2tstudio.waveclean.sound",
+          miPkg: "com.n2tstudio.waveclean.cleaner",
+          icon: "./icons/waveclean.webp",
+          tag: "TOOLS",
+          tagClass: "tag-cyan",
+          cat: "Audio",
+          desc: "Eject water & dust from speakers with sound waves",
+          privacy: "/privacy/WaveClean_Speaker_dB_Meter_Privacy.html",
+          keywords: "waveclean speaker cleaner eject water dust sound decibel db meter"
+        }
+      ];
+
+      const gridEl = document.getElementById("appsGrid");
+      const emptyEl = document.getElementById("emptyState");
+      const statusEl = document.getElementById("resultStatus");
+      const searchInput = document.getElementById("searchInput");
+      const searchClear = document.getElementById("searchClear");
+      const pillsRow = document.getElementById("pillsRow");
+      const resetBtn = document.getElementById("resetBtn");
+      const clearFeatureBtn = document.getElementById("clearFeatureBtn");
+      const toastEl = document.getElementById("toast");
+      const privacyTrigger = document.getElementById("privacyTrigger");
+      const privacyModal = document.getElementById("privacyModal");
+      const privacyClose = document.getElementById("privacyClose");
+      const policyList = document.getElementById("policyList");
+
+      let activeCategory = "All";
+      let searchQuery = "";
+      let featuredSlug = null;
+      let toastTimer = null;
+
+      function normalize(str) {
+        return (str || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+      }
+
+      function resolveDeepLinkApp() {
+        const params = new URLSearchParams(window.location.search);
+        let raw = params.get("app");
+        if (!raw && window.location.hash.startsWith("#app=")) {
+          raw = decodeURIComponent(window.location.hash.slice(5));
+        }
+        if (!raw) return null;
+        const target = normalize(raw);
+        if (!target) return null;
+        const exact = APPS.find(a =>
+          normalize(a.slug) === target ||
+          normalize(a.pkg) === target ||
+          normalize(a.name.split(":")[0]) === target
+        );
+        if (exact) return exact;
+        return APPS.find(a =>
+          normalize(a.slug).includes(target) ||
+          normalize(a.name).includes(target) ||
+          normalize(a.pkg).includes(target)
+        ) || null;
+      }
+
+      const initialFeatured = resolveDeepLinkApp();
+      if (initialFeatured) {
+        featuredSlug = initialFeatured.slug;
+        document.title = initialFeatured.name + " — OneUI Glow Lab";
+      }
+
+      function esc(str) {
+        return String(str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function showToast(msg) {
+        clearTimeout(toastTimer);
+        toastEl.innerHTML =
+          '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>' +
+          "<span>" + esc(msg) + "</span>";
+        toastEl.classList.add("show");
+        toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2600);
+      }
+
+      function copyToClipboard(text, buttonEl) {
+        const done = () => {
+          showToast('Copied "' + text + '" — Paste in Galaxy Store!');
+          if (buttonEl) {
+            const orig = buttonEl.dataset.origHtml || buttonEl.innerHTML;
+            buttonEl.dataset.origHtml = orig;
+            buttonEl.classList.add("copied");
+            buttonEl.innerHTML =
+              '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>' +
+              "<span>Copied!</span>";
+            clearTimeout(buttonEl._t);
+            buttonEl._t = setTimeout(() => {
+              buttonEl.classList.remove("copied");
+              buttonEl.innerHTML = orig;
+            }, 1900);
+          }
+        };
+
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(text).then(done).catch(() => fallbackCopy(text, done));
+        } else {
+          fallbackCopy(text, done);
+        }
+      }
+
+      function fallbackCopy(text, onDone) {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        ta.setSelectionRange(0, text.length);
+        try { document.execCommand("copy"); } catch (_) {}
+        document.body.removeChild(ta);
+        onDone();
+      }
+
+      function renderCard(app, isFeatured) {
+        const galaxyUrl = "https://galaxystore.samsung.com/detail/" + encodeURIComponent(app.pkg);
+        const miBtn = app.miPkg
+          ? `<a class="btn btn-xiaomi" href="https://global.app.mi.com/details?id=${encodeURIComponent(app.miPkg)}" target="_blank" rel="noopener noreferrer" title="Download on Xiaomi GetApps">
+               <span>GetApps</span>
+             </a>`
+          : "";
+
+        const featuredRibbon = isFeatured
+          ? `<div class="featured-ribbon">
+               <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.6 6.7L21 11l-6.4 2.3L12 20l-2.6-6.7L3 11l6.4-2.3L12 2z"/></svg>
+               <span>Featured in Video</span>
+             </div>`
+          : "";
+
+        return `
+          <article class="app-card${isFeatured ? " featured" : ""}" data-slug="${esc(app.slug)}">
+            ${featuredRibbon}
+            <div class="card-layout">
+              <div class="card-top">
+                <div class="app-icon-wrap">
+                  <img src="${esc(app.icon)}" alt="${esc(app.name)} icon" width="192" height="192" loading="${isFeatured ? "eager" : "lazy"}" decoding="async">
+                </div>
+                <div class="app-meta">
+                  <div class="badges-line">
+                    <span class="tag-badge ${esc(app.tagClass)}">${esc(app.tag)}</span>
+                    <span class="cat-chip">&middot; ${esc(app.cat)}</span>
+                  </div>
+                  <h2 class="app-name">${esc(app.name)}</h2>
+                  <p class="app-desc">${esc(app.desc)}</p>
+                </div>
+              </div>
+              <div class="card-actions">
+                <a class="btn btn-galaxy" href="${galaxyUrl}" target="_blank" rel="noopener noreferrer">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                  <span>Galaxy Store</span>
+                </a>
+                <button class="btn btn-copy" type="button" data-copy-name="${esc(app.name)}" title="Copy exact app name to search in Galaxy Store">
+                  <svg width="13.5" height="13.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  <span>Copy Name</span>
+                </button>
+                ${miBtn}
+              </div>
+            </div>
+          </article>
+        `;
+      }
+
+      function render() {
+        const q = searchQuery.trim().toLowerCase();
+        const qNorm = normalize(q);
+
+        let list = APPS.filter(app => {
+          if (activeCategory !== "All" && app.cat !== activeCategory) return false;
+          if (!q) return true;
+          const hay = (app.name + " " + app.desc + " " + app.tag + " " + app.cat + " " + app.pkg + " " + app.keywords).toLowerCase();
+          return hay.includes(q) || normalize(hay).includes(qNorm);
+        });
+
+        if (featuredSlug) {
+          const idx = list.findIndex(a => a.slug === featuredSlug);
+          if (idx > 0) {
+            const [item] = list.splice(idx, 1);
+            list.unshift(item);
+          }
+        }
+
+        clearFeatureBtn.classList.toggle("visible", Boolean(featuredSlug && !q && activeCategory === "All"));
+
+        if (list.length === 0) {
+          gridEl.innerHTML = "";
+          emptyEl.classList.add("visible");
+          statusEl.innerHTML = 'No apps matched "<strong>' + esc(searchQuery.trim()) + '</strong>"';
+          return;
+        }
+
+        emptyEl.classList.remove("visible");
+        if (q) {
+          statusEl.innerHTML = "Found <strong>" + list.length + "</strong> matching " + (list.length === 1 ? "app" : "apps");
+        } else if (activeCategory !== "All") {
+          statusEl.innerHTML = "Showing <strong>" + list.length + "</strong> " + esc(activeCategory) + " " + (list.length === 1 ? "app" : "apps");
+        } else if (featuredSlug) {
+          const fa = APPS.find(a => a.slug === featuredSlug);
+          statusEl.innerHTML = "From video: <strong>" + esc(fa ? fa.name.split(":")[0] : "") + "</strong> &middot; 12 apps";
+        } else {
+          statusEl.innerHTML = "Showing <strong>" + list.length + "</strong> official Galaxy apps";
+        }
+
+        gridEl.innerHTML = list.map(app => renderCard(app, app.slug === featuredSlug)).join("");
+      }
+
+      // Events
+      searchInput.addEventListener("input", () => {
+        searchQuery = searchInput.value;
+        searchClear.classList.toggle("visible", searchQuery.length > 0);
+        render();
+      });
+
+      searchClear.addEventListener("click", () => {
+        searchInput.value = "";
+        searchQuery = "";
+        searchClear.classList.remove("visible");
+        render();
+        searchInput.focus();
+      });
+
+      pillsRow.addEventListener("click", (e) => {
+        const btn = e.target.closest(".pill-btn");
+        if (!btn) return;
+        activeCategory = btn.dataset.cat;
+        pillsRow.querySelectorAll(".pill-btn").forEach(b => {
+          const on = b === btn;
+          b.classList.toggle("active", on);
+          b.setAttribute("aria-selected", on ? "true" : "false");
+        });
+        render();
+      });
+
+      resetBtn.addEventListener("click", () => {
+        searchInput.value = "";
+        searchQuery = "";
+        searchClear.classList.remove("visible");
+        activeCategory = "All";
+        pillsRow.querySelectorAll(".pill-btn").forEach(b => {
+          const on = b.dataset.cat === "All";
+          b.classList.toggle("active", on);
+          b.setAttribute("aria-selected", on ? "true" : "false");
+        });
+        render();
+      });
+
+      clearFeatureBtn.addEventListener("click", () => {
+        featuredSlug = null;
+        document.title = "OneUI Glow Lab — Viral Samsung Galaxy Apps by N2T Studio";
+        try { history.replaceState(null, "", window.location.pathname); } catch (_) {}
+        render();
+      });
+
+      gridEl.addEventListener("click", (e) => {
+        const copyBtn = e.target.closest("[data-copy-name]");
+        if (!copyBtn) return;
+        copyToClipboard(copyBtn.getAttribute("data-copy-name"), copyBtn);
+      });
+
+      // Privacy policies modal
+      policyList.innerHTML = APPS.map(app => `
+        <a class="policy-item" href="${esc(app.privacy)}" target="_blank" rel="noopener noreferrer">
+          <span>${esc(app.name)}</span>
+          <span style="color:#38BDF8;font-size:12px;flex-shrink:0;">Open &nearr;</span>
+        </a>
+      `).join("") + `
+        <a class="policy-item" href="https://n2tvn.com/" target="_blank" rel="noopener noreferrer" style="border-color:rgba(56,189,248,0.32);background:rgba(56,189,248,0.08);">
+          <span style="color:#BAE6FD;">Full N2T Studio Catalog (157+ Apps)</span>
+          <span style="color:#7DD3FC;font-size:12px;flex-shrink:0;">n2tvn.com &nearr;</span>
+        </a>
+      `;
+
+      privacyTrigger.addEventListener("click", (e) => {
+        e.preventDefault();
+        privacyModal.classList.add("open");
+      });
+
+      privacyClose.addEventListener("click", () => privacyModal.classList.remove("open"));
+      privacyModal.addEventListener("click", (e) => {
+        if (e.target === privacyModal) privacyModal.classList.remove("open");
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") privacyModal.classList.remove("open");
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>
