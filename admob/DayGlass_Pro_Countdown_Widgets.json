@@ -1,0 +1,27 @@
+[
+  {
+    "ads_enabled": false,
+    "admob_network": "0",
+    "ad_test_mode": false,
+    "antiblock": false,
+    "admobAppId": "",
+    "admobAppOpenAdId": "",
+    "admobBannerAdId": "",
+    "admobInterAdId": "",
+    "admobRewardAdId": "",
+    "interstitialFreq": 3,
+    "versionCode": 1,
+    "NavigationLink": "0",
+    "vip_v2": {
+      "remove_ads_sku": "dayglass_remove_ads",
+      "monthly_sku": "dayglass_vip_monthly",
+      "lifetime_sku": "dayglass_vip_lifetime",
+      "reward_ladder": [3, 5, 7]
+    },
+    "cross_promo": [
+      "com.n2tstudio.vinylglass.widgets",
+      "com.n2tstudio.tilecraft.tiles",
+      "com.n2tstudio.folderglass.widgets"
+    ]
+  }
+]
