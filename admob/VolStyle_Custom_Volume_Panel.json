@@ -8,10 +8,10 @@
     "admobRewardAdId": "ca-app-pub-2410838578391190/7790699299",
     "interstitialFreq": 2,
     "yandex_backfill_enabled": "0",
-    "yandexBannerAdId": "R-M-20731275-1",
-    "yandexInterAdId": "R-M-20731275-2",
-    "yandexRewardAdId": "R-M-20731275-3",
-    "yandexAppOpenAdId": "R-M-20731275-4",
+    "yandexBannerAdId": "",
+    "yandexInterAdId": "",
+    "yandexRewardAdId": "",
+    "yandexAppOpenAdId": "",
     "versionCode": 1,
     "NavigationLink": "0"
   }

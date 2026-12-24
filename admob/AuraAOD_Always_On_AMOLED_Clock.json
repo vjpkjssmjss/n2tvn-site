@@ -10,9 +10,9 @@
     "versionCode": 1,
     "NavigationLink": "0",
     "yandex_backfill_enabled": "0",
-    "yandexBannerAdId": "R-M-20731276-1",
-    "yandexInterAdId": "R-M-20731276-3",
-    "yandexRewardAdId": "R-M-20731276-4",
-    "yandexAppOpenAdId": "R-M-20731276-5"
+    "yandexBannerAdId": "",
+    "yandexInterAdId": "",
+    "yandexRewardAdId": "",
+    "yandexAppOpenAdId": ""
   }
 ]
