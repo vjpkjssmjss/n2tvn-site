@@ -1,11 +1,22 @@
-{
-  "admob_network": "0",
-  "interstitialFreq": 3,
-  "versionCode": 1,
-  "NavigationLink": "0",
-  "updateMessage": "New NoirLife OLED themes and habit streak improvements are ready!",
-  "bannerId": "ca-app-pub-3940256099942544/6300978111",
-  "interstitialId": "ca-app-pub-3940256099942544/1033173712",
-  "rewardedId": "ca-app-pub-3940256099942544/5224354917",
-  "appOpenId": "ca-app-pub-3940256099942544/9257395921"
-}
+[
+  {
+    "appName": "NoirLife: Life Clock Habit Launcher",
+    "packageName": "com.n2tstudio.noirlife.launcher",
+    "admobAppId": "ca-app-pub-2410838578391190~7119845911",
+    "admob_network": "0",
+    "yandex_backfill_enabled": "0",
+    "admobAppOpenAdId": "ca-app-pub-2410838578391190/4819976477",
+    "admobBannerAdId": "ca-app-pub-2410838578391190/8543599066",
+    "admobInterAdId": "ca-app-pub-2410838578391190/9114444708",
+    "admobInterstitialAdId": "ca-app-pub-2410838578391190/9114444708",
+    "admobNativeAdId": "ca-app-pub-2410838578391190/6433963554",
+    "admobRewardAdId": "ca-app-pub-2410838578391190/4011814345",
+    "admobRewardedAdId": "ca-app-pub-2410838578391190/4011814345",
+    "interstitialFreq": 3,
+    "versionCode": 1,
+    "NavigationLink": "0",
+    "storeUrl": "https://apps.samsung.com/appquery/appDetail.as?appId=com.n2tstudio.noirlife.launcher",
+    "privacyPolicyUrl": "https://n2tvn.com/privacy/NoirLife_Life_Clock_Habit_Launcher_Privacy.html",
+    "supportEmail": "tuan@n2tvn.com"
+  }
+]
