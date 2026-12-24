@@ -1,11 +1,16 @@
-{
-  "admob_network": "0",
-  "interstitialFreq": 3,
-  "versionCode": 1,
-  "NavigationLink": "0",
-  "updateMessage": "New MistRed Editorial Mist themes and monochrome icon styles are ready!",
-  "bannerId": "ca-app-pub-3940256099942544/6300978111",
-  "interstitialId": "ca-app-pub-3940256099942544/1033173712",
-  "rewardedId": "ca-app-pub-3940256099942544/5224354917",
-  "appOpenId": "ca-app-pub-3940256099942544/9257395921"
-}
+[
+  {
+    "admob_network": "0",
+    "yandex_backfill_enabled": "0",
+    "admobAppOpenAdId": "ca-app-pub-2410838578391190/1250220959",
+    "admobBannerAdId": "ca-app-pub-2410838578391190/4830694115",
+    "admobInterAdId": "ca-app-pub-2410838578391190/6794191674",
+    "admobInterstitialAdId": "ca-app-pub-2410838578391190/6794191674",
+    "admobNativeAdId": "ca-app-pub-2410838578391190/3517612444",
+    "admobRewardAdId": "ca-app-pub-2410838578391190/3316458586",
+    "admobRewardedAdId": "ca-app-pub-2410838578391190/3316458586",
+    "interstitialFreq": 3,
+    "versionCode": 1,
+    "NavigationLink": "0"
+  }
+]
