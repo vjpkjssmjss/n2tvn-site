@@ -1,0 +1,14 @@
+{
+  "admob_network": "0",
+  "admob_banner": "",
+  "admob_interstitial": "",
+  "admob_open": "",
+  "admob_rewarded": "",
+  "interstitialFreq": 3,
+  "versionCode": 1,
+  "NavigationLink": "0",
+  "forceUpdateUrl": "https://apps.samsung.com/appquery/appDetail.as?appId=com.n2tstudio.omnibar.widget",
+  "vip_lifetime_price": "$6.99",
+  "vip_monthly_price": "$2.99",
+  "vip_remove_ads_price": "$2.99"
+}
