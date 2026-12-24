@@ -1,12 +1,17 @@
-{
-  "app_name": "LiquidOS 27: Glass Launcher",
-  "package_name": "com.n2tstudio.liquidos27.launcher",
-  "admob_network": "0",
-  "interstitialFreq": 3,
-  "versionCode": 1,
-  "NavigationLink": "0",
-  "app_open_id": "",
-  "banner_id": "",
-  "interstitial_id": "",
-  "rewarded_id": ""
-}
+[
+  {
+    "app_name": "LiquidOS 27: Glass Launcher",
+    "package_name": "com.n2tstudio.liquidos27.launcher",
+    "admob_network": "0",
+    "admob_app_id": "ca-app-pub-2410838578391190~4711506125",
+    "admobAppOpenAdId": "ca-app-pub-2410838578391190/3339228059",
+    "admobBannerAdId": "ca-app-pub-2410838578391190/6219019750",
+    "admobInterstitialAdId": "ca-app-pub-2410838578391190/4905938087",
+    "admobNativeAdId": "ca-app-pub-2410838578391190/8653611401",
+    "admobRewardedAdId": "ca-app-pub-2410838578391190/3401284721",
+    "interstitialFreq": 3,
+    "versionCode": 1,
+    "NavigationLink": "0",
+    "updateUrl": "https://apps.samsung.com/appquery/appDetail.as?appId=com.n2tstudio.liquidos27.launcher"
+  }
+]

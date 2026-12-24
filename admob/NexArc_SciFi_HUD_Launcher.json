@@ -1,14 +1,17 @@
 [
   {
+    "app_name": "NexArc: Sci-Fi HUD Launcher",
+    "package_name": "com.n2tstudio.nexarc.launcher",
     "admob_network": "0",
-    "admob_app_id": "",
-    "admob_open": "",
-    "admob_banner": "",
-    "admob_interstitial": "",
-    "admob_rewarded": "",
+    "admob_app_id": "ca-app-pub-2410838578391190~5179925355",
+    "admobAppOpenAdId": "ca-app-pub-2410838578391190/6878507060",
+    "admobBannerAdId": "ca-app-pub-2410838578391190/5998183002",
+    "admobInterstitialAdId": "ca-app-pub-2410838578391190/4252343727",
+    "admobNativeAdId": "ca-app-pub-2410838578391190/2736592821",
+    "admobRewardedAdId": "ca-app-pub-2410838578391190/8151546938",
     "interstitialFreq": 3,
     "versionCode": 1,
     "NavigationLink": "0",
-    "updateUrl": "samsungapps://ProductDetail/com.n2tstudio.nexarc.launcher"
+    "updateUrl": "https://apps.samsung.com/appquery/appDetail.as?appId=com.n2tstudio.nexarc.launcher"
   }
 ]

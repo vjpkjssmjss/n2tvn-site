@@ -1,12 +1,17 @@
-{
-  "app_name": "Vynix: Retro 84 Vinyl Launcher",
-  "package_name": "com.n2tstudio.vynix.launcher",
-  "admob_network": "0",
-  "interstitialFreq": 3,
-  "versionCode": 1,
-  "NavigationLink": "0",
-  "app_open_id": "",
-  "banner_id": "",
-  "interstitial_id": "",
-  "rewarded_id": ""
-}
+[
+  {
+    "app_name": "Vynix Retro 84: Vinyl Launcher",
+    "package_name": "com.n2tstudio.vynix.launcher",
+    "admob_network": "0",
+    "admob_app_id": "ca-app-pub-2410838578391190~1825811736",
+    "admobAppOpenAdId": "ca-app-pub-2410838578391190/3634230774",
+    "admobBannerAdId": "ca-app-pub-2410838578391190/4068831699",
+    "admobInterstitialAdId": "ca-app-pub-2410838578391190/9372295111",
+    "admobNativeAdId": "ca-app-pub-2410838578391190/8086635194",
+    "admobRewardedAdId": "ca-app-pub-2410838578391190/9405432204",
+    "interstitialFreq": 3,
+    "versionCode": 1,
+    "NavigationLink": "0",
+    "updateUrl": "https://apps.samsung.com/appquery/appDetail.as?appId=com.n2tstudio.vynix.launcher"
+  }
+]
