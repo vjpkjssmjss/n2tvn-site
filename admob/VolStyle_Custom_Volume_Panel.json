@@ -7,7 +7,7 @@
     "admobNativeAdId": "ca-app-pub-2410838578391190/3180711306",
     "admobRewardAdId": "ca-app-pub-2410838578391190/7790699299",
     "interstitialFreq": 2,
-    "yandex_backfill_enabled": "1",
+    "yandex_backfill_enabled": "0",
     "yandexBannerAdId": "R-M-20731275-1",
     "yandexInterAdId": "R-M-20731275-2",
     "yandexRewardAdId": "R-M-20731275-3",
