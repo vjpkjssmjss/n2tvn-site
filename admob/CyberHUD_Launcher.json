@@ -1,10 +1,15 @@
 [
   {
+    "admob_app_id": "ca-app-pub-2410838578391190~8720381397",
     "admob_network": "0",
-    "admobAppOpenAdId": "",
-    "admobBannerAdId": "",
-    "admobInterAdId": "",
-    "admobRewardAdId": "",
+    "admobAppOpenAdId": "ca-app-pub-2410838578391190/6081262262",
+    "admobBannerAdId": "ca-app-pub-2410838578391190/7470365552",
+    "admobInterAdId": "ca-app-pub-2410838578391190/7024156345",
+    "admobInterstitialAdId": "ca-app-pub-2410838578391190/7024156345",
+    "admobNativeAdId": "ca-app-pub-2410838578391190/2218038879",
+    "admobRewardAdId": "ca-app-pub-2410838578391190/4652630525",
+    "admobRewardedAdId": "ca-app-pub-2410838578391190/4652630525",
+    "yandex_backfill_enabled": "0",
     "interstitialFreq": 3,
     "versionCode": 1,
     "NavigationLink": "0"

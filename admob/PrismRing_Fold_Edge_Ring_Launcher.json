@@ -1,15 +1,21 @@
-{
-  "appName": "PrismRing: Fold & Edge Ring Launcher",
-  "packageName": "com.n2tstudio.prismring.launcher",
-  "admob_network": "0",
-  "banner_id": "",
-  "interstitial_id": "",
-  "rewarded_id": "",
-  "app_open_id": "",
-  "interstitialFreq": 3,
-  "cooldownSeconds": 60,
-  "versionCode": 1,
-  "forceUpdate": false,
-  "NavigationLink": "0",
-  "storeUrl": "https://galaxystore.samsung.com/detail/com.n2tstudio.prismring.launcher"
-}
+[
+  {
+    "appName": "PrismRing: Fold & Edge Ring Launcher",
+    "packageName": "com.n2tstudio.prismring.launcher",
+    "admob_app_id": "ca-app-pub-2410838578391190~3461828627",
+    "admob_network": "0",
+    "admobAppOpenAdId": "ca-app-pub-2410838578391190/4328187735",
+    "admobBannerAdId": "ca-app-pub-2410838578391190/1510452707",
+    "admobInterAdId": "ca-app-pub-2410838578391190/7766392376",
+    "admobInterstitialAdId": "ca-app-pub-2410838578391190/7766392376",
+    "admobNativeAdId": "ca-app-pub-2410838578391190/3827147364",
+    "admobRewardAdId": "ca-app-pub-2410838578391190/7574820686",
+    "admobRewardedAdId": "ca-app-pub-2410838578391190/7574820686",
+    "yandex_backfill_enabled": "0",
+    "interstitialFreq": 3,
+    "cooldownSeconds": 60,
+    "versionCode": 1,
+    "NavigationLink": "0",
+    "storeUrl": "https://apps.samsung.com/appquery/appDetail.as?appId=com.n2tstudio.prismring.launcher"
+  }
+]
