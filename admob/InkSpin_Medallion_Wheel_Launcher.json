@@ -1,11 +1,22 @@
-{
-  "admob_network": "0",
-  "interstitialFreq": 3,
-  "versionCode": 1,
-  "NavigationLink": "0",
-  "updateMessage": "New InkSpin Medallion OLED discs and fling physics are ready!",
-  "bannerId": "ca-app-pub-3940256099942544/6300978111",
-  "interstitialId": "ca-app-pub-3940256099942544/1033173712",
-  "rewardedId": "ca-app-pub-3940256099942544/5224354917",
-  "appOpenId": "ca-app-pub-3940256099942544/9257395921"
-}
+[
+  {
+    "appName": "InkSpin: Medallion Wheel Launcher",
+    "packageName": "com.n2tstudio.inkspin.launcher",
+    "admobAppId": "ca-app-pub-2410838578391190~3247040359",
+    "admob_network": "0",
+    "yandex_backfill_enabled": "0",
+    "admobAppOpenAdId": "ca-app-pub-2410838578391190/3796191927",
+    "admobBannerAdId": "ca-app-pub-2410838578391190/3308593419",
+    "admobInterAdId": "ca-app-pub-2410838578391190/9978456890",
+    "admobInterstitialAdId": "ca-app-pub-2410838578391190/9978456890",
+    "admobNativeAdId": "ca-app-pub-2410838578391190/2099966876",
+    "admobRewardAdId": "ca-app-pub-2410838578391190/1787628184",
+    "admobRewardedAdId": "ca-app-pub-2410838578391190/1787628184",
+    "interstitialFreq": 3,
+    "versionCode": 1,
+    "NavigationLink": "0",
+    "storeUrl": "https://apps.samsung.com/appquery/appDetail.as?appId=com.n2tstudio.inkspin.launcher",
+    "privacyPolicyUrl": "https://n2tvn.com/privacy/InkSpin_Medallion_Wheel_Launcher_Privacy.html",
+    "supportEmail": "tuan@n2tvn.com"
+  }
+]
