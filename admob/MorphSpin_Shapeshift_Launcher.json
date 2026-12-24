@@ -1,11 +1,22 @@
-{
-  "admob_network": "0",
-  "interstitialFreq": 3,
-  "versionCode": 1,
-  "NavigationLink": "0",
-  "updateMessage": "New MorphSpin 3D shapeshift themes and shatter physics are ready!",
-  "bannerId": "ca-app-pub-3940256099942544/6300978111",
-  "interstitialId": "ca-app-pub-3940256099942544/1033173712",
-  "rewardedId": "ca-app-pub-3940256099942544/5224354917",
-  "appOpenId": "ca-app-pub-3940256099942544/9257395921"
-}
+[
+  {
+    "appName": "MorphSpin: Shapeshift Launcher",
+    "packageName": "com.n2tstudio.morphspin.launcher",
+    "admobAppId": "ca-app-pub-2410838578391190~9164068676",
+    "admob_network": "0",
+    "yandex_backfill_enabled": "0",
+    "admobAppOpenAdId": "ca-app-pub-2410838578391190/1348644487",
+    "admobBannerAdId": "ca-app-pub-2410838578391190/9035562815",
+    "admobInterAdId": "ca-app-pub-2410838578391190/5531432070",
+    "admobInterstitialAdId": "ca-app-pub-2410838578391190/5531432070",
+    "admobNativeAdId": "ca-app-pub-2410838578391190/1592187064",
+    "admobRewardAdId": "ca-app-pub-2410838578391190/6064775382",
+    "admobRewardedAdId": "ca-app-pub-2410838578391190/6064775382",
+    "interstitialFreq": 3,
+    "versionCode": 1,
+    "NavigationLink": "0",
+    "storeUrl": "https://apps.samsung.com/appquery/appDetail.as?appId=com.n2tstudio.morphspin.launcher",
+    "privacyPolicyUrl": "https://n2tvn.com/privacy/MorphSpin_Shapeshift_Launcher_Privacy.html",
+    "supportEmail": "tuan@n2tvn.com"
+  }
+]
