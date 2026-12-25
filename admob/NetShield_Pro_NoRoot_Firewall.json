@@ -1,0 +1,26 @@
+[
+  {
+    "ads_enabled": false,
+    "admob_network": "0",
+    "ad_test_mode": false,
+    "antiblock": false,
+    "admobAppId": "ca-app-pub-2410838578391190~3705295225",
+    "admobAppOpenAdId": "ca-app-pub-2410838578391190/1079131887",
+    "admobBannerAdId": "ca-app-pub-2410838578391190/7452968549",
+    "admobInterAdId": "ca-app-pub-2410838578391190/3502436046",
+    "admobRewardAdId": "ca-app-pub-2410838578391190/6139886879",
+    "interstitialFreq": 3,
+    "ad_cooldown_seconds": 60,
+    "versionCode": 1,
+    "version_code": 1,
+    "min_version_code": 1,
+    "force_update": false,
+    "NavigationLink": "0",
+    "vip_v2": {
+      "remove_ads_sku": "netshield_remove_ads",
+      "monthly_sku": "netshield_vip_monthly",
+      "lifetime_sku": "netshield_vip_lifetime",
+      "reward_ladder": [3, 5, 7]
+    }
+  }
+]
