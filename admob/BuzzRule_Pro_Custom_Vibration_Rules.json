@@ -1,0 +1,28 @@
+[
+  {
+    "ads_enabled": false,
+    "admob_network": "0",
+    "ad_test_mode": false,
+    "antiblock": false,
+    "ad_cooldown_seconds": 60,
+    "admobAppId": "ca-app-pub-2410838578391190~9624226922",
+    "admobAppOpenAdId": "ca-app-pub-2410838578391190/4177651098",
+    "admobBannerAdId": "ca-app-pub-2410838578391190/1234280219",
+    "admobInterAdId": "ca-app-pub-2410838578391190/4591071291",
+    "admobInterstitialAdId": "ca-app-pub-2410838578391190/4591071291",
+    "admobRewardAdId": "ca-app-pub-2410838578391190/8921198549",
+    "admobRewardedAdId": "ca-app-pub-2410838578391190/8921198549",
+    "interstitialFreq": 3,
+    "version_code": 1,
+    "versionCode": 1,
+    "min_version_code": 1,
+    "force_update": false,
+    "NavigationLink": "0",
+    "vip_v2": {
+      "remove_ads_sku": "buzzrule_remove_ads",
+      "monthly_sku": "buzzrule_vip_monthly",
+      "lifetime_sku": "buzzrule_vip_lifetime",
+      "reward_ladder": [3, 5, 7]
+    }
+  }
+]
