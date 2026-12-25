@@ -632,6 +632,7 @@
       align-items: center;
       gap: 7px;
       width: 100%;
+      min-width: 0;
     }
 
     .btn {
@@ -640,14 +641,17 @@
       justify-content: center;
       gap: 5px;
       min-height: 40px;
-      padding: 0 11px;
+      min-width: 0;
+      padding: 0 10px;
       border-radius: var(--radius-btn);
       font-family: var(--font);
-      font-size: 12.5px;
+      font-size: 12.2px;
       font-weight: 700;
       text-decoration: none;
       cursor: pointer;
       white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
       transition: transform 0.14s ease, filter 0.18s ease, background-color 0.18s ease, border-color 0.18s ease;
       user-select: none;
     }
@@ -661,7 +665,7 @@
     }
 
     .btn-galaxy {
-      flex: 1 1 auto;
+      flex: 1 1 0;
       background: linear-gradient(135deg, #2563EB 0%, #4F46E5 52%, #7C3AED 100%);
       color: #FFFFFF;
       border: 1px solid rgba(147, 197, 253, 0.35);
@@ -675,6 +679,7 @@
 
     .btn-copy {
       flex: 0 0 auto;
+      padding: 0 11px;
       background: rgba(30, 41, 59, 0.82);
       color: #E2E8F0;
       border: 1px solid rgba(148, 163, 184, 0.26);
@@ -693,16 +698,16 @@
     }
 
     .btn-xiaomi {
-      flex: 0 0 auto;
-      background: rgba(255, 106, 0, 0.12);
+      flex: 1 1 0;
+      background: rgba(255, 106, 0, 0.16);
       color: #FDBA74;
-      border: 1px solid rgba(255, 106, 0, 0.34);
+      border: 1px solid rgba(255, 106, 0, 0.42);
       padding: 0 10px;
     }
 
     .btn-xiaomi:hover {
-      background: rgba(255, 106, 0, 0.22);
-      border-color: rgba(255, 106, 0, 0.62);
+      background: rgba(255, 106, 0, 0.26);
+      border-color: rgba(255, 106, 0, 0.68);
       color: #FFEDD5;
     }
 
@@ -1100,6 +1105,7 @@
       color: #FFE4E6;
     }
     .btn-huawei {
+      flex: 1 1 0;
       background: linear-gradient(135deg, #E11D48 0%, #BE123C 100%);
       color: #FFFFFF !important;
       border-color: rgba(253, 164, 175, 0.35);
@@ -1436,7 +1442,7 @@
         const directStores = 1 + (app.miPkg ? 1 : 0) + (app.hwId ? 1 : 0);
         const storeBadge = directStores > 1
           ? `<span class="store-count-pill">${directStores} Stores</span>`
-          : `<span class="store-count-pill">All Android</span>`;
+          : `<span class="store-count-pill">Stores</span>`;
 
         const galaxyUrl = "https://galaxystore.samsung.com/detail/" + encodeURIComponent(app.pkg);
         const miUrl = app.miPkg ? "https://global.app.mi.com/details?id=" + encodeURIComponent(app.miPkg) : "";
@@ -1474,12 +1480,12 @@
           primaryActionHtml = `
             <button class="btn btn-galaxy" type="button" data-open-stores="${esc(app.id)}">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-              <span>Download App</span>
+              <span>Download</span>
               ${storeBadge}
             </button>
             <button class="btn btn-copy" type="button" data-copy-name="${esc(app.name)}" title="Copy exact app name to search in your Store">
               <svg width="13.5" height="13.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-              <span>Copy Name</span>
+              <span>Copy</span>
             </button>`;
         }
 
