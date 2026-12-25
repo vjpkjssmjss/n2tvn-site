@@ -262,10 +262,10 @@
       </div>
     </section>
 
-    <!-- Top 12 Flagship Apps -->
+    <!-- Top 15 Flagship Apps (V2 & V3) -->
     <section class="card" style="margin-bottom: 18px;">
       <div class="card-head">
-        <div class="card-title">🏆 Top 12 Ứng Dụng Flagship Được Mở / Bấm Tải Nhiều Nhất</div>
+        <div class="card-title">🏆 Top 15 Ứng Dụng Flagship Được Mở / Bấm Tải Nhiều Nhất</div>
         <div class="card-note">Ghi nhận tự động khi khách mở link ?app=&lt;slug&gt; hoặc bấm tải trên web</div>
       </div>
       <div class="apps-grid" id="topAppsGrid"></div>
@@ -305,24 +305,27 @@
       const API = (window.N2TAnalytics && window.N2TAnalytics.apiBase) || "https://abacus.jasoncameron.dev";
 
       const FLAGSHIPS = [
+        { slug: "notchglow", name: "NotchGlow: Dynamic Island Pill", icon: "/apps/icons/notchglow.webp" },
+        { slug: "neonedge", name: "NeonEdge: Edge Panel & Sidebar", icon: "/apps/icons/neonedge.webp" },
+        { slug: "fingerglow", name: "FingerGlow: Fingerprint Live", icon: "/apps/icons/fingerglow.webp" },
+        { slug: "auraaod", name: "AuraAOD: Always-On AMOLED", icon: "/apps/icons/auraaod.webp" },
         { slug: "volstyle", name: "VolStyle: Custom Volume Panel", icon: "/apps/icons/volstyle.webp" },
         { slug: "coverglow", name: "CoverGlow Flip: Z Flip Cover", icon: "/apps/icons/coverglow.webp" },
-        { slug: "auraaod", name: "AuraAOD: Always-On AMOLED", icon: "/apps/icons/auraaod.webp" },
-        { slug: "neonedge", name: "NeonEdge: Edge Panel & Sidebar", icon: "/apps/icons/neonedge.webp" },
+        { slug: "thumbarc", name: "Thumb Arc Launcher: One-Hand", icon: "/apps/icons/thumbarc.webp" },
+        { slug: "motionwall_parallax3d", name: "MotionWall: 3D Depth Parallax", icon: "/apps/icons/motionwall_parallax3d.webp" },
+        { slug: "widgetglow_widgets", name: "WidgetGlow: Glass & Neon Widgets", icon: "/apps/icons/widgetglow_widgets.webp" },
+        { slug: "flipstand_clock", name: "FlipStand: StandBy Desk Clock", icon: "/apps/icons/flipstand_clock.webp" },
+        { slug: "prismedge_borderlight", name: "PrismEdge: 4D Border Light", icon: "/apps/icons/prismedge_borderlight.webp" },
         { slug: "fontaura", name: "FontAura: Stylish Fonts & Bio", icon: "/apps/icons/fontaura.webp" },
-        { slug: "fingerglow", name: "FingerGlow: Fingerprint Live", icon: "/apps/icons/fingerglow.webp" },
         { slug: "maxvol", name: "MaxVol Pro: Volume Booster", icon: "/apps/icons/maxvol.webp" },
         { slug: "chargeglow", name: "ChargeGlow: Battery Animation", icon: "/apps/icons/chargeglow.webp" },
-        { slug: "notchglow", name: "NotchGlow: Dynamic Island Pill", icon: "/apps/icons/notchglow.webp" },
-        { slug: "thumbarc", name: "ThumbArc: One-Hand Launcher", icon: "/apps/icons/thumbarc.webp" },
         { slug: "gameturbo", name: "Game Turbo: Crosshair & FPS", icon: "/apps/icons/gameturbo.webp" },
-        { slug: "waveclean", name: "WaveClean: Speaker Cleaner", icon: "/apps/icons/waveclean.webp" },
       ];
 
       // Enrich flagship names/icons from live apps-data.js if available
       const allApps = (window.N2T_STORE_DATA && Array.isArray(window.N2T_STORE_DATA.apps)) ? window.N2T_STORE_DATA.apps : [];
       for (const f of FLAGSHIPS) {
-        const hit = allApps.find(a => (a.slug || "").toLowerCase() === f.slug || (a.id || "").toLowerCase().includes(f.slug));
+        const hit = allApps.find(a => (a.slug || "").toLowerCase() === f.slug || (a.id || "").toLowerCase() === f.slug || (a.id || "").toLowerCase().includes(f.slug));
         if (hit) {
           f.name = hit.name;
           if (hit.icon) f.icon = hit.icon;
@@ -346,7 +349,8 @@
           const y = d.getFullYear();
           const m = String(d.getMonth() + 1).padStart(2, "0");
           const dd = String(d.getDate()).padStart(2, "0");
-          out.push({ key: `day_${y}${m}${dd}`, label: `${dd}/${m}`, full: `${dd}/${m}/${y}`, isToday: i === 0 });
+          const ymd = Number(`${y}${m}${dd}`);
+          out.push({ key: `day_${y}${m}${dd}`, ymd, label: `${dd}/${m}`, full: `${dd}/${m}/${y}`, isToday: i === 0 });
         }
         return out;
       }
@@ -354,27 +358,31 @@
       async function getVal(key, attempt = 0) {
         try {
           const r = await fetch(`${API}/get/${NS}/${key}`, { cache: "no-store" });
-          if (r.status === 429 && attempt < 2) {
-            await new Promise(res => setTimeout(res, 450 * (attempt + 1)));
+          if (r.status === 429 && attempt < 4) {
+            await new Promise(res => setTimeout(res, 1100 * (attempt + 1)));
             return getVal(key, attempt + 1);
           }
           if (!r.ok) return 0;
           const j = await r.json();
           return Number(j.value || 0);
         } catch (_) {
+          if (attempt < 2) {
+            await new Promise(res => setTimeout(res, 900 * (attempt + 1)));
+            return getVal(key, attempt + 1);
+          }
           return 0;
         }
       }
 
       async function fetchMany(keys) {
         const out = {};
-        const batchSize = 5;
+        const batchSize = 3;
         for (let i = 0; i < keys.length; i += batchSize) {
           const slice = keys.slice(i, i + batchSize);
           const pairs = await Promise.all(slice.map(async k => [k, await getVal(k)]));
           for (const [k, v] of pairs) out[k] = v;
           if (i + batchSize < keys.length) {
-            await new Promise(res => setTimeout(res, 160));
+            await new Promise(res => setTimeout(res, 280));
           }
         }
         return out;
@@ -406,12 +414,14 @@
         refreshBtn.textContent = "⏳ Đang tải...";
 
         const days14 = vnDateList(14);
+        // Analytics launched 2026-12-22 — skip earlier zero days to cut API burst calls!
+        const activeDayKeys = days14.filter(d => d.ymd >= 20261222).map(d => d.key);
         const keys = [
           "total_views", "page_home", "page_apps",
           "src_youtube", "src_facebook", "src_tiktok", "src_instagram", "src_google", "src_direct",
           "dev_samsung", "dev_android", "dev_ios", "dev_desktop",
           "click_galaxy_store", "click_getapps", "click_store_total",
-          ...days14.map(d => d.key),
+          ...activeDayKeys,
           ...FLAGSHIPS.map(f => "app_" + f.slug),
         ];
 
@@ -472,7 +482,7 @@
         // Pages & Store clicks
         renderBars("pagesBars", [
           { label: "Bio Hub /apps/ (Phễu video 3 kênh)", val: data.page_apps || 0, color: "#38BDF8" },
-          { label: "Trang chủ n2tvn.com/ (169+ Apps)", val: data.page_home || 0, color: "#818CF8" },
+          { label: `Trang chủ n2tvn.com/ (${allApps.length || 179} Apps)`, val: data.page_home || 0, color: "#818CF8" },
           { label: "Bấm tải Samsung Galaxy Store", val: data.click_galaxy_store || 0, color: "#22C55E" },
           { label: "Bấm tải Xiaomi GetApps", val: data.click_getapps || 0, color: "#F59E0B" },
         ], Math.max(1, (data.page_apps || 0) + (data.page_home || 0)));
@@ -551,7 +561,7 @@
       syncIgnoreBtn();
       updateUtm();
       loadAll();
-      setInterval(loadAll, 60000);
+      setInterval(loadAll, 120000);
     })();
   </script>
 </body>
