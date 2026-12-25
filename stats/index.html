@@ -236,7 +236,7 @@
 
       <div class="card">
         <div class="card-head">
-          <div class="card-title">🚀 Phễu nguồn Traffic (3 kênh Media & Tìm kiếm)</div>
+          <div class="card-title">🚀 Phễu nguồn Traffic (4 kênh Media & Tìm kiếm)</div>
           <div class="card-note">Tự nhận diện Referrer & ?src=</div>
         </div>
         <div class="list-bars" id="sourcesBars"></div>
@@ -271,11 +271,11 @@
       <div class="apps-grid" id="topAppsGrid"></div>
     </section>
 
-    <!-- Quick UTM Link Generator for YouTube / Facebook / TikTok -->
+    <!-- Quick UTM Link Generator for YouTube / Facebook / TikTok / Pinterest -->
     <section class="card">
       <div class="card-head">
-        <div class="card-title">🔗 Tạo nhanh Link đo nguồn cho YouTube / Facebook / TikTok</div>
-        <div class="card-note">Dán vào mô tả hoặc bình luận ghim để thống kê biết chính xác kênh nào kéo khách mạnh nhất</div>
+        <div class="card-title">🔗 Tạo nhanh Link đo nguồn cho YouTube / Facebook / TikTok / Pinterest</div>
+        <div class="card-note">Dán vào mô tả, bình luận ghim hoặc Destination Link của Pin để thống kê biết chính xác kênh nào kéo khách mạnh nhất</div>
       </div>
       <div class="utm-box">
         <select id="utmAppSelect"></select>
@@ -283,6 +283,7 @@
           <option value="youtube">YouTube Shorts (@n2tstudioapps)</option>
           <option value="facebook">Facebook Reels (N2T Studio Apps)</option>
           <option value="tiktok">TikTok (@n2tstudioapps)</option>
+          <option value="pinterest">Pinterest (@n2tstudioapps)</option>
           <option value="instagram">Instagram (@n2tstudio)</option>
         </select>
         <input type="text" id="utmOutput" readonly />
@@ -418,7 +419,7 @@
         const activeDayKeys = days14.filter(d => d.ymd >= 20261222).map(d => d.key);
         const keys = [
           "total_views", "page_home", "page_apps",
-          "src_youtube", "src_facebook", "src_tiktok", "src_instagram", "src_google", "src_direct",
+          "src_youtube", "src_facebook", "src_tiktok", "src_pinterest", "src_instagram", "src_google", "src_direct",
           "dev_samsung", "dev_android", "dev_ios", "dev_desktop",
           "click_galaxy_store", "click_getapps", "click_store_total",
           ...activeDayKeys,
@@ -466,6 +467,7 @@
           { label: "YouTube Shorts (@n2tstudioapps)", val: data.src_youtube || 0, color: "#EF4444" },
           { label: "Facebook Reels (N2T Studio Apps)", val: data.src_facebook || 0, color: "#3B82F6" },
           { label: "TikTok (@n2tstudioapps)", val: data.src_tiktok || 0, color: "#06B6D4" },
+          { label: "Pinterest (@n2tstudioapps)", val: data.src_pinterest || 0, color: "#E60023" },
           { label: "Instagram (@n2tstudio)", val: data.src_instagram || 0, color: "#EC4899" },
           { label: "Tìm kiếm Google / Search", val: data.src_google || 0, color: "#22C55E" },
           { label: "Truy cập trực tiếp / Khác", val: data.src_direct || 0, color: "#94A3B8" },

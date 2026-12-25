@@ -50,6 +50,7 @@
     if (/youtube|youtu\.be|\byt\b/.test(combined)) return "youtube";
     if (/facebook|fb\.com|fb\.me|l\.facebook|m\.facebook|instagram\.com\/.*fb|\bfb\b/.test(combined)) return "facebook";
     if (/tiktok|vm\.tiktok|vt\.tiktok|\btt\b/.test(combined)) return "tiktok";
+    if (/pinterest|pin\.it|\bpin\b/.test(combined)) return "pinterest";
     if (/instagram|l\.instagram|\big\b/.test(combined)) return "instagram";
     if (/google\.|bing\.|duckduckgo\.|yahoo\.|yandex\.|baidu\.|search/.test(combined)) return "google";
     return "direct";
