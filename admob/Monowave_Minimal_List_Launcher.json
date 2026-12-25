@@ -1,15 +1,17 @@
-{
-  "appName": "Monowave: Minimal List Launcher",
-  "packageName": "com.n2tstudio.monowave.launcher",
-  "admob_network": "0",
-  "banner_id": "",
-  "interstitial_id": "",
-  "rewarded_id": "",
-  "app_open_id": "",
-  "interstitialFreq": 3,
-  "cooldownSeconds": 60,
-  "versionCode": 1,
-  "forceUpdate": false,
-  "NavigationLink": "0",
-  "storeUrl": "https://galaxystore.samsung.com/detail/com.n2tstudio.monowave.launcher"
-}
+[
+  {
+    "admob_network": "0",
+    "yandex_backfill_enabled": "0",
+    "admob_app_id": "ca-app-pub-2410838578391190~7878821443",
+    "admobAppOpenAdId": "ca-app-pub-2410838578391190/8410826994",
+    "admobBannerAdId": "ca-app-pub-2410838578391190/6735104048",
+    "admobInterAdId": "ca-app-pub-2410838578391190/7097745329",
+    "admobInterstitialAdId": "ca-app-pub-2410838578391190/7097745329",
+    "admobNativeAdId": "ca-app-pub-2410838578391190/9232954071",
+    "admobRewardAdId": "ca-app-pub-2410838578391190/4108940700",
+    "admobRewardedAdId": "ca-app-pub-2410838578391190/4108940700",
+    "interstitialFreq": 3,
+    "versionCode": 1,
+    "NavigationLink": "0"
+  }
+]
