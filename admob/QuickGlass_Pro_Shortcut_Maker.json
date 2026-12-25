@@ -1,0 +1,34 @@
+[
+  {
+    "ads_enabled": false,
+    "admob_network": "0",
+    "ad_test_mode": false,
+    "antiblock": false,
+    "ad_cooldown_seconds": 60,
+    "admobAppId": "ca-app-pub-2410838578391190~7495678065",
+    "admobAppOpenAdId": "ca-app-pub-2410838578391190/7536729020",
+    "admobBannerAdId": "ca-app-pub-2410838578391190/6543532351",
+    "admobInterAdId": "ca-app-pub-2410838578391190/5230450689",
+    "admobInterstitialAdId": "ca-app-pub-2410838578391190/5230450689",
+    "admobRewardAdId": "ca-app-pub-2410838578391190/3837157169",
+    "admobRewardedAdId": "ca-app-pub-2410838578391190/3837157169",
+    "interstitialFreq": 3,
+    "versionCode": 1,
+    "version_code": 1,
+    "min_version_code": 1,
+    "force_update": false,
+    "NavigationLink": "0",
+    "privacy_url": "https://n2tvn.com/privacy/QuickGlass_Pro_Shortcut_Maker_Privacy.html",
+    "vip_v2": {
+      "remove_ads_sku": "quickglass_remove_ads",
+      "monthly_sku": "quickglass_vip_monthly",
+      "lifetime_sku": "quickglass_vip_lifetime",
+      "reward_ladder": [3, 5, 7]
+    },
+    "cross_promo": [
+      "com.n2tstudio.callglass.contacts",
+      "com.n2tstudio.dayglass.widgets",
+      "com.n2tstudio.tilecraft.tiles"
+    ]
+  }
+]
