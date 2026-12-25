@@ -1,0 +1,28 @@
+[
+  {
+    "ads_enabled": false,
+    "admob_network": "0",
+    "ad_test_mode": false,
+    "antiblock": false,
+    "ad_cooldown_seconds": 60,
+    "admobAppId": "ca-app-pub-2410838578391190~1425851900",
+    "admobAppOpenAdId": "ca-app-pub-2410838578391190/3441961952",
+    "admobBannerAdId": "ca-app-pub-2410838578391190/6095724655",
+    "admobInterAdId": "ca-app-pub-2410838578391190/4782642983",
+    "admobInterstitialAdId": "ca-app-pub-2410838578391190/4782642983",
+    "admobRewardAdId": "ca-app-pub-2410838578391190/3469561312",
+    "admobRewardedAdId": "ca-app-pub-2410838578391190/3469561312",
+    "interstitialFreq": 3,
+    "version_code": 1,
+    "versionCode": 1,
+    "min_version_code": 1,
+    "force_update": false,
+    "NavigationLink": "0",
+    "vip_v2": {
+      "remove_ads_sku": "stayglow_remove_ads",
+      "monthly_sku": "stayglow_vip_monthly",
+      "lifetime_sku": "stayglow_vip_lifetime",
+      "reward_ladder": [3, 5, 7]
+    }
+  }
+]
