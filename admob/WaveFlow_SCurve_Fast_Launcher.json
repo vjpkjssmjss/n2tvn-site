@@ -1,0 +1,11 @@
+{
+  "admob_network": "0",
+  "banner_id": "",
+  "interstitial_id": "",
+  "rewarded_id": "",
+  "app_open_id": "",
+  "interstitialFreq": 3,
+  "versionCode": 1,
+  "updateUrl": "https://apps.samsung.com/appquery/appDetail.as?appId=com.n2tstudio.waveflow.launcher",
+  "NavigationLink": "0"
+}
