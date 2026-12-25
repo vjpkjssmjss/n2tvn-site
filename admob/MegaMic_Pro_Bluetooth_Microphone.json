@@ -1,0 +1,33 @@
+[
+  {
+    "ads_enabled": false,
+    "admob_network": "0",
+    "ad_test_mode": false,
+    "antiblock": false,
+    "admobAppId": "ca-app-pub-2410838578391190~8776970147",
+    "admobAppOpenAdId": "ca-app-pub-2410838578391190/4238959338",
+    "admobBannerAdId": "ca-app-pub-2410838578391190/9848352549",
+    "admobInterAdId": "ca-app-pub-2410838578391190/6595503245",
+    "admobInterstitialAdId": "ca-app-pub-2410838578391190/6595503245",
+    "admobRewardAdId": "ca-app-pub-2410838578391190/6150806806",
+    "admobRewardedAdId": "ca-app-pub-2410838578391190/6150806806",
+    "interstitialFreq": 3,
+    "ad_cooldown_seconds": 60,
+    "versionCode": 1,
+    "version_code": 1,
+    "min_version_code": 1,
+    "force_update": false,
+    "NavigationLink": "0",
+    "vip_v2": {
+      "remove_ads_sku": "megamic_remove_ads",
+      "monthly_sku": "megamic_vip_monthly",
+      "lifetime_sku": "megamic_vip_lifetime",
+      "reward_ladder": [3, 5, 7]
+    },
+    "cross_promo": [
+      "com.n2tstudio.blueswitch.bluetooth",
+      "com.n2tstudio.maxvol.booster",
+      "com.n2tstudio.sonichz.tone"
+    ]
+  }
+]
