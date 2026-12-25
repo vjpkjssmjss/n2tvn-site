@@ -467,22 +467,56 @@
     }
 
     .q-chip {
-      border: 1px solid var(--border);
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      border: 1px solid var(--border-strong);
       background: var(--surface);
-      color: var(--text-2);
-      padding: 5px 13px;
+      color: var(--text);
+      padding: 8px 15px;
       border-radius: 999px;
-      font-size: 0.78rem;
-      font-weight: 600;
+      font-size: 0.84rem;
+      font-weight: 700;
       cursor: pointer;
       transition: all 0.16s ease;
     }
 
-    .q-chip:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-      transform: translateY(-1px);
+    .q-chip .q-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
     }
+
+    .q-chip .q-cnt {
+      font-size: 0.74rem;
+      font-weight: 700;
+      opacity: 0.78;
+    }
+
+    .q-chip.q-ss {
+      border-color: rgba(59, 130, 246, 0.48);
+      background: rgba(37, 99, 235, 0.16);
+    }
+    .q-chip.q-ss:hover { border-color: #60a5fa; background: rgba(37, 99, 235, 0.28); transform: translateY(-1px); }
+
+    .q-chip.q-mi {
+      border-color: rgba(255, 106, 0, 0.5);
+      background: rgba(255, 106, 0, 0.15);
+    }
+    .q-chip.q-mi:hover { border-color: #ff6a00; background: rgba(255, 106, 0, 0.28); transform: translateY(-1px); }
+
+    .q-chip.q-hw {
+      border-color: rgba(244, 63, 94, 0.48);
+      background: rgba(225, 29, 72, 0.15);
+    }
+    .q-chip.q-hw:hover { border-color: #fb7185; background: rgba(225, 29, 72, 0.28); transform: translateY(-1px); }
+
+    .q-chip.q-other {
+      border-color: rgba(16, 185, 129, 0.46);
+      background: rgba(16, 185, 129, 0.14);
+    }
+    .q-chip.q-other:hover { border-color: #34d399; background: rgba(16, 185, 129, 0.26); transform: translateY(-1px); }
 
     /* Interactive Dual-Row App Icon Ribbon */
     .marquee-shell {
@@ -1624,13 +1658,27 @@
           <div class="hero-dropdown" id="heroDropdown" role="listbox"></div>
         </div>
 
-        <div class="quick-chips" id="quickChips">
-          <button class="q-chip" data-quick="new" type="button">✨ New Dec 2026</button>
-          <button class="q-chip" data-quick="launcher" type="button">🚀 Launchers</button>
-          <button class="q-chip" data-quick="LiquidOS" type="button">LiquidOS 27</button>
-          <button class="q-chip" data-quick="NeonEdge" type="button">NeonEdge</button>
-          <button class="q-chip" data-quick="Wallpaper" type="button">4D Wallpapers</button>
-          <button class="q-chip" data-quick="game" type="button">🎮 3D Games</button>
+        <div class="quick-chips" id="quickChips" aria-label="Choose your phone brand">
+          <button class="q-chip q-ss" data-quick-store="samsung" type="button">
+            <span class="q-dot" style="background:#3b82f6"></span>
+            <span>Samsung Galaxy</span>
+            <span class="q-cnt" id="qSsCnt">(193)</span>
+          </button>
+          <button class="q-chip q-mi" data-quick-store="xiaomi" type="button">
+            <span class="q-dot" style="background:#ff6a00"></span>
+            <span>Xiaomi / Redmi</span>
+            <span class="q-cnt" id="qMiCnt">(57)</span>
+          </button>
+          <button class="q-chip q-hw" data-quick-store="huawei" type="button">
+            <span class="q-dot" style="background:#f43f5e"></span>
+            <span>Huawei / Honor</span>
+            <span class="q-cnt" id="qHwCnt">(20)</span>
+          </button>
+          <a class="q-chip q-other" href="/apps/">
+            <span class="q-dot" style="background:#10b981"></span>
+            <span>OPPO / vivo / Android</span>
+            <span class="q-cnt">&rarr;</span>
+          </a>
         </div>
       </div>
 
@@ -2423,15 +2471,18 @@
         if (!e.target.closest('.hero-search-wrap')) heroDrop.classList.remove('open');
       });
 
-      // Quick suggestion chips
-      el('quickChips').querySelectorAll('[data-quick]').forEach((btn) => {
+      // Phone brand quick-select chips right under Hero search bar
+      const qSsCnt = el('qSsCnt');
+      const qMiCnt = el('qMiCnt');
+      const qHwCnt = el('qHwCnt');
+      if (qSsCnt) qSsCnt.textContent = `(${CATALOG.length})`;
+      if (qMiCnt) qMiCnt.textContent = `(${CATALOG.filter((a) => Boolean(a.miPkg)).length})`;
+      if (qHwCnt) qHwCnt.textContent = `(${CATALOG.filter((a) => Boolean(a.hwId)).length})`;
+
+      el('quickChips').querySelectorAll('[data-quick-store]').forEach((btn) => {
         btn.addEventListener('click', () => {
-          const val = btn.getAttribute('data-quick');
-          if (['new', 'launcher', 'game', 'audio', 'utility', 'personalization'].includes(val)) {
-            jumpToFilter(val, '');
-          } else {
-            jumpToFilter('all', val);
-          }
+          state.store = btn.getAttribute('data-quick-store') || 'all';
+          jumpToFilter('all', '');
         });
       });
 
