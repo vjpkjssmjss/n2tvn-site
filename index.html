@@ -327,48 +327,19 @@
 
     .mobile-drawer a:hover { background: rgba(56, 189, 248, 0.12); color: var(--accent); }
 
-    /* Hero Section */
+    /* Hero Section (Ultra-Minimal) */
     .hero {
-      padding: 46px 0 28px;
+      padding: 16px 0 10px;
       text-align: center;
     }
 
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 9px;
-      padding: 6px 15px 6px 11px;
-      border-radius: 999px;
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: var(--text-2);
-      background: var(--surface);
-      border: 1px solid var(--border-strong);
-      box-shadow: inset 0 1px 0 var(--border-specular), var(--shadow-sm);
-      margin-bottom: 18px;
-    }
-
-    .live-dot {
-      width: 9px;
-      height: 9px;
-      border-radius: 50%;
-      background: #10b981;
-      box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.22), 0 0 12px #10b981;
-      animation: pulse 2.2s infinite;
-    }
-
-    @keyframes pulse {
-      0%, 100% { transform: scale(1); opacity: 1; }
-      50% { transform: scale(1.18); opacity: 0.78; }
-    }
-
     .hero h1 {
-      margin: 0 auto 14px;
-      max-width: 920px;
-      font-size: clamp(2.15rem, 4.7vw, 3.7rem);
-      line-height: 1.08;
+      margin: 0 auto 12px;
+      max-width: 780px;
+      font-size: clamp(1.22rem, 2.2vw, 1.65rem);
+      line-height: 1.2;
       font-weight: 800;
-      letter-spacing: -0.04em;
+      letter-spacing: -0.025em;
     }
 
     .gradient-text {
@@ -1565,8 +1536,8 @@
       .brand-count { display: none; }
       .pill-btn { height: 35px; min-width: 35px; padding: 0 9px; font-size: 0.76rem; }
       .container { padding: 0 15px; }
-      .hero { padding: 30px 0 22px; }
-      .hero h1 { font-size: 1.92rem; }
+      .hero { padding: 12px 0 8px; }
+      .hero h1 { font-size: 1.15rem; }
       .hero-search-bar { padding: 5px 6px 5px 13px; border-radius: 16px; }
       .hero-search-go { height: 38px; padding: 0 14px; font-size: 0.82rem; }
       .cat-bento { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
@@ -1626,7 +1597,7 @@
     </header>
 
     <nav class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation">
-      <a href="/apps/">Apps Hub (Top 12)</a>
+      <a href="/apps/">Apps Hub (193 Apps)</a>
       <a href="#spotlight" data-i18n="nav_spotlight">Spotlight</a>
       <a href="#catalog" data-i18n="nav_catalog">Catalog</a>
       <a href="#ecosystem" data-i18n="nav_ecosystem">Stores</a>
@@ -1639,18 +1610,9 @@
   <main id="top">
     <section class="hero">
       <div class="container">
-        <div class="eyebrow">
-          <span class="live-dot"></span>
-          <span data-i18n="hero_eyebrow">TRUONG GIANG INVESTMENT CONSTRUCTION ONE MEMBER COMPANY LIMITED • N2T Studio • 193+ Releases</span>
-        </div>
-
         <h1 data-i18n-html="hero_title">
-          Crafting <span class="gradient-text">Next-Gen Android</span><br>Apps, Launchers &amp; 3D Games
+          <span class="gradient-text">Free Android &amp; Galaxy Apps</span> &middot; 193+ Releases
         </h1>
-
-        <p class="hero-lead" data-i18n="hero_lead">
-          Fast native Android software, liquid-glass launchers, 4D AMOLED widgets, audio utilities, and 3D games — find any release instantly below.
-        </p>
 
         <!-- Zero-Friction Instant Search Bar right in Hero -->
         <div class="hero-search-wrap">
@@ -1984,7 +1946,7 @@
         en: {
           nav_spotlight: 'Spotlight', nav_catalog: 'Catalog', nav_ecosystem: 'Stores', nav_standards: 'Standards', nav_support: 'Support',
           hero_eyebrow: `TRUONG GIANG INVESTMENT CONSTRUCTION ONE MEMBER COMPANY LIMITED • N2T Studio • ${CATALOG.length}+ Releases`,
-          hero_title: 'Crafting <span class="gradient-text">Next-Gen Android</span><br>Apps, Launchers &amp; 3D Games',
+          hero_title: `<span class="gradient-text">Free Android &amp; Galaxy Apps</span> &middot; ${CATALOG.length}+ Releases`,
           hero_lead: 'Fast native Android software, liquid-glass launchers, 4D AMOLED widgets, audio utilities, and 3D games — find any release instantly below.',
           hero_explore: 'Explore All',
           spot_kicker: "Editor's Spotlight", spot_title: 'Flagship & Newest Releases',
@@ -2004,7 +1966,7 @@
         vi: {
           nav_spotlight: 'Nổi bật', nav_catalog: 'Kho ứng dụng', nav_ecosystem: 'Hệ sinh thái', nav_standards: 'Tiêu chuẩn', nav_support: 'Hỗ trợ',
           hero_eyebrow: `TRUONG GIANG INVESTMENT CONSTRUCTION ONE MEMBER COMPANY LIMITED • N2T Studio • ${CATALOG.length}+ Sản Phẩm`,
-          hero_title: 'Sáng Tạo <span class="gradient-text">Ứng Dụng Android</span><br>Launcher, Widget &amp; Game 3D',
+          hero_title: `<span class="gradient-text">Ứng Dụng Android &amp; Galaxy Miễn Phí</span> &middot; ${CATALOG.length}+ Sản Phẩm`,
           hero_lead: 'Ứng dụng Android thuần tốc độ cao, Launcher kính lỏng, Widget 4D AMOLED, công cụ âm thanh và game 3D — tìm nhanh bất kỳ sản phẩm nào ngay bên dưới.',
           hero_explore: 'Xem tất cả',
           spot_kicker: 'Tiêu Điểm Mới Nhất', spot_title: 'Siêu Phẩm & Bản Ra Mắt Mới',

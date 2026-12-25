@@ -315,6 +315,21 @@
         border-color: rgba(255, 106, 0, 0.68);
       }
 
+      .n2t-sm-btn-huawei {
+        flex: 1 1 145px;
+        background: rgba(225, 29, 72, 0.16);
+        color: #FDA4AF !important;
+        border-color: rgba(244, 63, 94, 0.45);
+      }
+      html[data-theme="light"] .n2t-sm-btn-huawei {
+        color: #BE123C !important;
+        background: rgba(225, 29, 72, 0.1);
+      }
+      .n2t-sm-btn-huawei:hover {
+        background: rgba(225, 29, 72, 0.26);
+        border-color: rgba(244, 63, 94, 0.72);
+      }
+
       .n2t-sm-btn-ghost {
         flex: 1 1 105px;
         background: var(--sm-surface);
@@ -981,7 +996,13 @@
     const miHtml = app.miPkg
       ? `<a class="n2t-sm-btn n2t-sm-btn-xiaomi" href="https://global.app.mi.com/details?id=${encodeURIComponent(app.miPkg)}" target="_blank" rel="noopener noreferrer" title="Download on Xiaomi GetApps">
            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-           <span>GetApps</span>
+           <span>Xiaomi GetApps</span>
+         </a>`
+      : "";
+    const hwHtml = app.hwId
+      ? `<a class="n2t-sm-btn n2t-sm-btn-huawei" href="https://appgallery.huawei.com/app/C${encodeURIComponent(app.hwId)}" target="_blank" rel="noopener noreferrer" title="Download on Huawei AppGallery (Works on Huawei &amp; any Android)">
+           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+           <span>AppGallery</span>
          </a>`
       : "";
 
@@ -1089,6 +1110,7 @@
           <span>Download on Galaxy Store</span>
         </a>
         ${miHtml}
+        ${hwHtml}
         <button type="button" class="n2t-sm-btn n2t-sm-btn-ghost" id="n2tSmCopyName">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
           <span>Copy Name</span>

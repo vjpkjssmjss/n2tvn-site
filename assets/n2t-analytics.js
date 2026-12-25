@@ -131,6 +131,16 @@
         hit("click_store_total");
         return;
       }
+      if (/appgallery\.huawei\.com/i.test(href)) {
+        hit("click_huawei_store");
+        hit("click_store_total");
+        return;
+      }
+      if (/rustore\.ru/i.test(href)) {
+        hit("click_rustore");
+        hit("click_store_total");
+        return;
+      }
     }
     const card = e.target && e.target.closest ? e.target.closest("[data-app-id],[data-slug]") : null;
     if (card) {
