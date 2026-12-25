@@ -1697,6 +1697,7 @@
             </div>
           </div>
 
+          <div class="filters-row" id="storeFilterRow" role="tablist" aria-label="Filter by phone brand or store" style="margin-bottom:8px;padding-bottom:8px;border-bottom:1px solid var(--border);"></div>
           <div class="filters-row" id="filterRow" role="tablist" aria-label="Category filters"></div>
         </div>
 
@@ -1928,11 +1929,18 @@
   <script src="/assets/n2t-analytics.js?v=20261225b" defer></script>
   <script>
     (function () {
-      const CATALOG = Array.isArray(window.N2T_CATALOG) ? window.N2T_CATALOG : [];
+      const STORE_APPS = (window.N2T_STORE_DATA && Array.isArray(window.N2T_STORE_DATA.apps)) ? window.N2T_STORE_DATA.apps : [];
+      const STORE_BY_PKG = new Map(STORE_APPS.map((a) => [a.pkg, a]));
+      const STORE_BY_ID = new Map(STORE_APPS.map((a) => [a.id, a]));
+      const CATALOG = (Array.isArray(window.N2T_CATALOG) ? window.N2T_CATALOG : []).map((a) => {
+        const meta = STORE_BY_PKG.get(a.pkg) || STORE_BY_ID.get(a.id) || {};
+        return Object.assign({}, a, { miPkg: meta.miPkg || null, hwId: meta.hwId || null });
+      });
       const PAGE_SIZE = 24;
 
       const state = {
         filter: 'all',
+        store: 'all',
         search: '',
         sort: 'featured',
         view: localStorage.getItem('n2t-view') || 'grid',
@@ -2203,13 +2211,50 @@
         el('dropClusterCard').addEventListener('click', () => jumpToFilter('new'));
       }
 
+      const STORE_FILTER_META = [
+        { key: 'all', label: '📱 All Phones', labelVi: '📱 Tất cả dòng máy', dot: '#38bdf8' },
+        { key: 'samsung', label: 'Samsung Galaxy', labelVi: 'Samsung Galaxy', dot: '#3b82f6' },
+        { key: 'xiaomi', label: 'Xiaomi / Redmi', labelVi: 'Xiaomi / Redmi', dot: '#ff6a00' },
+        { key: 'huawei', label: 'Huawei / AppGallery', labelVi: 'Huawei / AppGallery', dot: '#f43f5e' }
+      ];
+
+      function matchesStore(a, st) {
+        if (!st || st === 'all' || st === 'samsung') return true;
+        if (st === 'xiaomi') return Boolean(a.miPkg);
+        if (st === 'huawei') return Boolean(a.hwId);
+        return true;
+      }
+
       // Filters
       function buildFilters() {
         const isVi = state.lang === 'vi';
+        const storeRow = el('storeFilterRow');
+        if (storeRow) {
+          storeRow.innerHTML = STORE_FILTER_META.map((s) => {
+            const cnt = CATALOG.filter((a) => matchesStore(a, s.key)).length;
+            return `
+              <button class="filter-pill ${s.key === state.store ? 'active' : ''}" data-store="${s.key}" type="button">
+                <span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${s.dot};margin-right:2px;"></span>
+                <span>${esc(isVi ? s.labelVi : s.label)}</span>
+                <span class="pill-count">${cnt}</span>
+              </button>
+            `;
+          }).join('');
+          storeRow.querySelectorAll('.filter-pill').forEach((btn) => {
+            btn.addEventListener('click', () => {
+              state.store = btn.getAttribute('data-store');
+              state.visibleCount = PAGE_SIZE;
+              buildFilters();
+              renderCatalog();
+            });
+          });
+        }
+
         const countFor = (k) => {
-          if (k === 'all') return CATALOG.length;
-          if (k === 'new') return CATALOG.filter((a) => a.isNew).length;
-          return CATALOG.filter((a) => a.category === k).length;
+          const base = CATALOG.filter((a) => matchesStore(a, state.store));
+          if (k === 'all') return base.length;
+          if (k === 'new') return base.filter((a) => a.isNew).length;
+          return base.filter((a) => a.category === k).length;
         };
 
         el('filterRow').innerHTML = CATEGORY_META.map((c) => `
@@ -2232,10 +2277,11 @@
       function searchApps(query, filterKey) {
         const q = (query || '').trim().toLowerCase();
         return CATALOG.filter((a) => {
+          if (!matchesStore(a, state.store)) return false;
           if (filterKey === 'new' && !a.isNew) return false;
           if (filterKey && filterKey !== 'all' && filterKey !== 'new' && a.category !== filterKey) return false;
           if (q) {
-            const hay = (a.name + ' ' + a.desc + ' ' + a.pkg + ' ' + a.tag + ' ' + a.category).toLowerCase();
+            const hay = (a.name + ' ' + a.desc + ' ' + a.pkg + ' ' + (a.miPkg || '') + ' ' + a.tag + ' ' + a.category).toLowerCase();
             if (!hay.includes(q)) return false;
           }
           return true;
@@ -2281,7 +2327,7 @@
               <button class="btn-secondary" id="resetBtn" type="button">${isVi ? 'Đặt lại bộ lọc' : 'Reset Search & Filters'}</button>
             </div>
           `;
-          el('resetBtn').addEventListener('click', () => jumpToFilter('all', ''));
+          el('resetBtn').addEventListener('click', () => { state.store = 'all'; jumpToFilter('all', ''); });
           return;
         }
 

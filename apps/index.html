@@ -1041,6 +1041,71 @@
       font-weight: 700;
       margin-left: 4px;
     }
+
+    /* Phone Brand / Store Filter Bar */
+    .store-tabs-row {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding: 2px 0 9px;
+      margin-bottom: 4px;
+    }
+    .store-tabs-row::-webkit-scrollbar { display: none; }
+    .store-tab-btn {
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 13px;
+      border-radius: 12px;
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      background: rgba(15, 23, 42, 0.78);
+      color: var(--text-soft);
+      font-family: var(--font);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .store-tab-btn:hover {
+      border-color: rgba(56, 189, 248, 0.5);
+      color: #FFFFFF;
+    }
+    .store-tab-btn .st-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .store-tab-btn.active[data-store="all"] {
+      background: rgba(56, 189, 248, 0.18);
+      border-color: #38BDF8;
+      color: #FFFFFF;
+    }
+    .store-tab-btn.active[data-store="samsung"] {
+      background: linear-gradient(135deg, rgba(37, 99, 235, 0.34), rgba(124, 58, 237, 0.28));
+      border-color: #60A5FA;
+      color: #FFFFFF;
+    }
+    .store-tab-btn.active[data-store="xiaomi"] {
+      background: rgba(255, 106, 0, 0.24);
+      border-color: #FF6A00;
+      color: #FFEDD5;
+    }
+    .store-tab-btn.active[data-store="huawei"] {
+      background: rgba(225, 29, 72, 0.24);
+      border-color: #F43F5E;
+      color: #FFE4E6;
+    }
+    .btn-huawei {
+      background: linear-gradient(135deg, #E11D48 0%, #BE123C 100%);
+      color: #FFFFFF !important;
+      border-color: rgba(253, 164, 175, 0.35);
+      box-shadow: 0 6px 18px rgba(225, 29, 72, 0.28);
+    }
+    .btn-huawei:hover { filter: brightness(1.08); }
   </style>
 </head>
 <body>
@@ -1079,6 +1144,29 @@
         >
         <button id="searchClear" class="search-clear" type="button" aria-label="Clear search">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div id="storeFilterRow" class="store-tabs-row" role="tablist" aria-label="Filter by phone brand or store">
+        <button class="store-tab-btn active" type="button" role="tab" aria-selected="true" data-store="all">
+          <span class="st-dot" style="background:#38BDF8"></span>
+          <span>All Phones</span>
+          <span id="stAllCnt" class="pill-count">(193)</span>
+        </button>
+        <button class="store-tab-btn" type="button" role="tab" aria-selected="false" data-store="samsung">
+          <span class="st-dot" style="background:#3B82F6"></span>
+          <span>Samsung Galaxy</span>
+          <span id="stSsCnt" class="pill-count">(193)</span>
+        </button>
+        <button class="store-tab-btn" type="button" role="tab" aria-selected="false" data-store="xiaomi">
+          <span class="st-dot" style="background:#FF6A00"></span>
+          <span>Xiaomi / Redmi</span>
+          <span id="stMiCnt" class="pill-count">(57)</span>
+        </button>
+        <button class="store-tab-btn" type="button" role="tab" aria-selected="false" data-store="huawei">
+          <span class="st-dot" style="background:#F43F5E"></span>
+          <span>Huawei / AppGallery</span>
+          <span id="stHwCnt" class="pill-count">(20)</span>
         </button>
       </div>
 
@@ -1216,10 +1304,21 @@
       const brandCountEl = document.getElementById("brandCountText");
       const allCountEl = document.getElementById("allCount");
       const videoCountEl = document.getElementById("videoCount");
+      const storeFilterRow = document.getElementById("storeFilterRow");
       const totalVideoPicks = APPS.filter(a => a.isVideoPick).length;
+      const totalXiaomi = APPS.filter(a => Boolean(a.miPkg)).length;
+      const totalHuawei = APPS.filter(a => Boolean(a.hwId)).length;
       if (brandCountEl) brandCountEl.innerHTML = "Official Download Hub &middot; " + APPS.length + " Free Android &amp; Galaxy Apps";
       if (allCountEl) allCountEl.textContent = "(" + APPS.length + ")";
       if (videoCountEl) videoCountEl.textContent = "(" + totalVideoPicks + ")";
+      const stAllCnt = document.getElementById("stAllCnt");
+      const stSsCnt = document.getElementById("stSsCnt");
+      const stMiCnt = document.getElementById("stMiCnt");
+      const stHwCnt = document.getElementById("stHwCnt");
+      if (stAllCnt) stAllCnt.textContent = "(" + APPS.length + ")";
+      if (stSsCnt) stSsCnt.textContent = "(" + APPS.length + ")";
+      if (stMiCnt) stMiCnt.textContent = "(" + totalXiaomi + ")";
+      if (stHwCnt) stHwCnt.textContent = "(" + totalHuawei + ")";
 
       const gridEl = document.getElementById("appsGrid");
       const emptyEl = document.getElementById("emptyState");
@@ -1236,6 +1335,8 @@
       const policyList = document.getElementById("policyList");
 
       let activeCategory = "All";
+      let activeStore = (new URLSearchParams(window.location.search).get("store") || "all").toLowerCase();
+      if (!["all", "samsung", "xiaomi", "huawei"].includes(activeStore)) activeStore = "all";
       let searchQuery = "";
       let featuredSlug = null;
       let toastTimer = null;
@@ -1337,6 +1438,51 @@
           ? `<span class="store-count-pill">${directStores} Stores</span>`
           : `<span class="store-count-pill">All Android</span>`;
 
+        const galaxyUrl = "https://galaxystore.samsung.com/detail/" + encodeURIComponent(app.pkg);
+        const miUrl = app.miPkg ? "https://global.app.mi.com/details?id=" + encodeURIComponent(app.miPkg) : "";
+        const hwUrl = app.hwId ? "https://appgallery.huawei.com/app/C" + encodeURIComponent(app.hwId) : "";
+
+        let primaryActionHtml;
+        if (activeStore === "xiaomi" && miUrl) {
+          primaryActionHtml = `
+            <a class="btn btn-xiaomi" href="${miUrl}" target="_blank" rel="noopener noreferrer">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span>Xiaomi GetApps</span>
+            </a>
+            <button class="btn btn-copy" type="button" data-open-stores="${esc(app.id)}">
+              <span>All Stores</span>
+            </button>`;
+        } else if (activeStore === "huawei" && hwUrl) {
+          primaryActionHtml = `
+            <a class="btn btn-huawei" href="${hwUrl}" target="_blank" rel="noopener noreferrer">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span>Huawei AppGallery</span>
+            </a>
+            <button class="btn btn-copy" type="button" data-open-stores="${esc(app.id)}">
+              <span>All Stores</span>
+            </button>`;
+        } else if (activeStore === "samsung") {
+          primaryActionHtml = `
+            <a class="btn btn-galaxy" href="${galaxyUrl}" target="_blank" rel="noopener noreferrer">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span>Galaxy Store</span>
+            </a>
+            <button class="btn btn-copy" type="button" data-open-stores="${esc(app.id)}">
+              <span>All Stores</span>
+            </button>`;
+        } else {
+          primaryActionHtml = `
+            <button class="btn btn-galaxy" type="button" data-open-stores="${esc(app.id)}">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span>Download App</span>
+              ${storeBadge}
+            </button>
+            <button class="btn btn-copy" type="button" data-copy-name="${esc(app.name)}" title="Copy exact app name to search in your Store">
+              <svg width="13.5" height="13.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span>Copy Name</span>
+            </button>`;
+        }
+
         const featuredRibbon = isFeatured
           ? `<div class="featured-ribbon">
                <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.6 6.7L21 11l-6.4 2.3L12 20l-2.6-6.7L3 11l6.4-2.3L12 2z"/></svg>
@@ -1372,26 +1518,37 @@
                 </div>
               </div>
               <div class="card-actions">
-                <button class="btn btn-galaxy" type="button" data-open-stores="${esc(app.id)}">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                  <span>Download App</span>
-                  ${storeBadge}
-                </button>
-                <button class="btn btn-copy" type="button" data-copy-name="${esc(app.name)}" title="Copy exact app name to search in your Store">
-                  <svg width="13.5" height="13.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-                  <span>Copy Name</span>
-                </button>
+                ${primaryActionHtml}
               </div>
             </div>
           </article>
         `;
       }
 
+      const STORE_LABELS = {
+        all: "All Phones",
+        samsung: "Samsung Galaxy Store",
+        xiaomi: "Xiaomi GetApps",
+        huawei: "Huawei AppGallery"
+      };
+
+      function syncStoreButtons() {
+        if (!storeFilterRow) return;
+        storeFilterRow.querySelectorAll(".store-tab-btn").forEach(b => {
+          const on = b.dataset.store === activeStore;
+          b.classList.toggle("active", on);
+          b.setAttribute("aria-selected", on ? "true" : "false");
+        });
+      }
+
       function render() {
+        syncStoreButtons();
         const q = searchQuery.trim().toLowerCase();
         const qNorm = normalize(q);
 
         let list = APPS.filter(app => {
+          if (activeStore === "xiaomi" && !app.miPkg) return false;
+          if (activeStore === "huawei" && !app.hwId) return false;
           if (activeCategory === "VideoPicks") {
             if (!app.isVideoPick) return false;
           } else if (activeCategory !== "All" && app.cat !== activeCategory) {
@@ -1410,30 +1567,42 @@
           }
         }
 
-        clearFeatureBtn.classList.toggle("visible", Boolean(featuredSlug && !q && activeCategory === "All"));
+        clearFeatureBtn.classList.toggle("visible", Boolean(featuredSlug && !q && activeCategory === "All" && activeStore === "all"));
 
         if (list.length === 0) {
           gridEl.innerHTML = "";
           emptyEl.classList.add("visible");
-          statusEl.innerHTML = 'No apps matched "<strong>' + esc(searchQuery.trim()) + '</strong>"';
+          statusEl.innerHTML = 'No apps matched in <strong>' + esc(STORE_LABELS[activeStore] || "Store") + '</strong>';
           return;
         }
 
         emptyEl.classList.remove("visible");
+        const storeSuffix = activeStore !== "all" ? " on <strong>" + esc(STORE_LABELS[activeStore]) + "</strong>" : "";
         if (q) {
-          statusEl.innerHTML = "Found <strong>" + list.length + "</strong> matching " + (list.length === 1 ? "app" : "apps");
+          statusEl.innerHTML = "Found <strong>" + list.length + "</strong> matching " + (list.length === 1 ? "app" : "apps") + storeSuffix;
         } else if (activeCategory === "VideoPicks") {
-          statusEl.innerHTML = "Showing <strong>" + list.length + "</strong> apps featured in our videos";
+          statusEl.innerHTML = "Showing <strong>" + list.length + "</strong> apps featured in our videos" + storeSuffix;
         } else if (activeCategory !== "All") {
-          statusEl.innerHTML = "Showing <strong>" + list.length + "</strong> " + esc(activeCategory) + " " + (list.length === 1 ? "app" : "apps");
-        } else if (featuredSlug) {
+          statusEl.innerHTML = "Showing <strong>" + list.length + "</strong> " + esc(activeCategory) + " " + (list.length === 1 ? "app" : "apps") + storeSuffix;
+        } else if (featuredSlug && activeStore === "all") {
           const fa = APPS.find(a => a.slug === featuredSlug);
           statusEl.innerHTML = "From video: <strong>" + esc(fa ? fa.name.split(":")[0] : "") + "</strong> &middot; " + APPS.length + " apps";
+        } else if (activeStore !== "all") {
+          statusEl.innerHTML = "Showing <strong>" + list.length + "</strong> official apps" + storeSuffix;
         } else {
           statusEl.innerHTML = "Showing <strong>" + list.length + "</strong> official Android &amp; Galaxy apps";
         }
 
         gridEl.innerHTML = list.map(app => renderCard(app, app.slug === featuredSlug)).join("");
+      }
+
+      if (storeFilterRow) {
+        storeFilterRow.addEventListener("click", (e) => {
+          const btn = e.target.closest(".store-tab-btn");
+          if (!btn) return;
+          activeStore = btn.dataset.store || "all";
+          render();
+        });
       }
 
       // Events
@@ -1468,6 +1637,7 @@
         searchQuery = "";
         searchClear.classList.remove("visible");
         activeCategory = "All";
+        activeStore = "all";
         pillsRow.querySelectorAll(".pill-btn").forEach(b => {
           const on = b.dataset.cat === "All";
           b.classList.toggle("active", on);
