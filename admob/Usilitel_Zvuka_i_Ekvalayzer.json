@@ -1,9 +1,9 @@
 {
-  "yandex_network": "0",
-  "yandexAppOpenAdId": "0",
-  "yandexBannerAdId": "0",
-  "yandexInterAdId": "0",
-  "yandexNativeAdId": "0",
+  "yandex_network": "yandex",
+  "yandexBannerAdId": "R-M-20748350-1",
+  "yandexInterAdId": "R-M-20748350-2",
+  "yandexNativeAdId": "R-M-20748350-3",
+  "yandexAppOpenAdId": "R-M-20748350-4",
   "interstitialFreq": 3,
   "versionCode": 1,
   "NavigationLink": "https://www.rustore.ru/catalog/app/com.n2tstudio.usilitelzvuka.tools"
