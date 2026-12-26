@@ -3,7 +3,7 @@
   "packageName": "com.n2tstudio.voltpulse.monitor",
   "store": "Xiaomi GetApps",
   "admobAppId": "ca-app-pub-2410838578391190~2674243604",
-  "admob_network": "0",
+  "admob_network": "admob",
   "admobAppOpenAdId": "ca-app-pub-2410838578391190/6528234847",
   "admobBannerAdId": "ca-app-pub-2410838578391190/5215153176",
   "admobInterAdId": "ca-app-pub-2410838578391190/2811196163",
