@@ -1,6 +1,71 @@
 // Auto-generated N2T Studio Official App Catalog
-// Updated: 2026-12-25 | Total Apps: 193
+// Updated: 2026-12-26 | Total Apps: 198
 window.N2T_CATALOG = [
+  {
+    "id": "vollock_guard",
+    "name": "VolLock Pro: Volume Lock",
+    "pkg": "com.n2tstudio.vollock.guard",
+    "category": "audio",
+    "tag": "Audio & Sound",
+    "desc": "VolLock Pro: Volume Lock by N2T Studio — native Android app engineered for speed, clarity, and privacy.",
+    "privacy": "/privacy/VolLock_Pro_Volume_Lock_Profiles_Privacy.html",
+    "icon": "/assets/catalog-icons/vollock_guard.webp",
+    "offline": true,
+    "featured": false,
+    "isNew": true
+  },
+  {
+    "id": "stayglow_awake",
+    "name": "StayGlow Pro: Keep Screen On",
+    "pkg": "com.n2tstudio.stayglow.awake",
+    "category": "utility",
+    "tag": "Smart Utility",
+    "desc": "StayGlow Pro: Keep Screen On by N2T Studio — native Android app engineered for speed, clarity, and privacy.",
+    "privacy": "/privacy/StayGlow_Pro_Keep_Screen_On_Privacy.html",
+    "icon": "/assets/catalog-icons/stayglow_awake.webp",
+    "offline": true,
+    "featured": false,
+    "isNew": true
+  },
+  {
+    "id": "padlab_tester",
+    "name": "PadLab Pro: Gamepad Tester",
+    "pkg": "com.n2tstudio.padlab.tester",
+    "category": "game",
+    "tag": "Arcade & Puzzle",
+    "desc": "PadLab Pro: Gamepad Tester by N2T Studio — native Android app engineered for speed, clarity, and privacy.",
+    "privacy": "/privacy/PadLab_Pro_Gamepad_Drift_Tester_Privacy.html",
+    "icon": "/assets/catalog-icons/padlab_tester.webp",
+    "offline": true,
+    "featured": false,
+    "isNew": true
+  },
+  {
+    "id": "buzzrule_vibrate",
+    "name": "BuzzRule Pro: Custom Vibrate",
+    "pkg": "com.n2tstudio.buzzrule.vibrate",
+    "category": "utility",
+    "tag": "Smart Utility",
+    "desc": "BuzzRule Pro: Custom Vibrate by N2T Studio — native Android app engineered for speed, clarity, and privacy.",
+    "privacy": "/privacy/BuzzRule_Pro_Custom_Vibration_Rules_Privacy.html",
+    "icon": "/assets/catalog-icons/buzzrule_vibrate.webp",
+    "offline": true,
+    "featured": false,
+    "isNew": true
+  },
+  {
+    "id": "audioroute_switch",
+    "name": "AudioRoute Pro: Speaker Switch",
+    "pkg": "com.n2tstudio.audioroute.switch",
+    "category": "audio",
+    "tag": "Audio & Sound",
+    "desc": "AudioRoute Pro: Speaker Switch by N2T Studio — native Android app engineered for speed, clarity, and privacy.",
+    "privacy": "/privacy/AudioRoute_Pro_Speaker_Headphone_Switch_Privacy.html",
+    "icon": "/assets/catalog-icons/audioroute_switch.webp",
+    "offline": true,
+    "featured": false,
+    "isNew": true
+  },
   {
     "id": "waveflow_launcher",
     "name": "WaveFlow",
