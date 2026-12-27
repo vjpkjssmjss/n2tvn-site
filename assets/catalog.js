@@ -1,6 +1,71 @@
 // Auto-generated N2T Studio Official App Catalog
-// Updated: 2026-12-26 | Total Apps: 198
+// Updated: 2026-12-27 | Total Apps: 203
 window.N2T_CATALOG = [
+  {
+    "id": "veilguard_privacy",
+    "name": "VeilGuard Pro: Privacy Shade",
+    "pkg": "com.n2tstudio.veilguard.privacy",
+    "category": "utility",
+    "tag": "Smart Utility",
+    "desc": "VeilGuard Pro: Privacy Shade by N2T Studio — native Android app engineered for speed, clarity, and privacy.",
+    "privacy": "/privacy/VeilGuard_Pro_Privacy_Shade_Privacy.html",
+    "icon": "/assets/catalog-icons/veilguard_privacy.webp",
+    "offline": true,
+    "featured": false,
+    "isNew": true
+  },
+  {
+    "id": "touchlab_tester",
+    "name": "TouchLab Pro: Multi-Touch Test",
+    "pkg": "com.n2tstudio.touchlab.tester",
+    "category": "utility",
+    "tag": "Smart Utility",
+    "desc": "TouchLab Pro: Multi-Touch Test by N2T Studio — native Android app engineered for speed, clarity, and privacy.",
+    "privacy": "/privacy/TouchLab_Pro_Multi_Touch_Tester_Privacy.html",
+    "icon": "/assets/catalog-icons/touchlab_tester.webp",
+    "offline": true,
+    "featured": false,
+    "isNew": true
+  },
+  {
+    "id": "tagglass_mp3tag",
+    "name": "TagGlass Pro: MP3 Tag Editor",
+    "pkg": "com.n2tstudio.tagglass.mp3tag",
+    "category": "utility",
+    "tag": "Smart Utility",
+    "desc": "TagGlass Pro: MP3 Tag Editor by N2T Studio — native Android app engineered for speed, clarity, and privacy.",
+    "privacy": "/privacy/TagGlass_Pro_MP3_Tag_Editor_Privacy.html",
+    "icon": "/assets/catalog-icons/tagglass_mp3tag.webp",
+    "offline": true,
+    "featured": false,
+    "isNew": true
+  },
+  {
+    "id": "glidebar_autoscroll",
+    "name": "GlideBar Pro: Auto Scroll",
+    "pkg": "com.n2tstudio.glidebar.autoscroll",
+    "category": "utility",
+    "tag": "Smart Utility",
+    "desc": "GlideBar Pro: Auto Scroll by N2T Studio — native Android app engineered for speed, clarity, and privacy.",
+    "privacy": "/privacy/GlideBar_Pro_Auto_Scroll_Privacy.html",
+    "icon": "/assets/catalog-icons/glidebar_autoscroll.webp",
+    "offline": true,
+    "featured": false,
+    "isNew": true
+  },
+  {
+    "id": "fitwall_nocrop",
+    "name": "FitWall Pro: No-Crop Wallpaper",
+    "pkg": "com.n2tstudio.fitwall.nocrop",
+    "category": "personalization",
+    "tag": "Live Wallpaper",
+    "desc": "FitWall Pro: No-Crop Wallpaper by N2T Studio — native Android app engineered for speed, clarity, and privacy.",
+    "privacy": "/privacy/FitWall_Pro_No_Crop_Wallpaper_Privacy.html",
+    "icon": "/assets/catalog-icons/fitwall_nocrop.webp",
+    "offline": true,
+    "featured": false,
+    "isNew": true
+  },
   {
     "id": "vollock_guard",
     "name": "VolLock Pro: Volume Lock",
