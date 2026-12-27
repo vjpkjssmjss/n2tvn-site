@@ -5,13 +5,13 @@
     "ad_test_mode": false,
     "antiblock": false,
     "ad_cooldown_seconds": 60,
-    "admobAppId": "ca-app-pub-3940256099942544~3347511713",
-    "admobAppOpenAdId": "ca-app-pub-3940256099942544/9257395921",
-    "admobBannerAdId": "ca-app-pub-3940256099942544/6300978111",
-    "admobInterAdId": "ca-app-pub-3940256099942544/1033173712",
-    "admobInterstitialAdId": "ca-app-pub-3940256099942544/1033173712",
-    "admobRewardAdId": "ca-app-pub-3940256099942544/5224354917",
-    "admobRewardedAdId": "ca-app-pub-3940256099942544/5224354917",
+    "admobAppId": "ca-app-pub-2410838578391190~7783592298",
+    "admobAppOpenAdId": "ca-app-pub-2410838578391190/7050617632",
+    "admobBannerAdId": "ca-app-pub-2410838578391190/3738058587",
+    "admobInterAdId": "ca-app-pub-2410838578391190/1111895244",
+    "admobInterstitialAdId": "ca-app-pub-2410838578391190/1111895244",
+    "admobRewardAdId": "ca-app-pub-2410838578391190/7485731901",
+    "admobRewardedAdId": "ca-app-pub-2410838578391190/7485731901",
     "interstitialFreq": 3,
     "version_code": 1,
     "versionCode": 1,
@@ -22,11 +22,7 @@
       "remove_ads_sku": "frosticon_remove_ads",
       "monthly_sku": "frosticon_vip_monthly",
       "lifetime_sku": "frosticon_vip_lifetime",
-      "reward_ladder": [
-        3,
-        5,
-        7
-      ]
+      "reward_ladder": [3, 5, 7]
     }
   }
 ]
