@@ -1,0 +1,32 @@
+[
+  {
+    "ads_enabled": false,
+    "admob_network": "0",
+    "ad_test_mode": false,
+    "antiblock": false,
+    "ad_cooldown_seconds": 60,
+    "admobAppId": "ca-app-pub-2410838578391190~7899317377",
+    "admobAppOpenAdId": "ca-app-pub-2410838578391190/2897117180",
+    "admobBannerAdId": "ca-app-pub-2410838578391190/1528195196",
+    "admobInterAdId": "ca-app-pub-2410838578391190/9215113523",
+    "admobInterstitialAdId": "ca-app-pub-2410838578391190/9215113523",
+    "admobRewardAdId": "ca-app-pub-2410838578391190/7902031851",
+    "admobRewardedAdId": "ca-app-pub-2410838578391190/7902031851",
+    "interstitialFreq": 3,
+    "version_code": 1,
+    "versionCode": 1,
+    "min_version_code": 1,
+    "force_update": false,
+    "NavigationLink": "0",
+    "vip_v2": {
+      "remove_ads_sku": "veilguard_remove_ads",
+      "monthly_sku": "veilguard_vip_monthly",
+      "lifetime_sku": "veilguard_vip_lifetime",
+      "reward_ladder": [
+        3,
+        5,
+        7
+      ]
+    }
+  }
+]
