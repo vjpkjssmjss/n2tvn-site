@@ -1,0 +1,22 @@
+{
+  "app_name": "Photo & Screenshot Cleaner - SwipeClean",
+  "package_name": "com.n2tstudio.swipeclean.cleanmi",
+  "versionCode": 1,
+  "admob_network": "0",
+  "interstitialFreq": 5,
+  "NavigationLink": "0",
+  "admobAppId": "ca-app-pub-2410838578391190~8257255077",
+  "admobAppOpenAdId": "ca-app-pub-2410838578391190/3443912091",
+  "admobBannerAdId": "ca-app-pub-2410838578391190/9817748753",
+  "admobInterAdId": "ca-app-pub-2410838578391190/9378765057",
+  "admobInterstitialAdId": "ca-app-pub-2410838578391190/9378765057",
+  "admobRewardAdId": "ca-app-pub-2410838578391190/4565422073",
+  "admobRewardedAdId": "ca-app-pub-2410838578391190/4565422073",
+  "admobNativeAdId": "",
+  "updateUrl": "https://global.app.mi.com/details?id=com.n2tstudio.swipeclean.cleanmi",
+  "admob_app_id": "ca-app-pub-2410838578391190~8257255077",
+  "app_open_id": "ca-app-pub-2410838578391190/3443912091",
+  "banner_id": "ca-app-pub-2410838578391190/9817748753",
+  "interstitial_id": "ca-app-pub-2410838578391190/9378765057",
+  "rewarded_id": "ca-app-pub-2410838578391190/4565422073"
+}
