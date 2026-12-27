@@ -1,0 +1,24 @@
+[
+  {
+    "app_name": "Speaker & Headphone Switch - AudioRoute",
+    "package_name": "com.n2tstudio.audioroute.routemi",
+    "versionCode": 1,
+    "admob_network": "0",
+    "interstitialFreq": 5,
+    "NavigationLink": "0",
+    "admobAppId": "ca-app-pub-2410838578391190~7735665849",
+    "admobAppOpenAdId": "ca-app-pub-2410838578391190/1170257493",
+    "admobBannerAdId": "ca-app-pub-2410838578391190/6231012481",
+    "admobInterAdId": "ca-app-pub-2410838578391190/4917930814",
+    "admobInterstitialAdId": "ca-app-pub-2410838578391190/4917930814",
+    "admobRewardAdId": "ca-app-pub-2410838578391190/4405639974",
+    "admobRewardedAdId": "ca-app-pub-2410838578391190/4405639974",
+    "admobNativeAdId": "",
+    "updateUrl": "https://global.app.mi.com/details?id=com.n2tstudio.audioroute.routemi",
+    "admob_app_id": "ca-app-pub-2410838578391190~7735665849",
+    "app_open_id": "ca-app-pub-2410838578391190/1170257493",
+    "banner_id": "ca-app-pub-2410838578391190/6231012481",
+    "interstitial_id": "ca-app-pub-2410838578391190/4917930814",
+    "rewarded_id": "ca-app-pub-2410838578391190/4405639974"
+  }
+]
