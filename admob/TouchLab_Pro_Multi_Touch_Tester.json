@@ -1,0 +1,32 @@
+[
+  {
+    "ads_enabled": false,
+    "admob_network": "0",
+    "ad_test_mode": false,
+    "antiblock": false,
+    "ad_cooldown_seconds": 60,
+    "admobAppId": "ca-app-pub-2410838578391190~1226455639",
+    "admobAppOpenAdId": "ca-app-pub-2410838578391190/4537501914",
+    "admobBannerAdId": "ca-app-pub-2410838578391190/3551723305",
+    "admobInterAdId": "ca-app-pub-2410838578391190/5659011895",
+    "admobInterstitialAdId": "ca-app-pub-2410838578391190/5659011895",
+    "admobRewardAdId": "ca-app-pub-2410838578391190/4345930227",
+    "admobRewardedAdId": "ca-app-pub-2410838578391190/4345930227",
+    "interstitialFreq": 3,
+    "version_code": 1,
+    "versionCode": 1,
+    "min_version_code": 1,
+    "force_update": false,
+    "NavigationLink": "0",
+    "vip_v2": {
+      "remove_ads_sku": "touchlab_remove_ads",
+      "monthly_sku": "touchlab_vip_monthly",
+      "lifetime_sku": "touchlab_vip_lifetime",
+      "reward_ladder": [
+        3,
+        5,
+        7
+      ]
+    }
+  }
+]
