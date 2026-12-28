@@ -1,0 +1,33 @@
+[
+  {
+    "ads_enabled": false,
+    "admob_network": "0",
+    "yandex_backfill_enabled": "0",
+    "ad_test_mode": false,
+    "antiblock": false,
+    "ad_cooldown_seconds": 60,
+    "admobAppId": "ca-app-pub-3940256099942544~3347511713",
+    "admobAppOpenAdId": "ca-app-pub-3940256099942544/9257395921",
+    "admobBannerAdId": "ca-app-pub-3940256099942544/6300978111",
+    "admobInterAdId": "ca-app-pub-3940256099942544/1033173712",
+    "admobInterstitialAdId": "ca-app-pub-3940256099942544/1033173712",
+    "admobRewardAdId": "ca-app-pub-3940256099942544/5224354917",
+    "admobRewardedAdId": "ca-app-pub-3940256099942544/5224354917",
+    "interstitialFreq": 3,
+    "version_code": 1,
+    "versionCode": 1,
+    "min_version_code": 1,
+    "force_update": false,
+    "NavigationLink": "0",
+    "vip_v2": {
+      "remove_ads_sku": "powerline_remove_ads",
+      "monthly_sku": "powerline_vip_monthly",
+      "lifetime_sku": "powerline_vip_lifetime",
+      "reward_ladder": [
+        3,
+        5,
+        7
+      ]
+    }
+  }
+]
