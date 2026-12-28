@@ -1,0 +1,17 @@
+{
+  "app_name": "Digital Compass & GPS HUD - CompassHUD",
+  "package_name": "com.n2tstudio.compasshud.compasmi",
+  "store": "xiaomi",
+  "ad_sdk": "yandex_8.8.0",
+  "yandex_network": "0",
+  "yandexAppOpenAdId": "",
+  "yandexBannerAdId": "",
+  "yandexInterAdId": "",
+  "yandexNativeAdId": "",
+  "yandexRewardAdId": "",
+  "admob_network": "0",
+  "interstitialFreq": 5,
+  "versionCode": 1,
+  "NavigationLink": "0",
+  "updateUrl": "https://global.app.mi.com/details?id=com.n2tstudio.compasshud.compasmi"
+}
