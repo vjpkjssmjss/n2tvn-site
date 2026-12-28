@@ -7,6 +7,7 @@
     "admobRewardAdId": "ca-app-pub-2410838578391190/4927733786",
     "interstitialFreq": 3,
     "versionCode": 1,
-    "NavigationLink": "0"
+    "NavigationLink": "0",
+    "yandex_backfill_enabled": "0"
   }
 ]
