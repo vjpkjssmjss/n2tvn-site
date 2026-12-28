@@ -1,12 +1,17 @@
 [
   {
+    "app_name": "Water Sort Puzzle - AquaSort",
+    "package_name": "com.n2tstudio.aquasort.watermi",
+    "store": "xiaomi",
     "admob_network": "0",
-    "admobBannerAdId": "ca-app-pub-2410838578391190/6470129756",
-    "admobInterAdId": "ca-app-pub-2410838578391190/8077202389",
-    "admobRewardAdId": "ca-app-pub-2410838578391190/3843966419",
-    "admobAppOpenAdId": "ca-app-pub-2410838578391190/8573869714",
+    "yandex_network": "0",
+    "yandexAppOpenAdId": "",
+    "yandexBannerAdId": "",
+    "yandexInterAdId": "",
+    "yandexRewardAdId": "",
     "interstitialFreq": 5,
     "versionCode": 1,
-    "NavigationLink": "0"
+    "NavigationLink": "0",
+    "feedback_url": ""
   }
 ]
