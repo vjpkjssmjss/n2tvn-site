@@ -3,7 +3,7 @@
   "package_name": "com.n2tstudio.compasshud.compasmi",
   "store": "xiaomi",
   "ad_sdk": "yandex_8.8.0",
-  "yandex_network": "0",
+  "yandex_network": "yandex",
   "yandexAppOpenAdId": "R-M-20763845-2",
   "yandexBannerAdId": "R-M-20763845-1",
   "yandexInterAdId": "R-M-20763845-3",
