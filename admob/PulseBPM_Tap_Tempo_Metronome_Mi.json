@@ -1,0 +1,18 @@
+[
+  {
+    "app_name": "Tap Tempo Metronome & BPM - PulseBPM",
+    "package_name": "com.n2tstudio.pulsebpm.metronomemi",
+    "store": "xiaomi",
+    "ad_sdk": "yandex_8.8.1",
+    "admob_network": "0",
+    "yandex_network": "0",
+    "yandexAppOpenAdId": "",
+    "yandexBannerAdId": "",
+    "yandexInterAdId": "",
+    "yandexRewardAdId": "",
+    "interstitialFreq": 5,
+    "versionCode": 1,
+    "NavigationLink": "0",
+    "feedback_url": ""
+  }
+]
