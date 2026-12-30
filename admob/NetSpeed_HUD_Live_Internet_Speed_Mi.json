@@ -3,7 +3,7 @@
   "package_name": "com.n2tstudio.netspeed.netmi",
   "store": "xiaomi",
   "ad_sdk": "yandex_8.8.0",
-  "yandex_network": "0",
+  "yandex_network": "yandex",
   "yandexAppOpenAdId": "R-M-20759152-1",
   "yandexBannerAdId": "R-M-20759152-2",
   "yandexInterAdId": "R-M-20759152-3",
