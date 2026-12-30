@@ -4,15 +4,17 @@
   "versionCode": 1,
   "admob_network": "0",
   "interstitialFreq": 5,
-  "admobAppId": "",
-  "admobBannerAdId": "",
-  "admobInterstitialAdId": "",
-  "admobRewardedAdId": "",
-  "admobAppOpenAdId": "",
+  "admobAppId": "ca-app-pub-2410838578391190~8461012042",
+  "admobBannerAdId": "ca-app-pub-2410838578391190/1125768309",
+  "admobInterstitialAdId": "ca-app-pub-2410838578391190/3643799633",
+  "admobRewardedAdId": "ca-app-pub-2410838578391190/3394030969",
+  "admobAppOpenAdId": "ca-app-pub-2410838578391190/7064169898",
   "updateUrl": "https://galaxystore.samsung.com/detail/com.n2tstudio.autorotate.control",
   "admob_app_id": "ca-app-pub-2410838578391190~8461012042",
   "banner_id": "ca-app-pub-2410838578391190/1125768309",
   "interstitial_id": "ca-app-pub-2410838578391190/3643799633",
   "rewarded_id": "ca-app-pub-2410838578391190/3394030969",
-  "app_open_id": "ca-app-pub-2410838578391190/7064169898"
+  "app_open_id": "ca-app-pub-2410838578391190/7064169898",
+  "admobInterAdId": "ca-app-pub-2410838578391190/3643799633",
+  "admobRewardAdId": "ca-app-pub-2410838578391190/3394030969"
 }
