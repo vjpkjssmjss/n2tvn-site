@@ -1,6 +1,58 @@
 // Auto-generated N2T Studio Official App Catalog
-// Updated: 2026-12-29 | Total Apps: 213
+// Updated: 2026-12-30 | Total Apps: 217
 window.N2T_CATALOG = [
+  {
+    "id": "voltmeter_ampere",
+    "name": "VoltMeter Pro: Live Charging mA & Cable Tester",
+    "pkg": "com.n2tstudio.voltmeter.ampere",
+    "category": "utility",
+    "tag": "Smart Utility",
+    "desc": "VoltMeter Pro: Live Charging mA & Cable Tester by N2T Studio — native Android app engineered for speed, clarity, and privacy.",
+    "privacy": "/privacy/VoltMeter_Pro_Charging_mA_Tester_Privacy.html",
+    "icon": "/assets/catalog-icons/voltmeter_ampere.webp",
+    "offline": true,
+    "featured": false,
+    "isNew": true
+  },
+  {
+    "id": "soundmode_profile",
+    "name": "SoundMode Pro",
+    "pkg": "com.n2tstudio.soundmode.profile",
+    "category": "audio",
+    "tag": "Audio & Sound",
+    "desc": "SoundMode Pro by N2T Studio — native Android app engineered for speed, clarity, and privacy.",
+    "privacy": "/privacy/SoundMode_Pro_Ringer_Profile_Privacy.html",
+    "icon": "/assets/catalog-icons/soundmode_profile.webp",
+    "offline": true,
+    "featured": false,
+    "isNew": true
+  },
+  {
+    "id": "fastglass_fasting",
+    "name": "FastGlass Pro",
+    "pkg": "com.n2tstudio.fastglass.fasting",
+    "category": "utility",
+    "tag": "Smart Utility",
+    "desc": "FastGlass Pro by N2T Studio — native Android app engineered for speed, clarity, and privacy.",
+    "privacy": "/privacy/FastGlass_Pro_Fasting_Widget_Privacy.html",
+    "icon": "/assets/catalog-icons/fastglass_fasting.webp",
+    "offline": true,
+    "featured": false,
+    "isNew": true
+  },
+  {
+    "id": "dotglass_widgets",
+    "name": "DotGlass Pro: Minimal Dot-Matrix LED Widgets",
+    "pkg": "com.n2tstudio.dotglass.widgets",
+    "category": "personalization",
+    "tag": "Personalization",
+    "desc": "DotGlass Pro: Minimal Dot-Matrix LED Widgets by N2T Studio — native Android app engineered for speed, clarity, and privacy.",
+    "privacy": "/privacy/DotGlass_Pro_Minimal_Dot_Widgets_Privacy.html",
+    "icon": "/assets/catalog-icons/dotglass_widgets.webp",
+    "offline": true,
+    "featured": false,
+    "isNew": true
+  },
   {
     "id": "punchtap_notch",
     "name": "PunchTap Pro: Camera Notch Touch",
