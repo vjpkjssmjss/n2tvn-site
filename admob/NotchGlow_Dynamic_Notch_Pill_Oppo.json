@@ -1,0 +1,18 @@
+[
+  {
+    "app_name": "NotchGlow: Dynamic Notch Pill",
+    "package_name": "com.n2tstudio.notchglow.toolop",
+    "store": "oppo",
+    "ad_network": "yandex",
+    "yandex_network": "0",
+    "yandexAppOpenAdId": "0",
+    "yandexBannerAdId": "0",
+    "yandexInterAdId": "0",
+    "yandexNativeAdId": "0",
+    "yandexRewardAdId": "0",
+    "interstitialFreq": 5,
+    "versionCode": 1,
+    "NavigationLink": "0",
+    "feedback_url": "https://n2tvn.com/api/feedback"
+  }
+]
