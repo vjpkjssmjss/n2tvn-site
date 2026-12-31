@@ -1,0 +1,18 @@
+[
+  {
+    "package_name": "com.n2tstudio.levelpro.spiritmi",
+    "store": "xiaomi_getapps",
+    "ad_sdk": "yandex_8.8.1",
+    "version_code": "1",
+    "navigation_link": "0",
+    "yandex_network": "0",
+    "admob_network": "0",
+    "yandexAppOpenAdId": "0",
+    "yandexBannerAdId": "0",
+    "yandexInterAdId": "0",
+    "yandexRewardAdId": "0",
+    "yandexNativeAdId": "0",
+    "interstitial_frequency": "5",
+    "feedback_url": "https://n2tvn.com/api/feedback.php"
+  }
+]
