@@ -4,7 +4,7 @@
     "package_name": "com.n2tstudio.qrforge.codemi",
     "store": "xiaomi",
     "admob_network": "0",
-    "yandex_network": "0",
+    "yandex_network": "yandex",
     "yandexAppOpenAdId": "R-M-20777060-2",
     "yandexBannerAdId": "R-M-20777060-1",
     "yandexInterAdId": "R-M-20777060-3",

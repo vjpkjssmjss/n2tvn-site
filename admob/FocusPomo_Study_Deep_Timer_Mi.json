@@ -5,7 +5,7 @@
     "store": "xiaomi",
     "ad_sdk": "yandex_8.8.1",
     "admob_network": "0",
-    "yandex_network": "0",
+    "yandex_network": "yandex",
     "yandexAppOpenAdId": "R-M-20777059-2",
     "yandexBannerAdId": "R-M-20777059-1",
     "yandexInterAdId": "R-M-20777059-3",

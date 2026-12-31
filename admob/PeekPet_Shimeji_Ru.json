@@ -1,0 +1,18 @@
+[
+  {
+    "app_name": "PeekPet: Шимеджи Питомец",
+    "package_name": "com.n2tstudio.peekpet.shimejiru",
+    "store": "rustore",
+    "ad_sdk": "yandex_8.8.1",
+    "yandex_network": "0",
+    "yandexAppOpenAdId": "R-M-20777063-1",
+    "yandexBannerAdId": "R-M-20777063-2",
+    "yandexInterAdId": "R-M-20777063-3",
+    "yandexNativeAdId": "R-M-20777063-4",
+    "yandexRewardAdId": "R-M-20777063-5",
+    "interstitialFreq": 5,
+    "versionCode": 1,
+    "NavigationLink": "0",
+    "feedback_url": "https://n2tvn.com/api/feedback"
+  }
+]
