@@ -14,5 +14,13 @@
   "interstitial_id": "ca-app-pub-2410838578391190/6491805314",
   "native_id": "ca-app-pub-2410838578391190/7212969392",
   "rewarded_id": "ca-app-pub-2410838578391190/5178723647",
-  "privacy_url": "https://n2tvn.com/privacy/FocusBloom_Pro_Study_Companion_Privacy.html"
+  "privacy_url": "https://n2tvn.com/privacy/FocusBloom_Pro_Study_Companion_Privacy.html",
+  "admobAppId": "ca-app-pub-2410838578391190~2636320787",
+  "admobBannerAdId": "ca-app-pub-2410838578391190/2805364254",
+  "admobInterstitialAdId": "ca-app-pub-2410838578391190/6491805314",
+  "admobInterAdId": "ca-app-pub-2410838578391190/6491805314",
+  "admobRewardedAdId": "ca-app-pub-2410838578391190/5178723647",
+  "admobRewardAdId": "ca-app-pub-2410838578391190/5178723647",
+  "admobAppOpenAdId": "ca-app-pub-2410838578391190/7697075777",
+  "admobNativeAdId": "ca-app-pub-2410838578391190/7212969392"
 }

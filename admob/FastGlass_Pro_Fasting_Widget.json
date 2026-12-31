@@ -12,5 +12,13 @@
   "banner_id": "ca-app-pub-2410838578391190/8269996238",
   "interstitial_id": "ca-app-pub-2410838578391190/5523791279",
   "rewarded_id": "ca-app-pub-2410838578391190/9271464598",
-  "privacy_url": "https://n2tvn.com/privacy/FastGlass_Pro_Fasting_Widget_Privacy.html"
+  "privacy_url": "https://n2tvn.com/privacy/FastGlass_Pro_Fasting_Widget_Privacy.html",
+  "admobAppId": "ca-app-pub-2410838578391190~7693136532",
+  "admobBannerAdId": "ca-app-pub-2410838578391190/8269996238",
+  "admobInterstitialAdId": "ca-app-pub-2410838578391190/5523791279",
+  "admobInterAdId": "ca-app-pub-2410838578391190/5523791279",
+  "admobRewardedAdId": "ca-app-pub-2410838578391190/9271464598",
+  "admobRewardAdId": "ca-app-pub-2410838578391190/9271464598",
+  "admobAppOpenAdId": "ca-app-pub-2410838578391190/6523525098",
+  "admobNativeAdId": ""
 }

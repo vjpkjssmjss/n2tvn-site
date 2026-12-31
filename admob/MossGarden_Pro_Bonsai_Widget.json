@@ -14,5 +14,13 @@
   "interstitial_id": "ca-app-pub-2410838578391190/1434919759",
   "native_id": "ca-app-pub-2410838578391190/8790665591",
   "rewarded_id": "ca-app-pub-2410838578391190/7477583923",
-  "privacy_url": "https://n2tvn.com/privacy/MossGarden_Pro_Bonsai_Widget_Privacy.html"
+  "privacy_url": "https://n2tvn.com/privacy/MossGarden_Pro_Bonsai_Widget_Privacy.html",
+  "admobAppId": "ca-app-pub-2410838578391190~4446371106",
+  "admobBannerAdId": "ca-app-pub-2410838578391190/2748001425",
+  "admobInterstitialAdId": "ca-app-pub-2410838578391190/1434919759",
+  "admobInterAdId": "ca-app-pub-2410838578391190/1434919759",
+  "admobRewardedAdId": "ca-app-pub-2410838578391190/7477583923",
+  "admobRewardAdId": "ca-app-pub-2410838578391190/7477583923",
+  "admobAppOpenAdId": "ca-app-pub-2410838578391190/6564645867",
+  "admobNativeAdId": "ca-app-pub-2410838578391190/8790665591"
 }
