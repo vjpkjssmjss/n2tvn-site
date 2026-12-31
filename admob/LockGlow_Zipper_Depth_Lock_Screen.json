@@ -1,6 +1,6 @@
 [
   {
-    "admob_network": "0",
+    "admob_network": "admob",
     "admobAppId": "ca-app-pub-2410838578391190~4794387323",
     "admobAppOpenAdId": "ca-app-pub-2410838578391190/6845835592",
     "admobBannerAdId": "ca-app-pub-2410838578391190/5341182230",
@@ -9,6 +9,7 @@
     "admobRewardAdId": "ca-app-pub-2410838578391190/8514140480",
     "interstitialFreq": 5,
     "versionCode": 1,
-    "NavigationLink": "0"
+    "NavigationLink": "0",
+    "yandex_backfill_enabled": "0"
   }
 ]
