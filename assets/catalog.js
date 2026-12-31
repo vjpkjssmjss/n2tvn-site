@@ -1,6 +1,71 @@
 // Auto-generated N2T Studio Official App Catalog
-// Updated: 2026-12-30 | Total Apps: 217
+// Updated: 2026-12-31 | Total Apps: 222
 window.N2T_CATALOG = [
+  {
+    "id": "reefglass_koi",
+    "name": "ReefGlass",
+    "pkg": "com.n2tstudio.reefglass.koi",
+    "category": "utility",
+    "tag": "Smart Utility",
+    "desc": "ReefGlass by N2T Studio — native Android app engineered for speed, clarity, and privacy.",
+    "privacy": "/privacy/ReefGlass_Pro_Koi_Aquarium_Privacy.html",
+    "icon": "/assets/catalog-icons/reefglass_koi.webp",
+    "offline": true,
+    "featured": false,
+    "isNew": true
+  },
+  {
+    "id": "pauseglass_focus",
+    "name": "PauseGlass",
+    "pkg": "com.n2tstudio.pauseglass.focus",
+    "category": "utility",
+    "tag": "Smart Utility",
+    "desc": "PauseGlass by N2T Studio — native Android app engineered for speed, clarity, and privacy.",
+    "privacy": "/privacy/PauseGlass_Pro_Focus_Shield_Privacy.html",
+    "icon": "/assets/catalog-icons/pauseglass_focus.webp",
+    "offline": true,
+    "featured": false,
+    "isNew": true
+  },
+  {
+    "id": "mossgarden_bonsai",
+    "name": "MossGarden",
+    "pkg": "com.n2tstudio.mossgarden.bonsai",
+    "category": "utility",
+    "tag": "Smart Utility",
+    "desc": "MossGarden by N2T Studio — native Android app engineered for speed, clarity, and privacy.",
+    "privacy": "/privacy/MossGarden_Pro_Bonsai_Widget_Privacy.html",
+    "icon": "/assets/catalog-icons/mossgarden_bonsai.webp",
+    "offline": true,
+    "featured": false,
+    "isNew": true
+  },
+  {
+    "id": "life24h_companion",
+    "name": "Life24h",
+    "pkg": "com.n2tstudio.life24h.companion",
+    "category": "utility",
+    "tag": "Smart Utility",
+    "desc": "Life24h by N2T Studio — native Android app engineered for speed, clarity, and privacy.",
+    "privacy": "/privacy/Life24h_Privacy.html",
+    "icon": "/assets/catalog-icons/life24h_companion.webp",
+    "offline": true,
+    "featured": false,
+    "isNew": true
+  },
+  {
+    "id": "focusbloom_study",
+    "name": "FocusBloom",
+    "pkg": "com.n2tstudio.focusbloom.study",
+    "category": "utility",
+    "tag": "Smart Utility",
+    "desc": "FocusBloom by N2T Studio — native Android app engineered for speed, clarity, and privacy.",
+    "privacy": "/privacy/FocusBloom_Pro_Study_Companion_Privacy.html",
+    "icon": "/assets/catalog-icons/focusbloom_study.webp",
+    "offline": true,
+    "featured": false,
+    "isNew": true
+  },
   {
     "id": "voltmeter_ampere",
     "name": "VoltMeter Pro: Live Charging mA & Cable Tester",
