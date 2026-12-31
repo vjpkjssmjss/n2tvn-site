@@ -1,0 +1,15 @@
+{
+  "ads_enabled": false,
+  "admob_network": "0",
+  "ad_test_mode": false,
+  "antiblock": false,
+  "interstitialFreq": 3,
+  "versionCode": 1,
+  "NavigationLink": "0",
+  "admobAppOpenAdId": "",
+  "admobBannerAdId": "",
+  "admobInterAdId": "",
+  "admobNativeAdId": "",
+  "admobRewardedAdId": "",
+  "privacy_url": "https://n2tvn.com/privacy/VoiceLedger_Voice_Expense_Privacy.html"
+}
