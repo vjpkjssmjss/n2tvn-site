@@ -5,7 +5,7 @@
     "ad_sdk": "yandex_8.8.1",
     "version_code": "1",
     "navigation_link": "0",
-    "yandex_network": "0",
+    "yandex_network": "yandex",
     "admob_network": "0",
     "yandexAppOpenAdId": "R-M-20779879-2",
     "yandexBannerAdId": "R-M-20779879-1",
