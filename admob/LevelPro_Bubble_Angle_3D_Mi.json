@@ -7,11 +7,11 @@
     "navigation_link": "0",
     "yandex_network": "0",
     "admob_network": "0",
-    "yandexAppOpenAdId": "0",
-    "yandexBannerAdId": "0",
-    "yandexInterAdId": "0",
-    "yandexRewardAdId": "0",
-    "yandexNativeAdId": "0",
+    "yandexAppOpenAdId": "R-M-20779879-2",
+    "yandexBannerAdId": "R-M-20779879-1",
+    "yandexInterAdId": "R-M-20779879-3",
+    "yandexRewardAdId": "R-M-20779879-4",
+    "yandexNativeAdId": "R-M-20779879-5",
     "interstitial_frequency": "5",
     "feedback_url": "https://n2tvn.com/api/feedback.php"
   }
