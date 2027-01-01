@@ -1,0 +1,14 @@
+{
+  "yandex_network": "0",
+  "banner_id": "",
+  "interstitial_id": "",
+  "rewarded_id": "",
+  "app_open_id": "",
+  "native_id": "",
+  "interstitialFreq": 3,
+  "interstitialCooldownSec": 60,
+  "versionCode": 1,
+  "NavigationLink": "0",
+  "packageName": "com.n2tstudio.bridgedash3d.racehw",
+  "store": "huawei"
+}
