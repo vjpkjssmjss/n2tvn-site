@@ -1,6 +1,58 @@
 // Auto-generated N2T Studio Official App Catalog
-// Updated: 2026-12-31 | Total Apps: 222
+// Updated: 2027-01-01 | Total Apps: 226
 window.N2T_CATALOG = [
+  {
+    "id": "voiceledger_finance",
+    "name": "VoiceLedger",
+    "pkg": "com.n2tstudio.voiceledger.finance",
+    "category": "audio",
+    "tag": "Audio & Sound",
+    "desc": "VoiceLedger by N2T Studio — native Android app engineered for speed, clarity, and privacy.",
+    "privacy": "/privacy/VoiceLedger_Voice_Expense_Privacy.html",
+    "icon": "/assets/catalog-icons/voiceledger_finance.webp",
+    "offline": true,
+    "featured": false,
+    "isNew": true
+  },
+  {
+    "id": "rainglass_wallpaper",
+    "name": "RainGlass Pro",
+    "pkg": "com.n2tstudio.rainglass.wallpaper",
+    "category": "personalization",
+    "tag": "Live Wallpaper",
+    "desc": "RainGlass Pro by N2T Studio — native Android app engineered for speed, clarity, and privacy.",
+    "privacy": "/privacy/RainGlass_Pro_3D_Raindrop_Wallpaper_Privacy.html",
+    "icon": "/assets/catalog-icons/rainglass_wallpaper.webp",
+    "offline": true,
+    "featured": false,
+    "isNew": true
+  },
+  {
+    "id": "meltclock_wallpaper",
+    "name": "MeltClock Pro",
+    "pkg": "com.n2tstudio.meltclock.wallpaper",
+    "category": "personalization",
+    "tag": "Live Wallpaper",
+    "desc": "MeltClock Pro by N2T Studio — native Android app engineered for speed, clarity, and privacy.",
+    "privacy": "/privacy/MeltClock_Pro_Adaptive_Neon_Clock_Privacy.html",
+    "icon": "/assets/catalog-icons/meltclock_wallpaper.webp",
+    "offline": true,
+    "featured": false,
+    "isNew": true
+  },
+  {
+    "id": "clearcast_weather",
+    "name": "ClearCast Pro",
+    "pkg": "com.n2tstudio.clearcast.weather",
+    "category": "utility",
+    "tag": "Smart Utility",
+    "desc": "ClearCast Pro by N2T Studio — native Android app engineered for speed, clarity, and privacy.",
+    "privacy": "/privacy/ClearCast_Pro_Glass_Clock_Weather_Privacy.html",
+    "icon": "/assets/catalog-icons/clearcast_weather.webp",
+    "offline": true,
+    "featured": false,
+    "isNew": true
+  },
   {
     "id": "reefglass_koi",
     "name": "ReefGlass",
