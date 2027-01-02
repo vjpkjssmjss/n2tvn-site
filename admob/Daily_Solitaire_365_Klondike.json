@@ -3,9 +3,9 @@
   "NavigationLink": "0",
   "admob_network": "0",
   "interstitialFreq": 3,
-  "admobAppId": "ca-app-pub-3940256099942544~3347511713",
-  "admobAppOpenAdId": "ca-app-pub-3940256099942544/9257395921",
-  "admobBannerAdId": "ca-app-pub-3940256099942544/6300978111",
-  "admobInterAdId": "ca-app-pub-3940256099942544/1033173712",
-  "admobRewardAdId": "ca-app-pub-3940256099942544/5224354917"
+  "admobAppId": "ca-app-pub-2410838578391190~5826031848",
+  "admobAppOpenAdId": "ca-app-pub-2410838578391190/5770191520",
+  "admobBannerAdId": "ca-app-pub-2410838578391190/1886786839",
+  "admobInterAdId": "ca-app-pub-2410838578391190/9573705161",
+  "admobRewardAdId": "ca-app-pub-2410838578391190/6644765826"
 }
