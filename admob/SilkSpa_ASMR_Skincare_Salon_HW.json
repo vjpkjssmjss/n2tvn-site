@@ -1,0 +1,10 @@
+{
+  "versionCode": 1,
+  "NavigationLink": "0",
+  "yandex_network": "0",
+  "yandex_banner": "0",
+  "yandex_interstitial": "0",
+  "yandex_rewarded": "0",
+  "interstitialFreq": 5,
+  "interstitialCooldownSec": 60
+}
