@@ -1,0 +1,18 @@
+[
+  {
+    "package_name": "com.n2tstudio.clearcast.weathermi",
+    "app_name": "ClearCast Pro: Glass Clock & Weather",
+    "store": "xiaomi_getapps",
+    "ad_sdk": "yandex_mobile_ads_8.8.1",
+    "yandex_network": "0",
+    "yandexAppOpenAdId": "0",
+    "yandexBannerAdId": "0",
+    "yandexInterAdId": "0",
+    "yandexNativeAdId": "0",
+    "yandexRewardAdId": "0",
+    "interstitialFreq": 4,
+    "versionCode": 1,
+    "NavigationLink": "0",
+    "feedback_url": "https://n2tvn.com/api/feedback"
+  }
+]
